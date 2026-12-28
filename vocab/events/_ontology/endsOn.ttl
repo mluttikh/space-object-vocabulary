@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+spaceo:endsOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "ends on"@en ;
+    skos:definition "The day on which a phase ends. When only the month, year or decade is known: its first day."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Phase ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range xsd:date .

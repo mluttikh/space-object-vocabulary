@@ -12,7 +12,12 @@ spaceo:SpaceObject
     a owl:Class ;
     rdfs:label "Space object"@en ;
     skos:definition "A thing that people made, or a piece of such a thing, that is or was in space."@en ;
-    rdfs:subClassOf bfo:0000040 ;
+    rdfs:subClassOf bfo:0000040,
+        [
+            a owl:Restriction ;
+            owl:onProperty spaceo:broughtToSpaceBy ;
+            owl:someValuesFrom spaceo:Launch
+        ] ;
     adms:status admsstatus:UnderDevelopment ;
     dcterms:subject space:space-object ;
     rdfs:isDefinedBy space:objects .

@@ -3,15 +3,33 @@
   phrasings:
     - "Which explosions and collisions made the most debris?"
   onboarding: true
+  query: |
+    SELECT ?breakup (COUNT(?object) AS ?fragments)
+    WHERE { ?object spaceo:cameFromBreakUp ?breakup . ?phase spaceo:phaseOf ?object ; spaceo:inOrbit ?orbit . FILTER NOT EXISTS { ?phase spaceo:endsOn ?end } } GROUP BY ?breakup HAVING (COUNT(?object) = 2)
+  expect: [https://mluttikh.github.io/space-object-vocabulary/example/break-up-feng-yun-1c]
+  data: examples/space-objects.ttl
 - question: Which spacecraft were docked to a given space station on a given day?
   phrasings:
     - "Who was visiting Mir on 1 January 1990?"
+  query: |
+    SELECT ?object
+    WHERE { ?phase spaceo:phaseOf ?object ; spaceo:attachedTo/spaceo:partOf* <https://mluttikh.github.io/space-object-vocabulary/example/mir> ; spaceo:beginsOn ?from ; spaceo:endsOn ?until . FILTER (?from <= "1987-05-01"^^xsd:date && ?until >= "1987-05-01"^^xsd:date) }
+  expect: [https://mluttikh.github.io/space-object-vocabulary/example/progress-29]
+  data: examples/space-objects.ttl
 - question: Which phases did a given space object go through, from its launch until now?
   phrasings:
     - "What happened to this object?"
+  query: |
+    SELECT ?phase
+    WHERE { ?phase spaceo:phaseOf <https://mluttikh.github.io/space-object-vocabulary/example/progress-29> ; spaceo:beginsOn ?from } ORDER BY ?from
+  expect: [https://mluttikh.github.io/space-object-vocabulary/example/phase-progress-29-1, https://mluttikh.github.io/space-object-vocabulary/example/phase-progress-29-2]
+  data: examples/space-objects.ttl
 
 # What the ontology must say itself.
 - test: Every Phase is a process
 - test: No Phase is a Space object
 - test: No Break-up is a Fragment
 - test: No Docking is a Spacecraft
+- test: Every Phase phase of exactly 1 Space object
+- test: Every Break-up happened to exactly 1 Space object
+- test: Every Collision happened to at least 2 Space objects

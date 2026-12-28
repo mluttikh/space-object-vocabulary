@@ -15,4 +15,5 @@ spaceo:LaunchSite
     rdfs:subClassOf cco:ont00000192 ;
     adms:status admsstatus:UnderDevelopment ;
     dcterms:subject space:launch-site ;
+    owl:disjointWith spaceo:Organization ;
     rdfs:isDefinedBy space:launches .

@@ -12,7 +12,12 @@ spaceo:ReEntry
     a owl:Class ;
     rdfs:label "Re-entry"@en ;
     skos:definition "The event in which a space object comes back into the atmosphere."@en ;
-    rdfs:subClassOf bfo:0000015 ;
+    rdfs:subClassOf bfo:0000015,
+        [
+            a owl:Restriction ;
+            owl:onProperty spaceo:happenedTo ;
+            owl:someValuesFrom spaceo:SpaceObject
+        ] ;
     adms:status admsstatus:UnderDevelopment ;
     dcterms:subject space:re-entry ;
     rdfs:isDefinedBy space:events .

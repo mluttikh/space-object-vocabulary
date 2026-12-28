@@ -48,6 +48,40 @@ with their notes, examples and relations. The guide names the first classes to m
 **Payload, Space debris and Owner** are kinds of thing here, not roles. A satellite is debris because it stopped working, not because of what it is. So
 in the next step they get a full definition, and termloom can work out itself what belongs to them.
 
+Repaired after termloom 0.23.0: E4–E6.
+
+## Step 4: relations, rules and the first answers
+
+36 relations and 7 individuals. 17 of the relations build on one of BFO or Common Core. HermiT finds no problems, also not together with the example.
+
+**All ten questions have an answer** on a small example with real cases from GCAT ([`examples/space-objects.ttl`](examples/space-objects.ttl)). `termloom validate` asks them on
+every change. The real tables come in the next step.
+
+**What the reasoner works out itself**, from what is written down about one object:
+
+| Case | What is written | What follows |
+|---|---|---|
+| A small satellite with the code of a launch in 1998 | It came from a ship, which a launch in 2026 brought | It was brought by the launch in 2026 |
+| A fragment | It came from a break-up, which happened to a satellite | It came from that satellite, and with its launch. It is space debris |
+| A ship docked to *Kvant* | *Kvant* is part of *Mir* | The ship is attached to *Mir* |
+| A satellite in a phase in which it belongs to an organization | Nothing about an owner | The organization is an owner |
+
+It also refused three mistakes that we made on purpose: launching a catalogue entry, a launch that starts from an organization, and a fragment that is a satellite.
+
+**Choices**
+
+- An owner belongs to a *phase*, so a sale is a new phase. *Owned by* follows, and also holds for earlier owners.
+- The end of operation is a moment, a *process boundary* in BFO. So it can't be a kind of *has participant*, which is for processes only.
+- *Launched from* builds on *occurs in* and not on *occurs at*, because Common Core keeps that one for a *site*, and our launch site is a *Facility*.
+- There is no relation between a rocket stage and its rocket, because no question needs it.
+
+| | What happened | What we did here | What termloom could do |
+|---|---|---|---|
+| E7 | The test *Every Fragment is a Space debris* "doesn't follow yet", and so do two others about a class with a full definition. HermiT does see it | Left the three sentences in, as a test for termloom | Let test cards read full definitions |
+| E8 | A query of a question sees only what is written, not what follows. "Which launch brought it?" had to go from object to object itself, with `spaceo:cameFrom*` | Wrote the queries that way | Say so in the documentation, or offer the reasoner for them |
+| E9 | No command adds a rule or a full definition to a class that exists. Rules need relations, and relations need classes, so this comes up in every new ontology | A script | A command to change a class |
+| E10 | An expected answer in the short form, `spaceid:low-earth-orbit`, never matches, though the documentation says that it does | Wrote the whole address | Compare the short forms too |
+
 ## The data
 
 Counted in GCAT's standard catalogue (release 1.8.9, read on 28 December 2026), to see whether the questions can be answered.

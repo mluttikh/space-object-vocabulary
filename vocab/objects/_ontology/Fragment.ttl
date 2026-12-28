@@ -11,7 +11,12 @@ spaceo:Fragment
     a owl:Class ;
     rdfs:label "Fragment"@en ;
     skos:definition "A piece of a space object that broke up."@en ;
-    rdfs:subClassOf spaceo:SpaceObject ;
+    rdfs:subClassOf spaceo:SpaceObject,
+        [
+            a owl:Restriction ;
+            owl:onProperty spaceo:cameFromBreakUp ;
+            owl:someValuesFrom spaceo:BreakUp
+        ] ;
     adms:status admsstatus:UnderDevelopment ;
     dcterms:subject space:fragment ;
     owl:disjointWith spaceo:Component,

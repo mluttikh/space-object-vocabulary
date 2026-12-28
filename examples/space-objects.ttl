@@ -1,0 +1,360 @@
+@prefix ex: <https://mluttikh.github.io/space-object-vocabulary/example/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix spaceid: <https://mluttikh.github.io/space-object-vocabulary/id/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:aerospace-research
+    a spaceo:Organization ;
+    spaceo:ceasedToExistOn "1992-07-02"^^xsd:date ;
+    spaceo:knownAs "Air Force Systems Command (OAR legacy assets)",
+        "US Air Force Office of Aerospace Research" .
+
+ex:atlas-d
+    a spaceo:LaunchVehicleType ;
+    rdfs:label "Atlas D"@en .
+
+ex:baikonur
+    a spaceo:LaunchSite ;
+    spaceo:knownAs "GIK-5",
+        "NIIP-5" .
+
+ex:break-up-feng-yun-1c
+    a spaceo:BreakUp ;
+    spaceo:happenedOn "2007-01-11"^^xsd:date ;
+    spaceo:happenedTo ex:feng-yun-1c .
+
+ex:cargo-ship
+    a spaceo:Spacecraft ;
+    spaceo:broughtToSpaceBy ex:launch-2026-079 .
+
+ex:cc
+    a spaceo:LaunchSite ;
+    spaceo:knownAs "Cape Canaveral" .
+
+ex:chang-zheng-4b
+    a spaceo:LaunchVehicleType ;
+    rdfs:label "Chang Zheng 4B"@en .
+
+ex:coconut
+    a spaceo:Satellite ;
+    spaceo:cameFrom ex:cargo-ship .
+
+ex:columbia
+    a spaceo:Spacecraft ;
+    spaceo:broughtToSpaceBy ex:launch-1981-034,
+        ex:launch-1981-111 .
+
+ex:end-feng-yun-1c
+    a spaceo:EndOfOperation ;
+    spaceo:happenedOn "2004-04-26"^^xsd:date .
+
+ex:end-ov1-2
+    a spaceo:EndOfOperation ;
+    spaceo:dateKnownToThe "month" ;
+    spaceo:happenedOn "1967-04-01"^^xsd:date .
+
+ex:entry-S12399
+    a spaceo:CatalogueEntry ;
+    spaceo:aboutFlight ex:launch-1981-034 ;
+    spaceo:catalogueNumber "S12399" ;
+    spaceo:describesObject ex:columbia ;
+    spaceo:inCatalogue ex:satcat .
+
+ex:entry-S12953
+    a spaceo:CatalogueEntry ;
+    spaceo:aboutFlight ex:launch-1981-111 ;
+    spaceo:catalogueNumber "S12953" ;
+    spaceo:describesObject ex:columbia ;
+    spaceo:inCatalogue ex:satcat .
+
+ex:entry-S69799
+    a spaceo:CatalogueEntry ;
+    spaceo:catalogueNumber "S69799" ;
+    spaceo:describesObject ex:coconut ;
+    spaceo:inCatalogue ex:satcat ;
+    spaceo:pieceDesignation "1998-067YQ" .
+
+ex:falcon-9
+    a spaceo:LaunchVehicleType ;
+    rdfs:label "Falcon 9"@en .
+
+ex:feng-yun-1c
+    a spaceo:Satellite ;
+    spaceo:broughtToSpaceBy ex:launch-1999-025 ;
+    spaceo:payloadOf ex:launch-1999-025 ;
+    spaceo:stoppedWorkingAt ex:end-feng-yun-1c .
+
+ex:fragment-S29716
+    a spaceo:Fragment ;
+    spaceo:cameFromBreakUp ex:break-up-feng-yun-1c .
+
+ex:fragment-S29733
+    a spaceo:Fragment ;
+    spaceo:cameFromBreakUp ex:break-up-feng-yun-1c .
+
+ex:fragment-S29734
+    a spaceo:Fragment ;
+    spaceo:cameFromBreakUp ex:break-up-feng-yun-1c .
+
+ex:ksc
+    a spaceo:LaunchSite ;
+    spaceo:knownAs "Kennedy Space Center" .
+
+ex:kvant
+    a spaceo:Spacecraft ;
+    spaceo:broughtToSpaceBy ex:launch-1987-030 ;
+    spaceo:partOf ex:mir .
+
+ex:launch-1965-078
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "1965-10-05"^^xsd:date ;
+    spaceo:hasOutcome spaceid:success ;
+    spaceo:launchDesignation "1965-078" ;
+    spaceo:launchedFrom ex:v ;
+    spaceo:launchedWith ex:rocket-1965-078 .
+
+ex:launch-1981-034
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "1981-04-12"^^xsd:date ;
+    spaceo:hasOutcome spaceid:success ;
+    spaceo:launchDesignation "1981-034" ;
+    spaceo:launchedFrom ex:ksc ;
+    spaceo:launchedWith ex:rocket-1981-034 .
+
+ex:launch-1981-111
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "1981-11-12"^^xsd:date ;
+    spaceo:hasOutcome spaceid:success ;
+    spaceo:launchDesignation "1981-111" ;
+    spaceo:launchedFrom ex:ksc ;
+    spaceo:launchedWith ex:rocket-1981-111 .
+
+ex:launch-1986-017
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "1986-02-19"^^xsd:date ;
+    spaceo:hasOutcome spaceid:success ;
+    spaceo:launchDesignation "1986-017" ;
+    spaceo:launchedFrom ex:baikonur ;
+    spaceo:launchedWith ex:rocket-1986-017 .
+
+ex:launch-1986-F07
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "1986-11-29"^^xsd:date ;
+    spaceo:hasOutcome spaceid:failure ;
+    spaceo:launchDesignation "1986-F07" ;
+    spaceo:launchedFrom ex:baikonur ;
+    spaceo:launchedWith ex:rocket-1986-F07 .
+
+ex:launch-1987-030
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "1987-03-31"^^xsd:date ;
+    spaceo:hasOutcome spaceid:success ;
+    spaceo:launchDesignation "1987-030" ;
+    spaceo:launchedFrom ex:baikonur ;
+    spaceo:launchedWith ex:rocket-1987-030 .
+
+ex:launch-1987-034
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "1987-04-21"^^xsd:date ;
+    spaceo:hasOutcome spaceid:success ;
+    spaceo:launchDesignation "1987-034" ;
+    spaceo:launchedFrom ex:baikonur ;
+    spaceo:launchedWith ex:rocket-1987-034 .
+
+ex:launch-1998-067
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "1998-11-20"^^xsd:date ;
+    spaceo:hasOutcome spaceid:success ;
+    spaceo:launchDesignation "1998-067" ;
+    spaceo:launchedFrom ex:baikonur ;
+    spaceo:launchedWith ex:rocket-1998-067 .
+
+ex:launch-1999-025
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "1999-05-10"^^xsd:date ;
+    spaceo:hasOutcome spaceid:success ;
+    spaceo:launchDesignation "1999-025" ;
+    spaceo:launchedFrom ex:tysc ;
+    spaceo:launchedWith ex:rocket-1999-025 .
+
+ex:launch-2015-F02
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "2015-06-28"^^xsd:date ;
+    spaceo:hasOutcome spaceid:failure ;
+    spaceo:launchDesignation "2015-F02" ;
+    spaceo:launchedFrom ex:cc ;
+    spaceo:launchedWith ex:rocket-2015-F02 .
+
+ex:launch-2026-079
+    a spaceo:OrbitalLaunch ;
+    spaceo:happenedOn "2026-04-11"^^xsd:date ;
+    spaceo:hasOutcome spaceid:success ;
+    spaceo:launchDesignation "2026-079" ;
+    spaceo:launchedFrom ex:cc ;
+    spaceo:launchedWith ex:rocket-2026-079 .
+
+ex:mir
+    a spaceo:SpaceStation ;
+    spaceo:broughtToSpaceBy ex:launch-1986-017 .
+
+ex:orbit-1
+    a spaceo:Orbit ;
+    spaceo:hasOrbitType spaceid:low-earth-orbit .
+
+ex:orbit-2
+    a spaceo:Orbit ;
+    spaceo:hasOrbitType spaceid:low-earth-orbit .
+
+ex:orbit-3
+    a spaceo:Orbit ;
+    spaceo:hasOrbitType spaceid:geosynchronous-orbit .
+
+ex:ov1-2
+    a spaceo:Satellite ;
+    spaceo:broughtToSpaceBy ex:launch-1965-078 ;
+    spaceo:stoppedWorkingAt ex:end-ov1-2 .
+
+ex:phase-S29716
+    a spaceo:Phase ;
+    spaceo:beginsOn "2007-01-11"^^xsd:date ;
+    spaceo:endsOn "2007-02-06"^^xsd:date ;
+    spaceo:endsWith ex:re-entry-S29716 ;
+    spaceo:inOrbit ex:orbit-1 ;
+    spaceo:phaseOf ex:fragment-S29716 .
+
+ex:phase-S29733
+    a spaceo:Phase ;
+    spaceo:beginsOn "2007-01-11"^^xsd:date ;
+    spaceo:inOrbit ex:orbit-1 ;
+    spaceo:phaseOf ex:fragment-S29733 .
+
+ex:phase-S29734
+    a spaceo:Phase ;
+    spaceo:beginsOn "2007-01-11"^^xsd:date ;
+    spaceo:inOrbit ex:orbit-1 ;
+    spaceo:phaseOf ex:fragment-S29734 .
+
+ex:phase-coconut
+    a spaceo:Phase ;
+    spaceo:beginsOn "2026-07-02"^^xsd:date ;
+    spaceo:inOrbit ex:orbit-2 ;
+    spaceo:phaseOf ex:coconut .
+
+ex:phase-feng-yun-1c
+    a spaceo:Phase ;
+    spaceo:beginsOn "1999-05-10"^^xsd:date ;
+    spaceo:endsOn "2007-01-11"^^xsd:date ;
+    spaceo:endsWith ex:break-up-feng-yun-1c ;
+    spaceo:inOrbit ex:orbit-1 ;
+    spaceo:phaseOf ex:feng-yun-1c .
+
+ex:phase-ov1-2
+    a spaceo:Phase ;
+    spaceo:beginsOn "1965-10-05"^^xsd:date ;
+    spaceo:belongsTo ex:aerospace-research ;
+    spaceo:inOrbit ex:orbit-1 ;
+    spaceo:phaseOf ex:ov1-2 .
+
+ex:phase-progress-29-1
+    a spaceo:Phase ;
+    spaceo:beginsOn "1987-04-21"^^xsd:date ;
+    spaceo:endsOn "1987-04-23"^^xsd:date ;
+    spaceo:phaseOf ex:progress-29 .
+
+ex:phase-progress-29-2
+    a spaceo:Phase ;
+    spaceo:attachedTo ex:kvant ;
+    spaceo:beginsOn "1987-04-23"^^xsd:date ;
+    spaceo:endsOn "1987-05-11"^^xsd:date ;
+    spaceo:phaseOf ex:progress-29 .
+
+ex:phase-tongxin-26a
+    a spaceo:Phase ;
+    spaceo:beginsOn "2026-06-23"^^xsd:date ;
+    spaceo:belongsTo ex:strategic-support ;
+    spaceo:inOrbit ex:orbit-3 ;
+    spaceo:phaseOf ex:tongxin-26a .
+
+ex:progress-29
+    a spaceo:Spacecraft ;
+    spaceo:broughtToSpaceBy ex:launch-1987-034 .
+
+ex:proton-k
+    a spaceo:LaunchVehicleType ;
+    rdfs:label "Proton-K"@en .
+
+ex:re-entry-S29716
+    a spaceo:ReEntry ;
+    spaceo:happenedTo ex:fragment-S29716 .
+
+ex:rocket-1965-078
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:atlas-d .
+
+ex:rocket-1981-034
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:space-shuttle .
+
+ex:rocket-1981-111
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:space-shuttle .
+
+ex:rocket-1986-017
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:proton-k .
+
+ex:rocket-1986-F07
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:proton-k .
+
+ex:rocket-1987-030
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:proton-k .
+
+ex:rocket-1987-034
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:soyuz-u2 .
+
+ex:rocket-1998-067
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:proton-k .
+
+ex:rocket-1999-025
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:chang-zheng-4b .
+
+ex:rocket-2015-F02
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:falcon-9 .
+
+ex:rocket-2026-079
+    a spaceo:LaunchVehicle ;
+    spaceo:builtTo ex:falcon-9 .
+
+ex:satcat
+    a spaceo:Catalogue .
+
+ex:soyuz-u2
+    a spaceo:LaunchVehicleType ;
+    rdfs:label "Soyuz-U2"@en .
+
+ex:space-shuttle
+    a spaceo:LaunchVehicleType ;
+    rdfs:label "Space Shuttle"@en .
+
+ex:strategic-support
+    a spaceo:Organization ;
+    spaceo:knownAs "Military Aerospace Force",
+        "Strategic Support Troops" .
+
+ex:tongxin-26a
+    a spaceo:Satellite .
+
+ex:tysc
+    a spaceo:LaunchSite ;
+    spaceo:knownAs "Taiyuan" .
+
+ex:v
+    a spaceo:LaunchSite ;
+    spaceo:knownAs "Vandenberg" .

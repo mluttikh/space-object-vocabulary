@@ -16,4 +16,15 @@ spaceo:Payload
         spaceo:SpaceObject ;
     adms:status admsstatus:UnderDevelopment ;
     dcterms:subject space:payload ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            spaceo:SpaceObject
+            [
+                a owl:Restriction ;
+                owl:onProperty spaceo:payloadOf ;
+                owl:someValuesFrom spaceo:Launch
+            ]
+        )
+    ] ;
     rdfs:isDefinedBy space:objects .

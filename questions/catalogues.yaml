@@ -3,8 +3,14 @@
   phrasings:
     - "Which catalogue entries are about the same object?"
   onboarding: true
+  query: |
+    SELECT ?object
+    WHERE { ?entry spaceo:describesObject ?object } GROUP BY ?object HAVING (COUNT(?entry) = 2)
+  expect: [https://mluttikh.github.io/space-object-vocabulary/example/columbia]
+  data: examples/space-objects.ttl
 
 # What the ontology must say itself.
 - test: Every Catalogue entry is an Information Content Entity
 - test: No Catalogue entry is a Launch
 - test: No Catalogue is a Catalogue entry
+- test: Every Catalogue entry describes object exactly 1 Space object

@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+spaceo:stoppedWorkingAt
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "stopped working at"@en ;
+    skos:definition "The moment at which a spacecraft stopped doing the work that it was made for."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Spacecraft ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range spaceo:EndOfOperation .

@@ -3,7 +3,19 @@
   phrasings:
     - "Where is it the most crowded?"
   onboarding: true
+  query: |
+    SELECT ?type (COUNT(?object) AS ?objects) (AVG(?isDebris) AS ?share)
+    WHERE {
+      ?phase spaceo:phaseOf ?object ; spaceo:inOrbit/spaceo:hasOrbitType ?type .
+      FILTER NOT EXISTS { ?phase spaceo:endsOn ?end }
+      BIND(IF(EXISTS { ?object spaceo:stoppedWorkingAt ?moment }
+        || EXISTS { ?object a ?kind FILTER(?kind IN (spaceo:Fragment, spaceo:Component, spaceo:RocketStage)) }, 1, 0) AS ?isDebris)
+    } GROUP BY ?type HAVING (COUNT(?object) = 4 && AVG(?isDebris) = 0.75)
+  expect: [https://mluttikh.github.io/space-object-vocabulary/id/low-earth-orbit]
+  data: examples/space-objects.ttl
 
 # What the ontology must say itself.
 - test: No Orbit is a Space object
 - test: No Orbit is a Phase
+- test: Every Orbit has orbit type exactly 1 Orbit type
+- test: Low Earth orbit is an Orbit type

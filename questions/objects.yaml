@@ -3,6 +3,11 @@
   phrasings:
     - "How many dead satellites are up there?"
   onboarding: true
+  query: |
+    SELECT ?object
+    WHERE { ?object a spaceo:Satellite ; spaceo:stoppedWorkingAt ?moment . ?phase spaceo:phaseOf ?object ; spaceo:inOrbit ?orbit . FILTER NOT EXISTS { ?phase spaceo:endsOn ?end } }
+  expect: [https://mluttikh.github.io/space-object-vocabulary/example/ov1-2]
+  data: examples/space-objects.ttl
 
 # What the ontology must say itself.
 - test: Every Satellite is a Spacecraft
@@ -13,3 +18,7 @@
 - test: No Fragment is a Rocket stage
 - test: No Space object is a Catalogue entry
 - test: No Space object is a Launch
+- test: Every Fragment is a Space debris
+- test: Every Rocket stage is a Space debris
+- test: Every Payload is a Space object
+- test: Every Fragment came from break-up a Break-up

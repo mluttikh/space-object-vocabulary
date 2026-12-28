@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceid: <https://mluttikh.github.io/space-object-vocabulary/id/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+spaceid:transfer-orbit
+    a owl:NamedIndividual,
+        spaceo:OrbitType ;
+    rdfs:label "Transfer orbit"@en ;
+    skos:definition "The orbit type of long, narrow paths that are used to get from a low orbit to a geosynchronous one."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:transfer-orbit ;
+    rdfs:isDefinedBy space:orbits .

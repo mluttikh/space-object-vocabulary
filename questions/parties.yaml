@@ -3,7 +3,13 @@
   phrasings:
     - "Which satellites have outlived their owner?"
   onboarding: true
+  query: |
+    SELECT ?object
+    WHERE { ?object a spaceo:Satellite . ?phase spaceo:phaseOf ?object ; spaceo:inOrbit ?orbit . FILTER NOT EXISTS { ?phase spaceo:endsOn ?end } ?phase spaceo:belongsTo/spaceo:ceasedToExistOn ?gone }
+  expect: [https://mluttikh.github.io/space-object-vocabulary/example/ov1-2]
+  data: examples/space-objects.ttl
 
 # What the ontology must say itself.
 - test: Every Owner is an Organization
 - test: No Phase is an Organization
+- test: Every Owner owns a Space object

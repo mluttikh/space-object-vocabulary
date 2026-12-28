@@ -2,8 +2,8 @@
 
 What the words mean in a catalogue of satellites, rocket stages and debris, and of the launches that brought them to space.
 
-**Status: words and classes.** An AI helped to write the names and definitions, and nobody who works with space objects has checked
-them yet. There are no relations yet, so it can't answer its questions.
+**Status: words, classes and relations.** An AI helped to write the names and definitions, and nobody who works with space objects has checked
+them yet. It answers its questions on a small example. The tables with all objects follow.
 
 | Module | What is in it |
 |---|---|

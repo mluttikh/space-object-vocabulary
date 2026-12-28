@@ -14,4 +14,23 @@ spaceo:SpaceDebris
     rdfs:subClassOf spaceo:SpaceObject ;
     adms:status admsstatus:UnderDevelopment ;
     dcterms:subject space:space-debris ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            spaceo:SpaceObject
+            [
+                a owl:Class ;
+                owl:unionOf (
+                    spaceo:Fragment
+                    spaceo:Component
+                    spaceo:RocketStage
+                    [
+                        a owl:Restriction ;
+                        owl:onProperty spaceo:stoppedWorkingAt ;
+                        owl:someValuesFrom spaceo:EndOfOperation
+                    ]
+                )
+            ]
+        )
+    ] ;
     rdfs:isDefinedBy space:objects .

@@ -14,4 +14,15 @@ spaceo:Owner
     rdfs:subClassOf spaceo:Organization ;
     adms:status admsstatus:UnderDevelopment ;
     dcterms:subject space:owner ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            spaceo:Organization
+            [
+                a owl:Restriction ;
+                owl:onProperty spaceo:owns ;
+                owl:someValuesFrom spaceo:SpaceObject
+            ]
+        )
+    ] ;
     rdfs:isDefinedBy space:parties .

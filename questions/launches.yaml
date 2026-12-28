@@ -3,12 +3,27 @@
   phrasings:
     - "On which rocket did this small satellite go up, when it was released from a space station?"
   onboarding: true
+  query: |
+    SELECT ?launch
+    WHERE { ?entry spaceo:catalogueNumber "S69799" ; spaceo:describesObject/spaceo:cameFrom*/spaceo:broughtToSpaceBy ?launch }
+  expect: [https://mluttikh.github.io/space-object-vocabulary/example/launch-2026-079]
+  data: examples/space-objects.ttl
 - question: For each launch vehicle type, which share of the orbital launches had success as their outcome?
   phrasings:
     - "Which rockets are the most reliable?"
+  query: |
+    SELECT ?type (AVG(IF(?outcome = spaceid:success, 1, 0)) AS ?share)
+    WHERE { ?launch a spaceo:OrbitalLaunch ; spaceo:hasOutcome ?outcome ; spaceo:launchedWith/spaceo:builtTo ?type } GROUP BY ?type ORDER BY DESC(?share)
+  expect: [https://mluttikh.github.io/space-object-vocabulary/example/proton-k, https://mluttikh.github.io/space-object-vocabulary/example/falcon-9]
+  data: examples/space-objects.ttl
 - question: How many orbital launches started from each launch site, whatever its name was at the time?
   phrasings:
     - "Which spaceport is the busiest?"
+  query: |
+    SELECT ?site (COUNT(?launch) AS ?launches)
+    WHERE { ?launch a spaceo:OrbitalLaunch ; spaceo:launchedFrom ?site } GROUP BY ?site HAVING (COUNT(?launch) = 5)
+  expect: [https://mluttikh.github.io/space-object-vocabulary/example/baikonur]
+  data: examples/space-objects.ttl
 
 # What the ontology must say itself.
 - test: Every Orbital launch is a Planned Act
@@ -16,3 +31,7 @@
 - test: No Launch is a Launch vehicle
 - test: No Launch vehicle is a Launch vehicle type
 - test: No Launch site is a Launch
+- test: Every Space object brought to space by a Launch
+- test: Every Launch launched with exactly 1 Launch vehicle
+- test: Every Launch vehicle built to exactly 1 Launch vehicle type
+- test: No Launch site is an Organization
