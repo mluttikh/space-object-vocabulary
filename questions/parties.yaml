@@ -1,0 +1,5 @@
+# What the module Organizations must be able to answer.
+- question: Which satellites are still in orbit, although their owner doesn't exist any more?
+  phrasings:
+    - "Which satellites have outlived their owner?"
+  onboarding: true

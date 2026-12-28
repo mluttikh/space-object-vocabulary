@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:launch-vehicle
+    a skos:Concept ;
+    skos:prefLabel "Launch vehicle"@en ;
+    skos:altLabel "Carrier rocket"@en,
+        "Launcher"@en ;
+    skos:definition "A rocket that brings payloads to space."@en ;
+    skos:scopeNote "One rocket, not the design that it was built to. \"Falcon 9\" is a launch vehicle type."@en ;
+    skos:example "The one rocket that launched Sputnik 1"@en ;
+    skos:related space:launch,
+        space:launch-vehicle-type,
+        space:rocket-stage ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .

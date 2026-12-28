@@ -1,0 +1,11 @@
+# What the module Launches must be able to answer.
+- question: Which launch brought a given space object to space?
+  phrasings:
+    - "On which rocket did this small satellite go up, when it was released from a space station?"
+  onboarding: true
+- question: For each launch vehicle type, which share of the orbital launches had success as their outcome?
+  phrasings:
+    - "Which rockets are the most reliable?"
+- question: How many orbital launches started from each launch site, whatever its name was at the time?
+  phrasings:
+    - "Which spaceport is the busiest?"

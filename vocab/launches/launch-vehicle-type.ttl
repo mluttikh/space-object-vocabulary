@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:launch-vehicle-type
+    a skos:Concept ;
+    skos:prefLabel "Launch vehicle type"@en ;
+    skos:altLabel "Rocket type"@en ;
+    skos:hiddenLabel "rocket model"@en ;
+    skos:definition "A design that launch vehicles are built to."@en ;
+    skos:scopeNote "A type isn't launched, the rockets of that type are. So how often it fails is a share of launches."@en ;
+    skos:example "Falcon 9"@en,
+        "Soyuz-U"@en ;
+    skos:related space:launch-vehicle ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .

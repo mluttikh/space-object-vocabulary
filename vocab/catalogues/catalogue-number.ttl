@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:catalogue-number
+    a skos:Concept ;
+    skos:prefLabel "Catalogue number"@en ;
+    skos:altLabel "Catalog number"@en ;
+    skos:hiddenLabel "NORAD ID"@en,
+        "SATCAT number"@en ;
+    skos:definition "A number that identifies one entry in a catalogue."@en ;
+    skos:scopeNote "Each catalogue has its own numbers."@en ;
+    skos:example "S00005"@en ;
+    skos:related space:catalogue-entry,
+        space:launch-designation,
+        space:piece-designation ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .

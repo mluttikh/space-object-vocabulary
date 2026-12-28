@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:suborbital-launch
+    a skos:Concept ;
+    skos:prefLabel "Suborbital launch"@en ;
+    skos:hiddenLabel "sub-orbital launch"@en ;
+    skos:definition "A launch that is meant to go up and come down again without going around the Earth."@en ;
+    skos:scopeNote "Most launches in history are suborbital, such as those of sounding rockets and missile tests."@en ;
+    skos:example "A flight that measures the upper air for ten minutes"@en ;
+    skos:broader space:launch ;
+    skos:related space:orbital-launch ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .

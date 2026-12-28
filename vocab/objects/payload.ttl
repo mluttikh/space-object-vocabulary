@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:payload
+    a skos:Concept ;
+    skos:prefLabel "Payload"@en ;
+    skos:definition "A space object that a launch was meant to bring to space."@en ;
+    skos:scopeNote "The word says why the object was on the rocket, not what it is. Most payloads are spacecraft, but a ball to test a radar with is one too."@en ;
+    skos:example "The Hubble Space Telescope on its launch in 1990"@en ;
+    skos:broader space:space-object ;
+    skos:related space:launch,
+        space:spacecraft ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .

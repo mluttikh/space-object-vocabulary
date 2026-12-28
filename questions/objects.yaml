@@ -1,0 +1,5 @@
+# What the module Objects must be able to answer.
+- question: Which satellites are still in orbit, although they don't work any more?
+  phrasings:
+    - "How many dead satellites are up there?"
+  onboarding: true

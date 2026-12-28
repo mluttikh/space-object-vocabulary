@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:space-debris
+    a skos:Concept ;
+    skos:prefLabel "Space debris"@en ;
+    skos:altLabel "Orbital debris"@en,
+        "Space junk"@en ;
+    skos:hiddenLabel "space waste"@en ;
+    skos:definition "A space object that has no use any more, or never had one."@en ;
+    skos:scopeNote "Fragments, used rocket stages and components are space debris, and so is a satellite that stopped working. In some data \"debris\" means only fragments."@en ;
+    skos:example "A satellite that ran out of power, but still goes around the Earth"@en ;
+    skos:broader space:space-object ;
+    skos:related space:end-of-operation,
+        space:fragment ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .

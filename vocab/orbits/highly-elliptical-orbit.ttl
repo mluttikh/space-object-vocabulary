@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:highly-elliptical-orbit
+    a skos:Concept ;
+    skos:prefLabel "Highly elliptical orbit"@en ;
+    skos:hiddenLabel "HEO"@en ;
+    skos:definition "The orbit type of long, narrow paths that come close to the Earth on one side and go far away on the other."@en ;
+    skos:scopeNote "Paths that lead to a geosynchronous orbit are a type of their own: transfer orbit."@en ;
+    skos:example "A satellite that hangs above the far north for hours"@en ;
+    skos:broader space:orbit-type ;
+    skos:related space:transfer-orbit ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .

@@ -1,0 +1,99 @@
+# termloom project configuration. See README.md for how to work in this repository.
+title: Space Object Vocabulary
+description: What the words mean in a catalogue of satellites, rocket stages and debris, and of the launches that brought them to space.
+
+# Every term's identifier is base_iri + id. Choose these once; never change them later.
+base_iri: https://mluttikh.github.io/space-object-vocabulary/def/
+prefix: space
+
+# The first language is the default. Add more for translations, e.g. [en, nl, de].
+languages: [en]
+
+github:
+  repo: mluttikh/space-object-vocabulary   # owner/name; enables the feedback buttons and "view on GitHub" links
+  branch: main
+  path: ""         # folder of this project inside the repository, if not the root
+  host: github.com # github.com, <company>.ghe.com, or the address of your GitHub Enterprise Server
+
+site:
+  url: ""   # address of the published site; 'termloom setup-github' fills it in
+  # branch:  the gh-pages branch holds the site and a preview of every pull request (default)
+  # actions: GitHub's own Pages deployment, official site only, for organisations whose rules
+  #          don't allow workflows to update any branch
+  publishing: branch
+  # true: the Network page, every term and class as a dot, coloured for what needs attention
+  network: false
+
+# Feedback without a GitHub account: the address of your feedback bot (see feedback-bot/README.md).
+# When empty, the feedback buttons open GitHub's own issue forms.
+feedback:
+  endpoint: ""
+  turnstile_site_key: ""   # optional, for Cloudflare Turnstile spam protection
+
+# Folders with SHACL rules that every term must satisfy.
+shapes: [shapes]
+
+# Extra prefixes for links to other vocabularies, e.g.  wd: http://www.wikidata.org/entity/
+prefixes: {}
+
+# Ready for data and AI (termloom readiness --ai): the checks that count (all when left out), the lowest
+# score the Ontology checks workflow accepts, and abbreviations names may use.
+# readiness:
+#   ai:
+#     checks: [definition, names, synonyms, datatype, owner, approved, ai-checked, disambiguated, clean-text, guidance, prefixes]
+#     minimum: 80
+#     allow: [SKU, ETA]
+
+# Modules: each has its own folder, steward and aim: vocabulary (shared words) or ontology (also classes and rules).
+modules:
+  - id: objects
+    title: "Objects"
+    path: vocab/objects
+    aim: ontology
+    steward: "@mluttikh"
+    description: "The things that people brought to space, and the pieces that came from them."
+  - id: launches
+    title: "Launches"
+    path: vocab/launches
+    aim: ontology
+    steward: "@mluttikh"
+    description: "How things get to space: rockets, launch sites, and how a launch turned out."
+  - id: events
+    title: "Events and phases"
+    path: vocab/events
+    aim: ontology
+    steward: "@mluttikh"
+    description: "What happens to an object after its launch, and the phases between those events."
+  - id: orbits
+    title: "Orbits"
+    path: vocab/orbits
+    aim: ontology
+    steward: "@mluttikh"
+    description: "The paths that objects follow, and the types they are divided into."
+  - id: parties
+    title: "Organizations"
+    path: vocab/parties
+    aim: ontology
+    steward: "@mluttikh"
+    description: "Who objects belong to, also after an organization changed its name."
+  - id: catalogues
+    title: "Catalogues"
+    path: vocab/catalogues
+    aim: ontology
+    steward: "@mluttikh"
+    description: "What a catalogue writes down about objects, and the numbers it gives them."
+# The top-level ontology that the classes build on (termloom foundation).
+foundation: cco
+
+# Ontologies and vocabularies used read-only (termloom external add).
+external:
+  - prefix: bfo
+    namespace: "http://purl.obolibrary.org/obo/BFO_"
+    title: "Basic Formal Ontology"
+    version: "2020"
+    source: "https://raw.githubusercontent.com/BFO-ontology/BFO-2020/release-2024-01-29/src/owl/bfo-core.ttl"
+  - prefix: cco
+    namespace: "https://www.commoncoreontologies.org/"
+    title: "Common Core Ontologies"
+    version: "2.2"
+    source: "https://raw.githubusercontent.com/CommonCoreOntology/CommonCoreOntologies/v2.2/src/cco-merged/CommonCoreOntologiesMerged.ttl"

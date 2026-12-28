@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:orbital-launch
+    a skos:Concept ;
+    skos:prefLabel "Orbital launch"@en ;
+    skos:definition "A launch that is meant to bring something into an orbit, or farther away."@en ;
+    skos:scopeNote "What counts is the aim. A launch that failed on its way to an orbit is an orbital launch too."@en ;
+    skos:example "A launch that brings a crew to a space station"@en ;
+    skos:broader space:launch ;
+    skos:related space:orbit,
+        space:suborbital-launch ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .

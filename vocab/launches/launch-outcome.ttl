@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:launch-outcome
+    a skos:Concept ;
+    skos:prefLabel "Launch outcome"@en ;
+    skos:altLabel "Launch result"@en ;
+    skos:hiddenLabel "failure"@en,
+        "success"@en ;
+    skos:definition "How well a launch did what it was meant to do."@en ;
+    skos:scopeNote "For an orbital launch, what counts is whether the payload reached an orbit that it can use. Whether the payload works after that is not part of it."@en ;
+    skos:example "Success"@en,
+        "failure"@en ;
+    skos:related space:launch,
+        space:orbital-launch ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .

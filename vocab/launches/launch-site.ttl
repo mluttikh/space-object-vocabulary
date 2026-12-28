@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:launch-site
+    a skos:Concept ;
+    skos:prefLabel "Launch site"@en ;
+    skos:altLabel "Cosmodrome"@en,
+        "Spaceport"@en ;
+    skos:definition "A place with the buildings and equipment that rockets are launched from."@en ;
+    skos:scopeNote "A site stays the same place when it gets another name. A ship or an aircraft that launches rockets is not a site."@en ;
+    skos:example "Baikonur"@en,
+        "Cape Canaveral"@en ;
+    skos:related space:launch ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .

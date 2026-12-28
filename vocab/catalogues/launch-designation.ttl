@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:launch-designation
+    a skos:Concept ;
+    skos:prefLabel "Launch designation"@en ;
+    skos:altLabel "International designation"@en ;
+    skos:hiddenLabel "COSPAR ID"@en ;
+    skos:definition "A code for a launch: the year, and the number of the launch in that year."@en ;
+    skos:scopeNote "Launches that didn't reach an orbit have no international one. Some catalogues make their own for those."@en ;
+    skos:example "1998-067"@en ;
+    skos:related space:launch,
+        space:piece-designation ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .

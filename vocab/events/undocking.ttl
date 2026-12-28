@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:undocking
+    a skos:Concept ;
+    skos:prefLabel "Undocking"@en ;
+    skos:hiddenLabel "departure"@en ;
+    skos:definition "The event in which two spacecraft that were joined in space come apart again."@en ;
+    skos:scopeNote "What was never docked can't undock: a satellite that leaves the ship that brought it is a separation."@en ;
+    skos:example "A crew ship leaving a space station"@en ;
+    skos:related space:docking ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .

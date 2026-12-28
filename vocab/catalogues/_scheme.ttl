@@ -1,0 +1,7 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:catalogues
+    a skos:ConceptScheme ;
+    skos:prefLabel "Catalogues"@en ;
+    skos:definition "What a catalogue writes down about objects, and the numbers it gives them."@en .

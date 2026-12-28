@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:orbit
+    a skos:Concept ;
+    skos:prefLabel "Orbit"@en ;
+    skos:hiddenLabel "trajectory"@en ;
+    skos:definition "The path that a space object follows around the Earth or another body in space."@en ;
+    skos:scopeNote "An orbit changes all the time, so a catalogue gives it for one date. Two objects can follow almost the same orbit."@en ;
+    skos:example "The path of a space station around the Earth"@en ;
+    skos:related space:orbit-type,
+        space:space-object ;
+    skos:topConceptOf space:orbits ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .

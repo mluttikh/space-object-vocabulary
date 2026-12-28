@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:space-object
+    a skos:Concept ;
+    skos:prefLabel "Space object"@en ;
+    skos:altLabel "Artificial space object"@en ;
+    skos:definition "A thing that people made, or a piece of such a thing, that is or was in space."@en ;
+    skos:scopeNote "Stones, comets and planets don't count. One object can have several catalogue entries, and is still one object."@en ;
+    skos:example "The International Space Station"@en,
+        "a lost glove"@en ;
+    skos:topConceptOf space:objects ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .

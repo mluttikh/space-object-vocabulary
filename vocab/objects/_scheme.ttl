@@ -1,0 +1,7 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:objects
+    a skos:ConceptScheme ;
+    skos:prefLabel "Objects"@en ;
+    skos:definition "The things that people brought to space, and the pieces that came from them."@en .

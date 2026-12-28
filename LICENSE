@@ -1,0 +1,9 @@
+Space Object Vocabulary, (c) 2026 the contributors of mluttikh/space-object-vocabulary
+
+This vocabulary is licensed under the Creative Commons Attribution 4.0 International license (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The folder external has ontologies of others, which this license doesn't cover:
+- external/bfo.ttl: the Basic Formal Ontology 2020, https://github.com/BFO-ontology/BFO-2020, under CC BY 4.0.
+- external/cco.ttl: the Common Core Ontologies 2.2, https://github.com/CommonCoreOntology/CommonCoreOntologies,
+  under the BSD 3-Clause license.

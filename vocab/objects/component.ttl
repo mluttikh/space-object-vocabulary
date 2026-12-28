@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:component
+    a skos:Concept ;
+    skos:prefLabel "Component"@en ;
+    skos:definition "A part of a spacecraft or rocket that came loose in one piece, and is followed as an object of its own."@en ;
+    skos:scopeNote "Most components were meant to come loose. A piece that broke off is a fragment."@en ;
+    skos:example "A lens cap"@en,
+        "a clamp that held a satellite on its rocket"@en ;
+    skos:broader space:space-object ;
+    skos:related space:fragment,
+        space:separation ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .

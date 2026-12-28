@@ -1,0 +1,7 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:orbits
+    a skos:ConceptScheme ;
+    skos:prefLabel "Orbits"@en ;
+    skos:definition "The paths that objects follow, and the types they are divided into."@en .

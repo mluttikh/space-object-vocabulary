@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:orbit-type
+    a skos:Concept ;
+    skos:prefLabel "Orbit type"@en ;
+    skos:altLabel "Orbital regime"@en ;
+    skos:hiddenLabel "orbit class"@en ;
+    skos:definition "A kind of orbit, by its height, its shape and the time that it takes to go round."@en ;
+    skos:scopeNote "The limits between the types are agreements, and other catalogues choose other ones."@en ;
+    skos:example "Low Earth orbit"@en ;
+    skos:related space:orbit ;
+    skos:topConceptOf space:orbits ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .

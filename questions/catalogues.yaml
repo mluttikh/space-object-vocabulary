@@ -1,0 +1,5 @@
+# What the module Catalogues must be able to answer.
+- question: How many different space objects are there in the catalogue, when one that flew twice counts once?
+  phrasings:
+    - "Which catalogue entries are about the same object?"
+  onboarding: true

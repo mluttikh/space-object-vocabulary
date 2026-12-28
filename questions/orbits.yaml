@@ -1,0 +1,5 @@
+# What the module Orbits must be able to answer.
+- question: How many space objects are there now in each orbit type, and which share of them is space debris?
+  phrasings:
+    - "Where is it the most crowded?"
+  onboarding: true

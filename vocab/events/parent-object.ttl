@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:parent-object
+    a skos:Concept ;
+    skos:prefLabel "Parent object"@en ;
+    skos:definition "The space object that another space object came from."@en ;
+    skos:scopeNote "An object is the parent of what came loose or broke off. From parent to parent you get back to the rocket, and so to the right launch."@en ;
+    skos:example "The space station that a small satellite was released from"@en ;
+    skos:related space:fragment,
+        space:separation ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .

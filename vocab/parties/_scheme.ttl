@@ -1,0 +1,7 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:parties
+    a skos:ConceptScheme ;
+    skos:prefLabel "Organizations"@en ;
+    skos:definition "Who objects belong to, also after an organization changed its name."@en .

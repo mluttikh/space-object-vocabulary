@@ -1,0 +1,11 @@
+# What the module Events and phases must be able to answer.
+- question: Which break-ups left the most fragments that are still in orbit?
+  phrasings:
+    - "Which explosions and collisions made the most debris?"
+  onboarding: true
+- question: Which spacecraft were docked to a given space station on a given day?
+  phrasings:
+    - "Who was visiting Mir on 1 January 1990?"
+- question: Which phases did a given space object go through, from its launch until now?
+  phrasings:
+    - "What happened to this object?"

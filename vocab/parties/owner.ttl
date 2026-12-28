@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:owner
+    a skos:Concept ;
+    skos:prefLabel "Owner"@en ;
+    skos:definition "The organization that a space object belongs to."@en ;
+    skos:scopeNote "An organization is an owner only because of the objects it has, and only as long as it has them."@en ;
+    skos:example "A television company that has three satellites"@en ;
+    skos:related space:change-of-owner,
+        space:organization,
+        space:satellite ;
+    skos:topConceptOf space:parties ;
+    skos:inScheme space:parties ;
+    adms:status admsstatus:UnderDevelopment .
