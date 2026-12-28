@@ -88,11 +88,13 @@ All test sentences hold now.
 ## Step 5: the tables
 
 The tables are in the repository `space-object-mart`, with real answers to all ten questions. Its `FINDINGS.md` has them, and finding E11. The tables
-ask for five terms that aren't here yet: mass, success share, perigee, apogee and inclination.
+asked for five terms that weren't here yet: *Initial mass*, *Success share*, *Perigee*, *Apogee* and *Inclination*. So there are 49 now.
 
 ## The data
 
 Counted in GCAT's standard catalogue (release 1.8.9, read on 28 December 2026), to see whether the questions can be answered.
+
+The part of the catalogue with numbers from 100,000 isn't counted, so this is the state of about July 2026.
 
 - **63 satellites in orbit have outlived their owner.** Of many more, only the name of the owner ended, and the organization goes on under another one.
 - **681 objects have the code of another launch** than the one that brought them. Most of those have the code of the first part of the International Space

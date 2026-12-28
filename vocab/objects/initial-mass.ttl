@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:initial-mass
+    a skos:Concept ;
+    skos:prefLabel "Initial mass"@en ;
+    skos:altLabel "launch mass"@en ;
+    skos:definition "The mass of a space object when its flight in space begins, with its fuel."@en ;
+    skos:scopeNote "Without its fuel it is the dry mass. The initial mass doesn't count what is still attached to the object, such as an adapter."@en ;
+    skos:example "A satellite of 500 kg that carries 100 kg of fuel has an initial mass of 600 kg."@en ;
+    skos:related space:space-object ;
+    skos:topConceptOf space:objects ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .

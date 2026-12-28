@@ -248,7 +248,7 @@
    "model": "SpaceObject",
    "role": "dimension",
    "title": "Space object",
-   "description": "A satellite, a rocket stage, or a piece of one. A ship that flew again is one row, as far as its serial number tells.",
+   "description": "A satellite, a rocket stage, or a piece of one, also if it never came loose. A ship that flew again is one row, as far as its serial number tells.",
    "page": "tables/space-object.html",
    "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
    "columns": [
@@ -320,7 +320,7 @@
      "type": "integer",
      "required": false,
      "role": "foreign_key",
-     "description": "What fell apart. Empty if it has no entry in the standard catalogue.",
+     "description": "What fell apart. Empty if it is in neither catalogue.",
      "page": "tables/break-up.html#object_key",
      "joins": "mart.dim_space_object",
      "on": "space_object_key",
@@ -372,12 +372,12 @@
    "model": "CatalogueEntry",
    "role": "fact",
    "title": "Catalogue entry",
-   "description": "What GCAT's standard catalogue says about one object during one flight. A ship that flew twice has two entries.",
+   "description": "What GCAT says about one object during one flight. A ship that flew twice has two entries. Take catalogue = 'standard' to count what others count: the auxiliary catalogue has the parts that never got a number of their own.",
    "page": "tables/catalogue-entry.html",
    "grain": [
     "catalogue_number"
    ],
-   "grain_statement": "one row per number in the standard catalogue",
+   "grain_statement": "one row per number in the standard or the auxiliary catalogue",
    "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry",
    "columns": [
     {
@@ -405,7 +405,7 @@
      "type": "integer",
      "required": false,
      "role": "foreign_key",
-     "description": "What it came loose from. Empty if that has no entry in the standard catalogue, which is so for most satellites: see came_from_number.",
+     "description": "What it came loose from. Empty if that is in neither catalogue, such as a rocket stage that never reached an orbit: see came_from_number.",
      "page": "tables/catalogue-entry.html#came_from_key",
      "joins": "mart.dim_space_object",
      "on": "space_object_key",
@@ -458,11 +458,20 @@
      "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/catalogueNumber"
     },
     {
+     "name": "catalogue",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "page": "tables/catalogue-entry.html#catalogue",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inCatalogue",
+     "codes": "CatalogueCode"
+    },
+    {
      "name": "launch_designation",
      "type": "string",
      "required": true,
      "role": "degenerate_dimension",
-     "description": "The launch that brought it to space. The piece designation can name another one.",
+     "description": "The launch that brought it to space. The piece designation can name another one. For some parts in the auxiliary catalogue GCAT has a code here that is no launch.",
      "page": "tables/catalogue-entry.html#launch_designation",
      "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/aboutFlight"
     },
@@ -479,7 +488,7 @@
      "type": "string",
      "required": false,
      "role": "degenerate_dimension",
-     "description": "GCAT's number of what it came loose from, also when that is in another of its catalogues.",
+     "description": "GCAT's number of what it came loose from, also when that is in neither catalogue.",
      "page": "tables/catalogue-entry.html#came_from_number"
     },
     {
@@ -505,9 +514,14 @@
      "role": "measure",
      "description": "At launch. Empty if GCAT has none, or 0. Many are estimates.",
      "page": "tables/catalogue-entry.html#mass",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/initial-mass",
+       "match": "exact"
+      }
+     ],
      "unit": "kg",
-     "additivity": "additive",
-     "unbound": "pending"
+     "additivity": "additive"
     }
    ]
   },
@@ -612,9 +626,14 @@
      "role": "measure",
      "description": "1 for a success and 0 for a failure, unless GCAT gives a part. Empty if the outcome isn't known.",
      "page": "tables/launch.html#success_share",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/success-share",
+       "match": "exact"
+      }
+     ],
      "unit": "ratio",
-     "additivity": "non_additive",
-     "unbound": "pending"
+     "additivity": "non_additive"
     }
    ]
   },
@@ -646,7 +665,7 @@
      "type": "integer",
      "required": false,
      "role": "foreign_key",
-     "description": "Empty in free flight, and if what it is attached to has no entry in the standard catalogue.",
+     "description": "Empty in free flight, and if what it is attached to is in neither catalogue.",
      "page": "tables/phase.html#attached_to_key",
      "joins": "mart.dim_space_object",
      "on": "space_object_key",
@@ -798,9 +817,14 @@
      "role": "measure",
      "description": "Below 0 for a path that ends on the ground.",
      "page": "tables/phase.html#perigee",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/perigee",
+       "match": "exact"
+      }
+     ],
      "unit": "km",
-     "additivity": "non_additive",
-     "unbound": "pending"
+     "additivity": "non_additive"
     },
     {
      "name": "apogee",
@@ -809,9 +833,14 @@
      "role": "measure",
      "description": "Empty if GCAT has none.",
      "page": "tables/phase.html#apogee",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/apogee",
+       "match": "exact"
+      }
+     ],
      "unit": "km",
-     "additivity": "non_additive",
-     "unbound": "pending"
+     "additivity": "non_additive"
     },
     {
      "name": "inclination",
@@ -820,9 +849,14 @@
      "role": "measure",
      "description": "0 stays above the equator.",
      "page": "tables/phase.html#inclination",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/inclination",
+       "match": "exact"
+      }
+     ],
      "unit": "deg",
-     "additivity": "non_additive",
-     "unbound": "pending"
+     "additivity": "non_additive"
     }
    ]
   },
@@ -866,6 +900,19 @@
   }
  ],
  "code_lists": [
+  {
+   "name": "CatalogueCode",
+   "codes": [
+    {
+     "code": "standard",
+     "title": "Standard catalogue"
+    },
+    {
+     "code": "auxiliary",
+     "title": "Auxiliary catalogue"
+    }
+   ]
+  },
   {
    "name": "DatePrecision",
    "codes": [
@@ -1132,33 +1179,6 @@
      "title": "Never worked"
     }
    ]
-  }
- ],
- "wanted": [
-  {
-   "id": "CatalogueEntry.mass",
-   "column": "mart.fct_catalogue_entry.mass",
-   "description": "The mass of a space object when its flight in space begins"
-  },
-  {
-   "id": "Launch.success_share",
-   "column": "mart.fct_launch.success_share",
-   "description": "How much of what a launch had to do succeeded"
-  },
-  {
-   "id": "Phase.perigee",
-   "column": "mart.fct_phase.perigee",
-   "description": "The height of the lowest point of an orbit above the surface of the Earth"
-  },
-  {
-   "id": "Phase.apogee",
-   "column": "mart.fct_phase.apogee",
-   "description": "The height of the highest point of an orbit above the surface of the Earth"
-  },
-  {
-   "id": "Phase.inclination",
-   "column": "mart.fct_phase.inclination",
-   "description": "The angle between an orbit and the equator"
   }
  ]
 }
