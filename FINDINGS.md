@@ -94,10 +94,8 @@ asked for five terms that weren't here yet: *Initial mass*, *Success share*, *Pe
 
 Counted in GCAT's standard catalogue (release 1.8.9, read on 28 December 2026), to see whether the questions can be answered.
 
-The part of the catalogue with numbers from 100,000 isn't counted, so this is the state of about July 2026.
-
-- **63 satellites in orbit have outlived their owner.** Of many more, only the name of the owner ended, and the organization goes on under another one.
-- **681 objects have the code of another launch** than the one that brought them. Most of those have the code of the first part of the International Space
+- **66 satellites in orbit have outlived their owner.** Of many more, only the name of the owner ended, and the organization goes on under another one.
+- **684 objects have the code of another launch** than the one that brought them. Most of those have the code of the first part of the International Space
   Station.
 - **Baikonur is in the list under two names**, *NIIP-5* and *GIK-5*, with 1,559 launches to orbit or farther together.
 - **Only one reflight has been marked**: from the first flight of the Space Shuttle Columbia to its second. For other objects that flew
