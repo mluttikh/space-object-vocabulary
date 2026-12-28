@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cco: <https://www.commoncoreontologies.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+spaceo:CatalogueEntry
+    a owl:Class ;
+    rdfs:label "Catalogue entry"@en ;
+    skos:definition "A record in a catalogue that describes one space object during one flight."@en ;
+    rdfs:subClassOf cco:ont00000853 ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:catalogue-entry ;
+    rdfs:isDefinedBy space:catalogues .

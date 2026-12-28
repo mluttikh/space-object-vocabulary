@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cco: <https://www.commoncoreontologies.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+spaceo:Component
+    a owl:Class ;
+    rdfs:label "Component"@en ;
+    skos:definition "A part of a spacecraft or rocket that came loose in one piece, and is followed as an object of its own."@en ;
+    rdfs:subClassOf cco:ont00000995,
+        spaceo:SpaceObject ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:component ;
+    rdfs:isDefinedBy space:objects .

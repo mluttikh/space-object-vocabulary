@@ -3,3 +3,7 @@
   phrasings:
     - "Where is it the most crowded?"
   onboarding: true
+
+# What the ontology must say itself.
+- test: No Orbit is a Space object
+- test: No Orbit is a Phase

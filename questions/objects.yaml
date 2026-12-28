@@ -3,3 +3,13 @@
   phrasings:
     - "How many dead satellites are up there?"
   onboarding: true
+
+# What the ontology must say itself.
+- test: Every Satellite is a Spacecraft
+- test: Every Satellite is a Space object
+- test: Every Spacecraft is a Vehicle
+- test: Every Rocket stage is a Material Artifact
+- test: No Fragment is a Satellite
+- test: No Fragment is a Rocket stage
+- test: No Space object is a Catalogue entry
+- test: No Space object is a Launch

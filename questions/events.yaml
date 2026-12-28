@@ -9,3 +9,9 @@
 - question: Which phases did a given space object go through, from its launch until now?
   phrasings:
     - "What happened to this object?"
+
+# What the ontology must say itself.
+- test: Every Phase is a process
+- test: No Phase is a Space object
+- test: No Break-up is a Fragment
+- test: No Docking is a Spacecraft

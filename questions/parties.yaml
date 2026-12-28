@@ -3,3 +3,7 @@
   phrasings:
     - "Which satellites have outlived their owner?"
   onboarding: true
+
+# What the ontology must say itself.
+- test: Every Owner is an Organization
+- test: No Phase is an Organization

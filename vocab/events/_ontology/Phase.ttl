@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cco: <https://www.commoncoreontologies.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+spaceo:Phase
+    a owl:Class ;
+    rdfs:label "Phase"@en ;
+    skos:definition "A period in which a space object stays in the same state, such as in free flight or docked."@en ;
+    rdfs:subClassOf cco:ont00000819 ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:phase ;
+    rdfs:isDefinedBy space:events .

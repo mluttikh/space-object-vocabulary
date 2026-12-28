@@ -2,8 +2,8 @@
 
 What the words mean in a catalogue of satellites, rocket stages and debris, and of the launches that brought them to space.
 
-**Status: first words.** An AI helped to write the names and definitions, and nobody who works with space objects has checked
-them yet. There are no classes and relations yet.
+**Status: words and classes.** An AI helped to write the names and definitions, and nobody who works with space objects has checked
+them yet. There are no relations yet, so it can't answer its questions.
 
 | Module | What is in it |
 |---|---|
@@ -14,8 +14,9 @@ them yet. There are no classes and relations yet.
 | Organizations | 4 terms: owner, change of owner, renaming |
 | Catalogues | 6 terms: catalogue entry, catalogue number, piece designation |
 
-It will be an ontology on top of the [Basic Formal Ontology](https://github.com/BFO-ontology/BFO-2020) (BFO) and the
-[Common Core Ontologies](https://github.com/CommonCoreOntology/CommonCoreOntologies) (CCO): each class gets its place there on the day that it is made.
+31 of the terms are also a class, in an ontology on top of the [Basic Formal Ontology](https://github.com/BFO-ontology/BFO-2020) (BFO) and the
+[Common Core Ontologies](https://github.com/CommonCoreOntology/CommonCoreOntologies) (CCO): each class got its
+place there when it was made.
 
 ## Ten questions
 

@@ -3,3 +3,8 @@
   phrasings:
     - "Which catalogue entries are about the same object?"
   onboarding: true
+
+# What the ontology must say itself.
+- test: Every Catalogue entry is an Information Content Entity
+- test: No Catalogue entry is a Launch
+- test: No Catalogue is a Catalogue entry

@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+spaceo:OrbitType
+    a owl:Class ;
+    rdfs:label "Orbit type"@en ;
+    skos:definition "A kind of orbit, by its height, its shape and the time that it takes to go round."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:orbit-type ;
+    rdfs:isDefinedBy space:orbits .

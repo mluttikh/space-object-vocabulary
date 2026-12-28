@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+spaceo:LaunchOutcome
+    a owl:Class ;
+    rdfs:label "Launch outcome"@en ;
+    skos:definition "How well a launch did what it was meant to do."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:launch-outcome ;
+    rdfs:isDefinedBy space:launches .
