@@ -82,13 +82,21 @@ It also refused three mistakes that we made on purpose: launching a catalogue en
 | E9 | No command adds a rule or a full definition to a class that exists. Rules need relations, and relations need classes, so this comes up in every new ontology | A script | A command to change a class |
 | E10 | An expected answer in the short form, `spaceid:low-earth-orbit`, never matches, though the documentation says that it does | Wrote the whole address | Compare the short forms too |
 
+Repaired after termloom 0.23.0: E7, E9 and E10. For E8 the documentation now says what a query sees, and how to let it take the steps itself.
+All test sentences hold now.
+
+## Step 5: the tables
+
+The tables are in the repository `space-object-mart`, with real answers to all ten questions. Its `FINDINGS.md` has them, and finding E11. The tables
+ask for five terms that aren't here yet: mass, success share, perigee, apogee and inclination.
+
 ## The data
 
 Counted in GCAT's standard catalogue (release 1.8.9, read on 28 December 2026), to see whether the questions can be answered.
 
-- **2,659 satellites in orbit have an owner that ended.** For all but 47 of them, the organization goes on under another name.
-- **684 objects have the code of another launch** than the one that brought them. 563 of those have the code of the first part of the International Space
+- **63 satellites in orbit have outlived their owner.** Of many more, only the name of the owner ended, and the organization goes on under another one.
+- **681 objects have the code of another launch** than the one that brought them. Most of those have the code of the first part of the International Space
   Station.
-- **Baikonur is in the list under two names**, *NIIP-5* and *GIK-5*, with 1,497 orbital launches together.
+- **Baikonur is in the list under two names**, *NIIP-5* and *GIK-5*, with 1,559 launches to orbit or farther together.
 - **Only one reflight has been marked**: from the first flight of the Space Shuttle Columbia to its second. For other objects that flew
   more than once we have to use their serial number.

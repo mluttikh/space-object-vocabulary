@@ -1,0 +1,1164 @@
+{
+ "@context": "https://mluttikh.github.io/termloom/schemas/binding-manifest-1.context.json",
+ "format": "binding-manifest/1",
+ "source": {
+  "name": "space-object-mart",
+  "title": "Space object mart",
+  "version": "0.1.0",
+  "sources": [
+   {
+    "title": "GCAT, release 1.8.9 (J. McDowell)",
+    "url": "https://planet4589.org/space/gcat"
+   }
+  ],
+  "engine": "duckdb",
+  "schema": "mart",
+  "repository": "https://github.com/mluttikh/space-object-mart",
+  "site": "https://mluttikh.github.io/space-object-mart/",
+  "producer": "varda"
+ },
+ "ontologies": [
+  {
+   "name": "space",
+   "title": "Space Object Vocabulary"
+  }
+ ],
+ "tables": [
+  {
+   "name": "mart.dim_date",
+   "model": "Date",
+   "role": "dimension",
+   "title": "Date",
+   "description": "The calendar, one row per day from the first to the last date in the mart.",
+   "page": "tables/date.html",
+   "unbound": "out_of_scope",
+   "columns": [
+    {
+     "name": "date_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key",
+     "description": "The day as a number, as in 20251031."
+    },
+    {
+     "name": "calendar_date",
+     "type": "date",
+     "required": true,
+     "role": "natural_key",
+     "description": "The day this row describes.",
+     "page": "tables/date.html#calendar_date"
+    },
+    {
+     "name": "calendar_year",
+     "type": "integer",
+     "required": true,
+     "role": "attribute",
+     "page": "tables/date.html#calendar_year"
+    },
+    {
+     "name": "calendar_month",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "The month with its year, as in 2025-10.",
+     "page": "tables/date.html#calendar_month"
+    },
+    {
+     "name": "day_of_week",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "The day's English name, as in Monday.",
+     "page": "tables/date.html#day_of_week"
+    },
+    {
+     "name": "is_weekend",
+     "type": "boolean",
+     "required": true,
+     "role": "attribute",
+     "description": "Whether it is a Saturday or a Sunday.",
+     "page": "tables/date.html#is_weekend"
+    }
+   ]
+  },
+  {
+   "name": "mart.dim_launch_site",
+   "model": "LaunchSite",
+   "role": "dimension",
+   "title": "Launch site",
+   "description": "A place that rockets are launched from. A site that got another name is one row, with its latest name.",
+   "page": "tables/launch-site.html",
+   "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite",
+   "columns": [
+    {
+     "name": "launch_site_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key"
+    },
+    {
+     "name": "site_code",
+     "type": "string",
+     "required": true,
+     "role": "natural_key",
+     "description": "The code that GCAT has for all names of the site together, as in GIK-5.",
+     "page": "tables/launch-site.html#site_code",
+     "is": "http://purl.org/dc/terms/identifier"
+    },
+    {
+     "name": "site_name",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "page": "tables/launch-site.html#site_name",
+     "is": "http://purl.org/dc/terms/title"
+    },
+    {
+     "name": "short_name",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "As in Baykonur or Plesetsk. Two sites can have the same one.",
+     "page": "tables/launch-site.html#short_name"
+    },
+    {
+     "name": "other_names",
+     "type": "string",
+     "required": false,
+     "role": "attribute",
+     "description": "Earlier names, with a bar between them.",
+     "page": "tables/launch-site.html#other_names",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/knownAs",
+       "match": "close"
+      }
+     ]
+    },
+    {
+     "name": "state_code",
+     "type": "string",
+     "required": false,
+     "role": "attribute",
+     "description": "GCAT's code of the country, as in US.",
+     "page": "tables/launch-site.html#state_code"
+    }
+   ]
+  },
+  {
+   "name": "mart.dim_launch_vehicle_type",
+   "model": "LaunchVehicleType",
+   "role": "dimension",
+   "title": "Launch vehicle type",
+   "description": "A design of rocket that many were built to, such as Falcon 9.",
+   "page": "tables/launch-vehicle-type.html",
+   "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType",
+   "columns": [
+    {
+     "name": "launch_vehicle_type_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key"
+    },
+    {
+     "name": "vehicle_type_name",
+     "type": "string",
+     "required": true,
+     "role": "natural_key",
+     "page": "tables/launch-vehicle-type.html#vehicle_type_name",
+     "is": "http://purl.org/dc/terms/title"
+    },
+    {
+     "name": "vehicle_family",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "page": "tables/launch-vehicle-type.html#vehicle_family"
+    }
+   ]
+  },
+  {
+   "name": "mart.dim_organization",
+   "model": "Organization",
+   "role": "dimension",
+   "title": "Organization",
+   "description": "A company, agency or army unit. An organization that went on under another name is one row, with its latest name.",
+   "page": "tables/organization.html",
+   "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization",
+   "columns": [
+    {
+     "name": "organization_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key"
+    },
+    {
+     "name": "organization_code",
+     "type": "string",
+     "required": true,
+     "role": "natural_key",
+     "description": "The code that GCAT has for all names of the organization together, as in NRL.",
+     "page": "tables/organization.html#organization_code",
+     "is": "http://purl.org/dc/terms/identifier"
+    },
+    {
+     "name": "organization_name",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "The latest name.",
+     "page": "tables/organization.html#organization_name",
+     "is": "http://purl.org/dc/terms/title"
+    },
+    {
+     "name": "other_names",
+     "type": "string",
+     "required": false,
+     "role": "attribute",
+     "description": "Earlier names, with a bar between them.",
+     "page": "tables/organization.html#other_names",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/knownAs",
+       "match": "close"
+      }
+     ]
+    },
+    {
+     "name": "state_code",
+     "type": "string",
+     "required": false,
+     "role": "attribute",
+     "description": "GCAT's code of the country, as in US.",
+     "page": "tables/organization.html#state_code"
+    },
+    {
+     "name": "ended_on",
+     "type": "date",
+     "required": false,
+     "role": "attribute",
+     "description": "When the last of its names ended. The first day of the month or year if only that is known. Empty if it still exists.",
+     "page": "tables/organization.html#ended_on",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ceasedToExistOn"
+    }
+   ]
+  },
+  {
+   "name": "mart.dim_space_object",
+   "model": "SpaceObject",
+   "role": "dimension",
+   "title": "Space object",
+   "description": "A satellite, a rocket stage, or a piece of one. A ship that flew again is one row, as far as its serial number tells.",
+   "page": "tables/space-object.html",
+   "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+   "columns": [
+    {
+     "name": "space_object_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key"
+    },
+    {
+     "name": "object_code",
+     "type": "string",
+     "required": true,
+     "role": "natural_key",
+     "description": "The number of its first entry in GCAT, as in S25544.",
+     "page": "tables/space-object.html#object_code",
+     "is": "http://purl.org/dc/terms/identifier"
+    },
+    {
+     "name": "object_name",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "In its first entry. A ship that flew again has its serial number, as in OV-102.",
+     "page": "tables/space-object.html#object_name",
+     "is": "http://purl.org/dc/terms/title"
+    },
+    {
+     "name": "object_kind",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "page": "tables/space-object.html#object_kind",
+     "codes": "ObjectKind"
+    },
+    {
+     "name": "has_crew_space",
+     "type": "boolean",
+     "required": true,
+     "role": "attribute",
+     "description": "Whether people were aboard at a launch.",
+     "page": "tables/space-object.html#has_crew_space"
+    },
+    {
+     "name": "is_station_module",
+     "type": "boolean",
+     "required": true,
+     "role": "attribute",
+     "description": "Whether it is a space station, or a module of one.",
+     "page": "tables/space-object.html#is_station_module"
+    }
+   ]
+  },
+  {
+   "name": "mart.fct_break_up",
+   "model": "BreakUp",
+   "role": "fact",
+   "title": "Break up",
+   "description": "An object that fell apart and left fragments, as far as the catalogue has those. Two objects that hit each other are two rows.",
+   "page": "tables/break-up.html",
+   "grain": [
+    "break_up_code"
+   ],
+   "grain_statement": "one row per object per moment at which fragments came from it",
+   "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp",
+   "columns": [
+    {
+     "name": "object_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "What fell apart. Empty if it has no entry in the standard catalogue.",
+     "page": "tables/break-up.html#object_key",
+     "joins": "mart.dim_space_object",
+     "on": "space_object_key",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo"
+    },
+    {
+     "name": "happened_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "page": "tables/break-up.html#happened_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedOn"
+    },
+    {
+     "name": "break_up_code",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "The number of what fell apart, and when, as in S25730 2007 Jan 11 2228.",
+     "page": "tables/break-up.html#break_up_code",
+     "is": "http://purl.org/dc/terms/identifier"
+    },
+    {
+     "name": "happened_known_to",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "page": "tables/break-up.html#happened_known_to",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/dateKnownToThe",
+     "codes": "DatePrecision"
+    },
+    {
+     "name": "number_of_fragments",
+     "type": "integer",
+     "required": true,
+     "role": "measure",
+     "description": "The fragments with an entry in the catalogue. There are always more that are too small to follow.",
+     "page": "tables/break-up.html#number_of_fragments",
+     "unit": "count",
+     "additivity": "additive",
+     "unbound": "technical"
+    }
+   ]
+  },
+  {
+   "name": "mart.fct_catalogue_entry",
+   "model": "CatalogueEntry",
+   "role": "fact",
+   "title": "Catalogue entry",
+   "description": "What GCAT's standard catalogue says about one object during one flight. A ship that flew twice has two entries.",
+   "page": "tables/catalogue-entry.html",
+   "grain": [
+    "catalogue_number"
+   ],
+   "grain_statement": "one row per number in the standard catalogue",
+   "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry",
+   "columns": [
+    {
+     "name": "object_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/catalogue-entry.html#object_key",
+     "joins": "mart.dim_space_object",
+     "on": "space_object_key",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/describesObject"
+    },
+    {
+     "name": "separated_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "When it came loose from what carried it, so when it began to be an object of its own.",
+     "page": "tables/catalogue-entry.html#separated_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key"
+    },
+    {
+     "name": "came_from_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "What it came loose from. Empty if that has no entry in the standard catalogue, which is so for most satellites: see came_from_number.",
+     "page": "tables/catalogue-entry.html#came_from_key",
+     "joins": "mart.dim_space_object",
+     "on": "space_object_key",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom",
+       "match": "related"
+      }
+     ]
+    },
+    {
+     "name": "stopped_working_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "Only for satellites. The first day of the month or year if only that is known.",
+     "page": "tables/catalogue-entry.html#stopped_working_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/stoppedWorkingAt",
+       "match": "related"
+      }
+     ]
+    },
+    {
+     "name": "went_silent_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "Only for satellites.",
+     "page": "tables/catalogue-entry.html#went_silent_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/wentSilentAt",
+       "match": "related"
+      }
+     ]
+    },
+    {
+     "name": "catalogue_number",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "GCAT's number, as in S00001.",
+     "page": "tables/catalogue-entry.html#catalogue_number",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/catalogueNumber"
+    },
+    {
+     "name": "launch_designation",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "The launch that brought it to space. The piece designation can name another one.",
+     "page": "tables/catalogue-entry.html#launch_designation",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/aboutFlight"
+    },
+    {
+     "name": "piece_designation",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "page": "tables/catalogue-entry.html#piece_designation",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/pieceDesignation"
+    },
+    {
+     "name": "came_from_number",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "description": "GCAT's number of what it came loose from, also when that is in another of its catalogues.",
+     "page": "tables/catalogue-entry.html#came_from_number"
+    },
+    {
+     "name": "break_up_code",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "description": "The break-up that a fragment came from. Empty for anything else.",
+     "page": "tables/catalogue-entry.html#break_up_code"
+    },
+    {
+     "name": "working_state",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "page": "tables/catalogue-entry.html#working_state",
+     "codes": "WorkingState"
+    },
+    {
+     "name": "mass",
+     "type": "decimal",
+     "required": false,
+     "role": "measure",
+     "description": "At launch. Empty if GCAT has none, or 0. Many are estimates.",
+     "page": "tables/catalogue-entry.html#mass",
+     "unit": "kg",
+     "additivity": "additive",
+     "unbound": "pending"
+    }
+   ]
+  },
+  {
+   "name": "mart.fct_launch",
+   "model": "Launch",
+   "role": "fact",
+   "title": "Launch",
+   "description": "A launch of a rocket, also of the many that never meant to stay in space. A rocket that blew up on the ground before its launch isn't here.",
+   "page": "tables/launch.html",
+   "grain": [
+    "launch_designation"
+   ],
+   "grain_statement": "one row per launch",
+   "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch",
+   "columns": [
+    {
+     "name": "launched_on_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "description": "The first day of the month, quarter or year if only that is known.",
+     "page": "tables/launch.html#launched_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedOn"
+    },
+    {
+     "name": "site_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "Empty where GCAT is only guessing.",
+     "page": "tables/launch.html#site_key",
+     "joins": "mart.dim_launch_site",
+     "on": "launch_site_key",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedFrom"
+    },
+    {
+     "name": "vehicle_type_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "description": "The design of the rocket.",
+     "page": "tables/launch.html#vehicle_type_key",
+     "joins": "mart.dim_launch_vehicle_type",
+     "on": "launch_vehicle_type_key",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/builtTo",
+     "of": {
+      "column": "vehicle_number",
+      "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"
+     }
+    },
+    {
+     "name": "launch_designation",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "As in 1957 ALP or 1998-067.",
+     "page": "tables/launch.html#launch_designation",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchDesignation"
+    },
+    {
+     "name": "vehicle_number",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "The rocket, by its type and the launch. GCAT's serial numbers aren't unique.",
+     "page": "tables/launch.html#vehicle_number",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedWith"
+    },
+    {
+     "name": "launch_kind",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "page": "tables/launch.html#launch_kind",
+     "codes": "LaunchKind"
+    },
+    {
+     "name": "launch_outcome",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "page": "tables/launch.html#launch_outcome",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOutcome",
+     "codes": "LaunchOutcome"
+    },
+    {
+     "name": "launched_known_to",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "page": "tables/launch.html#launched_known_to",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/dateKnownToThe",
+     "codes": "DatePrecision"
+    },
+    {
+     "name": "success_share",
+     "type": "decimal",
+     "required": false,
+     "role": "measure",
+     "description": "1 for a success and 0 for a failure, unless GCAT gives a part. Empty if the outcome isn't known.",
+     "page": "tables/launch.html#success_share",
+     "unit": "ratio",
+     "additivity": "non_additive",
+     "unbound": "pending"
+    }
+   ]
+  },
+  {
+   "name": "mart.fct_phase",
+   "model": "Phase",
+   "role": "fact",
+   "title": "Phase",
+   "description": "A period in which an object stays in the same state, such as in free flight or docked. A phase without an end is what the object does now.",
+   "page": "tables/phase.html",
+   "grain": [
+    "phase_code"
+   ],
+   "grain_statement": "one row per phase of an entry in the catalogue",
+   "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase",
+   "columns": [
+    {
+     "name": "object_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/phase.html#object_key",
+     "joins": "mart.dim_space_object",
+     "on": "space_object_key",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/phaseOf"
+    },
+    {
+     "name": "attached_to_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "Empty in free flight, and if what it is attached to has no entry in the standard catalogue.",
+     "page": "tables/phase.html#attached_to_key",
+     "joins": "mart.dim_space_object",
+     "on": "space_object_key",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/attachedTo"
+    },
+    {
+     "name": "station_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "The first module of the space station that attached_to is a part of, so Zarya for the International Space Station.",
+     "page": "tables/phase.html#station_key",
+     "joins": "mart.dim_space_object",
+     "on": "space_object_key",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/attachedTo",
+       "match": "related"
+      }
+     ]
+    },
+    {
+     "name": "began_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "The first day of the month, quarter or year if only that is known.",
+     "page": "tables/phase.html#began_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/beginsOn"
+    },
+    {
+     "name": "ended_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "Empty if the phase still goes on.",
+     "page": "tables/phase.html#ended_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "is": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsOn"
+    },
+    {
+     "name": "phase_code",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "The number in the catalogue with the number of the phase, as in S00046-2.",
+     "page": "tables/phase.html#phase_code",
+     "is": "http://purl.org/dc/terms/identifier"
+    },
+    {
+     "name": "catalogue_number",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "The entry in the catalogue that the phase belongs to.",
+     "page": "tables/phase.html#catalogue_number"
+    },
+    {
+     "name": "phase_number",
+     "type": "integer",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "The first phase of an entry is 1.",
+     "page": "tables/phase.html#phase_number"
+    },
+    {
+     "name": "is_attached",
+     "type": "boolean",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "Whether the object is attached to or inside another one.",
+     "page": "tables/phase.html#is_attached"
+    },
+    {
+     "name": "is_current",
+     "type": "boolean",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "Whether the phase still goes on. The object is then in orbit around the Earth.",
+     "page": "tables/phase.html#is_current"
+    },
+    {
+     "name": "ended_with",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "description": "Empty if the phase still goes on.",
+     "page": "tables/phase.html#ended_with",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsWith",
+       "match": "close"
+      }
+     ],
+     "codes": "PhaseEnd"
+    },
+    {
+     "name": "orbit_type",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "description": "Of the orbit that GCAT gives for the phase.",
+     "page": "tables/phase.html#orbit_type",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOrbitType",
+       "match": "related"
+      }
+     ],
+     "codes": "OrbitTypeCode"
+    },
+    {
+     "name": "began_known_to",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "description": "Of began_on.",
+     "page": "tables/phase.html#began_known_to",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/dateKnownToThe",
+       "match": "close"
+      }
+     ],
+     "codes": "DatePrecision"
+    },
+    {
+     "name": "ended_known_to",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "description": "Of ended_on.",
+     "page": "tables/phase.html#ended_known_to",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/dateKnownToThe",
+       "match": "close"
+      }
+     ],
+     "codes": "DatePrecision"
+    },
+    {
+     "name": "perigee",
+     "type": "integer",
+     "required": false,
+     "role": "measure",
+     "description": "Below 0 for a path that ends on the ground.",
+     "page": "tables/phase.html#perigee",
+     "unit": "km",
+     "additivity": "non_additive",
+     "unbound": "pending"
+    },
+    {
+     "name": "apogee",
+     "type": "integer",
+     "required": false,
+     "role": "measure",
+     "description": "Empty if GCAT has none.",
+     "page": "tables/phase.html#apogee",
+     "unit": "km",
+     "additivity": "non_additive",
+     "unbound": "pending"
+    },
+    {
+     "name": "inclination",
+     "type": "decimal",
+     "required": false,
+     "role": "measure",
+     "description": "0 stays above the equator.",
+     "page": "tables/phase.html#inclination",
+     "unit": "deg",
+     "additivity": "non_additive",
+     "unbound": "pending"
+    }
+   ]
+  },
+  {
+   "name": "mart.fct_phase_owner",
+   "model": "PhaseOwner",
+   "role": "fact",
+   "title": "Phase owner",
+   "description": "Who an object belongs to during a phase. Some belong to two or three organizations together.",
+   "page": "tables/phase-owner.html",
+   "grain": [
+    "phase_code",
+    "owner_key"
+   ],
+   "grain_statement": "one row per phase per owner",
+   "about": [
+    {
+     "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/belongsTo",
+     "match": "exact"
+    }
+   ],
+   "columns": [
+    {
+     "name": "owner_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/phase-owner.html#owner_key",
+     "joins": "mart.dim_organization",
+     "on": "organization_key"
+    },
+    {
+     "name": "phase_code",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "page": "tables/phase-owner.html#phase_code",
+     "is": "http://purl.org/dc/terms/identifier"
+    }
+   ]
+  }
+ ],
+ "code_lists": [
+  {
+   "name": "DatePrecision",
+   "codes": [
+    {
+     "code": "day",
+     "title": "Day"
+    },
+    {
+     "code": "month",
+     "title": "Month"
+    },
+    {
+     "code": "quarter",
+     "title": "Quarter"
+    },
+    {
+     "code": "year",
+     "title": "Year"
+    },
+    {
+     "code": "decade",
+     "title": "Decade"
+    }
+   ]
+  },
+  {
+   "name": "LaunchKind",
+   "codes": [
+    {
+     "code": "O",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch",
+     "title": "Orbital"
+    },
+    {
+     "code": "D",
+     "title": "Deep space"
+    },
+    {
+     "code": "N",
+     "title": "Nearly orbital"
+    },
+    {
+     "code": "S",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/suborbital-launch",
+     "title": "Suborbital"
+    },
+    {
+     "code": "Y",
+     "title": "Suborbital with people aboard"
+    },
+    {
+     "code": "M",
+     "title": "Missile"
+    },
+    {
+     "code": "L",
+     "title": "Missile on a high path"
+    },
+    {
+     "code": "R",
+     "title": "Test of a re-entry"
+    },
+    {
+     "code": "T",
+     "title": "Test rocket"
+    },
+    {
+     "code": "A",
+     "title": "Rocket that stays in the air"
+    },
+    {
+     "code": "H",
+     "title": "Sounding rocket to great height"
+    },
+    {
+     "code": "X",
+     "title": "Launch from another world"
+    }
+   ]
+  },
+  {
+   "name": "LaunchOutcome",
+   "codes": [
+    {
+     "code": "S",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/id/success",
+     "title": "Success"
+    },
+    {
+     "code": "F",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/id/failure",
+     "title": "Failure"
+    },
+    {
+     "code": "U",
+     "title": "Not known"
+    }
+   ]
+  },
+  {
+   "name": "ObjectKind",
+   "codes": [
+    {
+     "code": "P",
+     "title": "Satellite"
+    },
+    {
+     "code": "R",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/rocket-stage",
+     "title": "Rocket stage"
+    },
+    {
+     "code": "C",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/component",
+     "title": "Component"
+    },
+    {
+     "code": "D",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/fragment",
+     "title": "Fragment"
+    }
+   ]
+  },
+  {
+   "name": "OrbitTypeCode",
+   "codes": [
+    {
+     "code": "LLEO",
+     "title": "Lower low Earth orbit"
+    },
+    {
+     "code": "LEO",
+     "title": "Upper low Earth orbit"
+    },
+    {
+     "code": "MEO",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/id/medium-earth-orbit",
+     "title": "Medium Earth orbit"
+    },
+    {
+     "code": "GEO",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/id/geosynchronous-orbit",
+     "title": "Geosynchronous orbit"
+    },
+    {
+     "code": "HEO",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/id/highly-elliptical-orbit",
+     "title": "Highly elliptical orbit"
+    },
+    {
+     "code": "GTO",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/id/transfer-orbit",
+     "title": "Transfer orbit"
+    },
+    {
+     "code": "VHEO",
+     "title": "Very high Earth orbit"
+    },
+    {
+     "code": "DSO",
+     "title": "Deep space orbit"
+    },
+    {
+     "code": "CLO",
+     "title": "Orbit around the Earth and the Moon"
+    },
+    {
+     "code": "EEO",
+     "title": "Path away from the Earth"
+    },
+    {
+     "code": "TA",
+     "title": "Orbit that dips into the air"
+    },
+    {
+     "code": "SO",
+     "title": "Path that comes down again"
+    },
+    {
+     "code": "ATM",
+     "title": "Path inside the air"
+    }
+   ]
+  },
+  {
+   "name": "PhaseEnd",
+   "codes": [
+    {
+     "code": "decayed",
+     "title": "Came down by itself"
+    },
+    {
+     "code": "deorbited",
+     "title": "Was brought down"
+    },
+    {
+     "code": "landed",
+     "title": "Landed"
+    },
+    {
+     "code": "docked",
+     "title": "Docked, or was caught"
+    },
+    {
+     "code": "undocked",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/undocking",
+     "title": "Undocked"
+    },
+    {
+     "code": "released",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/separation",
+     "title": "Was released"
+    },
+    {
+     "code": "exploded",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/break-up",
+     "title": "Broke up"
+    },
+    {
+     "code": "collided",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/collision",
+     "title": "Hit something"
+    },
+    {
+     "code": "moved",
+     "title": "Moved inside or between ships"
+    },
+    {
+     "code": "renamed",
+     "title": "Got another name or owner"
+    },
+    {
+     "code": "left",
+     "title": "Left the Earth"
+    },
+    {
+     "code": "flew_again",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/reflight",
+     "title": "Flew again under another number"
+    },
+    {
+     "code": "error",
+     "title": "Never existed"
+    }
+   ]
+  },
+  {
+   "name": "WorkingState",
+   "codes": [
+    {
+     "code": "working",
+     "title": "Still working"
+    },
+    {
+     "code": "stopped",
+     "title": "Stopped working"
+    },
+    {
+     "code": "unknown",
+     "title": "Not known"
+    },
+    {
+     "code": "never",
+     "title": "Never worked"
+    }
+   ]
+  }
+ ],
+ "wanted": [
+  {
+   "id": "CatalogueEntry.mass",
+   "column": "mart.fct_catalogue_entry.mass",
+   "description": "The mass of a space object when its flight in space begins"
+  },
+  {
+   "id": "Launch.success_share",
+   "column": "mart.fct_launch.success_share",
+   "description": "How much of what a launch had to do succeeded"
+  },
+  {
+   "id": "Phase.perigee",
+   "column": "mart.fct_phase.perigee",
+   "description": "The height of the lowest point of an orbit above the surface of the Earth"
+  },
+  {
+   "id": "Phase.apogee",
+   "column": "mart.fct_phase.apogee",
+   "description": "The height of the highest point of an orbit above the surface of the Earth"
+  },
+  {
+   "id": "Phase.inclination",
+   "column": "mart.fct_phase.inclination",
+   "description": "The angle between an orbit and the equator"
+  }
+ ]
+}

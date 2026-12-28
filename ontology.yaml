@@ -97,3 +97,10 @@ external:
     title: "Common Core Ontologies"
     version: "2.2"
     source: "https://raw.githubusercontent.com/CommonCoreOntology/CommonCoreOntologies/v2.2/src/cco-merged/CommonCoreOntologiesMerged.ttl"
+
+# Data sources whose tables and columns are bound to this vocabulary (termloom data pull).
+data:
+  - name: space-object-mart
+    title: Space object mart
+    # The repository beside this one, until its website is there.
+    manifest: ../space-object-mart/out/bindings.json
