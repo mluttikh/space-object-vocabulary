@@ -1,6 +1,6 @@
 @prefix ex: <https://mluttikh.github.io/space-object-vocabulary/example/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix spaceid: <https://mluttikh.github.io/space-object-vocabulary/id/> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
 @prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -109,7 +109,7 @@ ex:kvant
 ex:launch-1965-078
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "1965-10-05"^^xsd:date ;
-    spaceo:hasOutcome spaceid:success ;
+    spaceo:hasOutcome space:success ;
     spaceo:launchDesignation "1965-078" ;
     spaceo:launchedFrom ex:v ;
     spaceo:launchedWith ex:rocket-1965-078 .
@@ -117,7 +117,7 @@ ex:launch-1965-078
 ex:launch-1981-034
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "1981-04-12"^^xsd:date ;
-    spaceo:hasOutcome spaceid:success ;
+    spaceo:hasOutcome space:success ;
     spaceo:launchDesignation "1981-034" ;
     spaceo:launchedFrom ex:ksc ;
     spaceo:launchedWith ex:rocket-1981-034 .
@@ -125,7 +125,7 @@ ex:launch-1981-034
 ex:launch-1981-111
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "1981-11-12"^^xsd:date ;
-    spaceo:hasOutcome spaceid:success ;
+    spaceo:hasOutcome space:success ;
     spaceo:launchDesignation "1981-111" ;
     spaceo:launchedFrom ex:ksc ;
     spaceo:launchedWith ex:rocket-1981-111 .
@@ -133,7 +133,7 @@ ex:launch-1981-111
 ex:launch-1986-017
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "1986-02-19"^^xsd:date ;
-    spaceo:hasOutcome spaceid:success ;
+    spaceo:hasOutcome space:success ;
     spaceo:launchDesignation "1986-017" ;
     spaceo:launchedFrom ex:baikonur ;
     spaceo:launchedWith ex:rocket-1986-017 .
@@ -141,7 +141,7 @@ ex:launch-1986-017
 ex:launch-1986-F07
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "1986-11-29"^^xsd:date ;
-    spaceo:hasOutcome spaceid:failure ;
+    spaceo:hasOutcome space:failure ;
     spaceo:launchDesignation "1986-F07" ;
     spaceo:launchedFrom ex:baikonur ;
     spaceo:launchedWith ex:rocket-1986-F07 .
@@ -149,7 +149,7 @@ ex:launch-1986-F07
 ex:launch-1987-030
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "1987-03-31"^^xsd:date ;
-    spaceo:hasOutcome spaceid:success ;
+    spaceo:hasOutcome space:success ;
     spaceo:launchDesignation "1987-030" ;
     spaceo:launchedFrom ex:baikonur ;
     spaceo:launchedWith ex:rocket-1987-030 .
@@ -157,7 +157,7 @@ ex:launch-1987-030
 ex:launch-1987-034
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "1987-04-21"^^xsd:date ;
-    spaceo:hasOutcome spaceid:success ;
+    spaceo:hasOutcome space:success ;
     spaceo:launchDesignation "1987-034" ;
     spaceo:launchedFrom ex:baikonur ;
     spaceo:launchedWith ex:rocket-1987-034 .
@@ -165,7 +165,7 @@ ex:launch-1987-034
 ex:launch-1998-067
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "1998-11-20"^^xsd:date ;
-    spaceo:hasOutcome spaceid:success ;
+    spaceo:hasOutcome space:success ;
     spaceo:launchDesignation "1998-067" ;
     spaceo:launchedFrom ex:baikonur ;
     spaceo:launchedWith ex:rocket-1998-067 .
@@ -173,7 +173,7 @@ ex:launch-1998-067
 ex:launch-1999-025
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "1999-05-10"^^xsd:date ;
-    spaceo:hasOutcome spaceid:success ;
+    spaceo:hasOutcome space:success ;
     spaceo:launchDesignation "1999-025" ;
     spaceo:launchedFrom ex:tysc ;
     spaceo:launchedWith ex:rocket-1999-025 .
@@ -181,7 +181,7 @@ ex:launch-1999-025
 ex:launch-2015-F02
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "2015-06-28"^^xsd:date ;
-    spaceo:hasOutcome spaceid:failure ;
+    spaceo:hasOutcome space:failure ;
     spaceo:launchDesignation "2015-F02" ;
     spaceo:launchedFrom ex:cc ;
     spaceo:launchedWith ex:rocket-2015-F02 .
@@ -189,7 +189,7 @@ ex:launch-2015-F02
 ex:launch-2026-079
     a spaceo:OrbitalLaunch ;
     spaceo:happenedOn "2026-04-11"^^xsd:date ;
-    spaceo:hasOutcome spaceid:success ;
+    spaceo:hasOutcome space:success ;
     spaceo:launchDesignation "2026-079" ;
     spaceo:launchedFrom ex:cc ;
     spaceo:launchedWith ex:rocket-2026-079 .
@@ -200,15 +200,15 @@ ex:mir
 
 ex:orbit-1
     a spaceo:Orbit ;
-    spaceo:hasOrbitType spaceid:low-earth-orbit .
+    spaceo:hasOrbitType space:low-earth-orbit .
 
 ex:orbit-2
     a spaceo:Orbit ;
-    spaceo:hasOrbitType spaceid:low-earth-orbit .
+    spaceo:hasOrbitType space:low-earth-orbit .
 
 ex:orbit-3
     a spaceo:Orbit ;
-    spaceo:hasOrbitType spaceid:geosynchronous-orbit .
+    spaceo:hasOrbitType space:geosynchronous-orbit .
 
 ex:ov1-2
     a spaceo:Satellite ;

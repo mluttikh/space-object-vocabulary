@@ -13,4 +13,9 @@ spaceo:LaunchOutcome
     skos:definition "How well a launch did what it was meant to do."@en ;
     adms:status admsstatus:UnderDevelopment ;
     dcterms:subject space:launch-outcome ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:hasValue space:launch-outcome ;
+        owl:onProperty skos:broaderTransitive
+    ] ;
     rdfs:isDefinedBy space:launches .

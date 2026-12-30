@@ -7,8 +7,6 @@ space:launch-outcome
     a skos:Concept ;
     skos:prefLabel "Launch outcome"@en ;
     skos:altLabel "Launch result"@en ;
-    skos:hiddenLabel "failure"@en,
-        "success"@en ;
     skos:definition "How well a launch did what it was meant to do."@en ;
     skos:scopeNote "For an orbital launch, what counts is whether the payload reached an orbit that it can use. Whether the payload works after that is not part of it."@en ;
     skos:example "Success"@en,

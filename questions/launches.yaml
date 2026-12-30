@@ -12,7 +12,7 @@
   phrasings:
     - "Which rockets are the most reliable?"
   query: |
-    SELECT ?type (AVG(IF(?outcome = spaceid:success, 1, 0)) AS ?share)
+    SELECT ?type (AVG(IF(?outcome = space:success, 1, 0)) AS ?share)
     WHERE { ?launch a spaceo:OrbitalLaunch ; spaceo:hasOutcome ?outcome ; spaceo:launchedWith/spaceo:builtTo ?type } GROUP BY ?type ORDER BY DESC(?share)
   expect: [https://mluttikh.github.io/space-object-vocabulary/example/proton-k, https://mluttikh.github.io/space-object-vocabulary/example/falcon-9]
   data: examples/space-objects.ttl

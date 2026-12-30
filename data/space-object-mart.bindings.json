@@ -998,12 +998,12 @@
    "codes": [
     {
      "code": "S",
-     "means": "https://mluttikh.github.io/space-object-vocabulary/id/success",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/success",
      "title": "Success"
     },
     {
      "code": "F",
-     "means": "https://mluttikh.github.io/space-object-vocabulary/id/failure",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/failure",
      "title": "Failure"
     },
     {
@@ -1049,22 +1049,22 @@
     },
     {
      "code": "MEO",
-     "means": "https://mluttikh.github.io/space-object-vocabulary/id/medium-earth-orbit",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/medium-earth-orbit",
      "title": "Medium Earth orbit"
     },
     {
      "code": "GEO",
-     "means": "https://mluttikh.github.io/space-object-vocabulary/id/geosynchronous-orbit",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit",
      "title": "Geosynchronous orbit"
     },
     {
      "code": "HEO",
-     "means": "https://mluttikh.github.io/space-object-vocabulary/id/highly-elliptical-orbit",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit",
      "title": "Highly elliptical orbit"
     },
     {
      "code": "GTO",
-     "means": "https://mluttikh.github.io/space-object-vocabulary/id/transfer-orbit",
+     "means": "https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit",
      "title": "Transfer orbit"
     },
     {

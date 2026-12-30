@@ -13,4 +13,9 @@ spaceo:OrbitType
     skos:definition "A kind of orbit, by its height, its shape and the time that it takes to go round."@en ;
     adms:status admsstatus:UnderDevelopment ;
     dcterms:subject space:orbit-type ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:hasValue space:orbit-type ;
+        owl:onProperty skos:broaderTransitive
+    ] ;
     rdfs:isDefinedBy space:orbits .

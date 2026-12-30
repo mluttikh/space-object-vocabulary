@@ -11,7 +11,7 @@
       BIND(IF(EXISTS { ?object spaceo:stoppedWorkingAt ?moment }
         || EXISTS { ?object a ?kind FILTER(?kind IN (spaceo:Fragment, spaceo:Component, spaceo:RocketStage)) }, 1, 0) AS ?isDebris)
     } GROUP BY ?type HAVING (COUNT(?object) = 4 && AVG(?isDebris) = 0.75)
-  expect: ["spaceid:low-earth-orbit"]
+  expect: [low-earth-orbit]
   data: examples/space-objects.ttl
 
 # What the ontology must say itself.
