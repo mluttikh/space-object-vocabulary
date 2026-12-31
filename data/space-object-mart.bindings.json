@@ -5,6 +5,10 @@
   "name": "space-object-mart",
   "title": "Space object mart",
   "version": "0.1.0",
+  "license": {
+   "title": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
   "sources": [
    {
     "title": "GCAT, release 1.8.9 (J. McDowell)",
@@ -512,7 +516,7 @@
      "type": "decimal",
      "required": false,
      "role": "measure",
-     "description": "At launch. Empty if GCAT has none, or 0. Many are estimates.",
+     "description": "At launch. Many are estimates. Empty if GCAT has none, or 0: for nearly every fragment, and for half of the components in the standard catalogue. Nearly all satellites and rocket stages have one. So a sum is not the mass of everything in orbit.",
      "page": "tables/catalogue-entry.html#mass",
      "about": [
       {
@@ -624,7 +628,7 @@
      "type": "decimal",
      "required": false,
      "role": "measure",
-     "description": "1 for a success and 0 for a failure, unless GCAT gives a part. Empty if the outcome isn't known.",
+     "description": "1 for a success and 0 for a failure, unless GCAT gives a part. Empty if the outcome isn't known. That is so for one launch in seven, mostly sounding rockets of before 1994 and missiles, and for no launch with launch_kind O or D, which are those to orbit and beyond.",
      "page": "tables/launch.html#success_share",
      "about": [
       {

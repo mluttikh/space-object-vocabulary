@@ -3,14 +3,15 @@
 What the words mean in a catalogue of satellites, rocket stages and debris, and of the launches that brought them to space.
 
 **Status: words, classes and relations.** An AI helped to write the names and definitions, and nobody who works with space objects has checked
-them yet. It answers its questions on a small example. The tables with all objects follow.
+them yet. It answers its questions on a small example, and the
+[Space object mart](https://github.com/mluttikh/space-object-mart) answers them for all objects.
 
 | Module | What is in it |
 |---|---|
-| Objects | 9 terms: satellite, payload, rocket stage, fragment, space debris |
-| Launches | 8 terms: launch, launch vehicle, launch vehicle type, launch site |
+| Objects | 10 terms: satellite, payload, rocket stage, fragment, space debris |
+| Launches | 11 terms: launch, launch vehicle, launch vehicle type, launch site |
 | Events and phases | 10 terms: phase, docking, break-up, re-entry |
-| Orbits | 7 terms: orbit, and five types of orbit |
+| Orbits | 10 terms: orbit, and five types of orbit |
 | Organizations | 4 terms: owner, change of owner, renaming |
 | Catalogues | 6 terms: catalogue entry, catalogue number, piece designation |
 

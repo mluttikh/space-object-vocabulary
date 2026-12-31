@@ -6,6 +6,14 @@ description: What the words mean in a catalogue of satellites, rocket stages and
 base_iri: https://mluttikh.github.io/space-object-vocabulary/def/
 prefix: space
 
+# What others may do with it, and what it was made from: at the foot of every page and in the downloads.
+license:
+  title: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+sources:
+  - title: "GCAT (J. McDowell)"
+    url: https://planet4589.org/space/gcat
+
 # The first language is the default. Add more for translations, e.g. [en, nl, de].
 languages: [en]
 
@@ -16,7 +24,7 @@ github:
   host: github.com # github.com, <company>.ghe.com, or the address of your GitHub Enterprise Server
 
 site:
-  url: ""   # address of the published site; 'termloom github setup' fills it in
+  url: "https://mluttikh.github.io/space-object-vocabulary/"   # address of the published site; 'termloom github setup' fills it in
   # branch:  the gh-pages branch holds the site and a preview of every pull request (default)
   # actions: GitHub's own Pages deployment, official site only, for organisations whose rules
   #          don't allow workflows to update any branch
@@ -102,5 +110,4 @@ external:
 data:
   - name: space-object-mart
     title: Space object mart
-    # The repository beside this one, until its website is there.
-    manifest: ../space-object-mart/out/bindings.json
+    manifest: https://mluttikh.github.io/space-object-mart/bindings.json
