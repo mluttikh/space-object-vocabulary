@@ -1,0 +1,1 @@
+TermloomShard("n/tr",[[2,"Orbit",null,"trajectory"],[69,"Transfer orbit","Geosynchronous transfer orbit",null,"GTO"],[73,"Change of owner","Transfer of ownership",null,"sale"],[92,"End of transmission"]]);

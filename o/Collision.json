@@ -1,0 +1,133 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Collision",
+ "page": "o/Collision.html",
+ "name": "Collision",
+ "kind": "class",
+ "id": "Collision",
+ "path": "vocab/events/_ontology/Collision.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Collision"
+ },
+ "definitions": {
+  "en": "The event in which two space objects hit each other."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/collision"
+ ],
+ "superclasses": [
+  "http://purl.obolibrary.org/obo/BFO_0000015"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000015",
+    "name": "process"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000003",
+    "name": "occurrent"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo"
+   },
+   ": at least 2 ",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ledToBreakUp",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp"
+     }
+    ]
+   ]
+  }
+ ],
+ "inheritedProperties": [
+  {
+   "from": "http://purl.obolibrary.org/obo/BFO_0000015",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Collision is a process."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Collision happened to: at least 2 Space object."
+  }
+ ]
+}

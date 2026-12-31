@@ -1,0 +1,80 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/pieceDesignation",
+ "page": "o/pieceDesignation.html",
+ "name": "piece designation",
+ "kind": "datatype",
+ "id": "pieceDesignation",
+ "path": "vocab/catalogues/_ontology/pieceDesignation.ttl",
+ "module": {
+  "id": "catalogues",
+  "title": "Catalogues"
+ },
+ "labels": {
+  "en": "piece designation"
+ },
+ "definitions": {
+  "en": "The code of a space object: a launch designation and letters. The launch in it isn't always the one that brought the object."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": null,
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Catalogues"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "piece designation gives Catalogue entry a value: text."
+  },
+  {
+   "aspect": "has",
+   "text": "It is functional: a thing has it once, or not at all."
+  }
+ ]
+}

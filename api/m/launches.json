@@ -1,0 +1,351 @@
+{
+ "id": "launches",
+ "title": "Launches",
+ "page": "m/launches.html",
+ "terms": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/failure",
+   "id": "failure",
+   "name": "Failure",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/failure.html",
+   "json": "c/failure.json",
+   "ttl": "c/failure.ttl",
+   "jsonld": "c/failure.jsonld",
+   "md": "c/failure.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch",
+   "id": "launch",
+   "name": "Launch",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/launch.html",
+   "json": "c/launch.json",
+   "ttl": "c/launch.ttl",
+   "jsonld": "c/launch.jsonld",
+   "md": "c/launch.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome",
+   "id": "launch-outcome",
+   "name": "Launch outcome",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/launch-outcome.html",
+   "json": "c/launch-outcome.json",
+   "ttl": "c/launch-outcome.ttl",
+   "jsonld": "c/launch-outcome.jsonld",
+   "md": "c/launch-outcome.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-site",
+   "id": "launch-site",
+   "name": "Launch site",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/launch-site.html",
+   "json": "c/launch-site.json",
+   "ttl": "c/launch-site.ttl",
+   "jsonld": "c/launch-site.jsonld",
+   "md": "c/launch-site.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle",
+   "id": "launch-vehicle",
+   "name": "Launch vehicle",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/launch-vehicle.html",
+   "json": "c/launch-vehicle.json",
+   "ttl": "c/launch-vehicle.ttl",
+   "jsonld": "c/launch-vehicle.jsonld",
+   "md": "c/launch-vehicle.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle-type",
+   "id": "launch-vehicle-type",
+   "name": "Launch vehicle type",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/launch-vehicle-type.html",
+   "json": "c/launch-vehicle-type.json",
+   "ttl": "c/launch-vehicle-type.ttl",
+   "jsonld": "c/launch-vehicle-type.jsonld",
+   "md": "c/launch-vehicle-type.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch",
+   "id": "orbital-launch",
+   "name": "Orbital launch",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/orbital-launch.html",
+   "json": "c/orbital-launch.json",
+   "ttl": "c/orbital-launch.ttl",
+   "jsonld": "c/orbital-launch.jsonld",
+   "md": "c/orbital-launch.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/reflight",
+   "id": "reflight",
+   "name": "Reflight",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/reflight.html",
+   "json": "c/reflight.json",
+   "ttl": "c/reflight.ttl",
+   "jsonld": "c/reflight.jsonld",
+   "md": "c/reflight.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/suborbital-launch",
+   "id": "suborbital-launch",
+   "name": "Suborbital launch",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/suborbital-launch.html",
+   "json": "c/suborbital-launch.json",
+   "ttl": "c/suborbital-launch.ttl",
+   "jsonld": "c/suborbital-launch.jsonld",
+   "md": "c/suborbital-launch.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/success",
+   "id": "success",
+   "name": "Success",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/success.html",
+   "json": "c/success.json",
+   "ttl": "c/success.ttl",
+   "jsonld": "c/success.jsonld",
+   "md": "c/success.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/success-share",
+   "id": "success-share",
+   "name": "Success share",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/success-share.html",
+   "json": "c/success-share.json",
+   "ttl": "c/success-share.ttl",
+   "jsonld": "c/success-share.jsonld",
+   "md": "c/success-share.md"
+  }
+ ],
+ "classes": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch",
+   "id": "Launch",
+   "name": "Launch",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Launch.html",
+   "json": "o/Launch.json",
+   "ttl": "o/Launch.ttl",
+   "jsonld": "o/Launch.jsonld",
+   "md": "o/Launch.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchOutcome",
+   "id": "LaunchOutcome",
+   "name": "Launch outcome",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/LaunchOutcome.html",
+   "json": "o/LaunchOutcome.json",
+   "ttl": "o/LaunchOutcome.ttl",
+   "jsonld": "o/LaunchOutcome.jsonld",
+   "md": "o/LaunchOutcome.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite",
+   "id": "LaunchSite",
+   "name": "Launch site",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/LaunchSite.html",
+   "json": "o/LaunchSite.json",
+   "ttl": "o/LaunchSite.ttl",
+   "jsonld": "o/LaunchSite.jsonld",
+   "md": "o/LaunchSite.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle",
+   "id": "LaunchVehicle",
+   "name": "Launch vehicle",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/LaunchVehicle.html",
+   "json": "o/LaunchVehicle.json",
+   "ttl": "o/LaunchVehicle.ttl",
+   "jsonld": "o/LaunchVehicle.jsonld",
+   "md": "o/LaunchVehicle.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType",
+   "id": "LaunchVehicleType",
+   "name": "Launch vehicle type",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/LaunchVehicleType.html",
+   "json": "o/LaunchVehicleType.json",
+   "ttl": "o/LaunchVehicleType.ttl",
+   "jsonld": "o/LaunchVehicleType.jsonld",
+   "md": "o/LaunchVehicleType.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitalLaunch",
+   "id": "OrbitalLaunch",
+   "name": "Orbital launch",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/OrbitalLaunch.html",
+   "json": "o/OrbitalLaunch.json",
+   "ttl": "o/OrbitalLaunch.ttl",
+   "jsonld": "o/OrbitalLaunch.jsonld",
+   "md": "o/OrbitalLaunch.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SuborbitalLaunch",
+   "id": "SuborbitalLaunch",
+   "name": "Suborbital launch",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/SuborbitalLaunch.html",
+   "json": "o/SuborbitalLaunch.json",
+   "ttl": "o/SuborbitalLaunch.ttl",
+   "jsonld": "o/SuborbitalLaunch.jsonld",
+   "md": "o/SuborbitalLaunch.md"
+  }
+ ],
+ "properties": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy",
+   "id": "broughtToSpaceBy",
+   "name": "brought to space by",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/broughtToSpaceBy.html",
+   "json": "o/broughtToSpaceBy.json",
+   "ttl": "o/broughtToSpaceBy.ttl",
+   "jsonld": "o/broughtToSpaceBy.jsonld",
+   "md": "o/broughtToSpaceBy.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/builtTo",
+   "id": "builtTo",
+   "name": "built to",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/builtTo.html",
+   "json": "o/builtTo.json",
+   "ttl": "o/builtTo.ttl",
+   "jsonld": "o/builtTo.jsonld",
+   "md": "o/builtTo.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOutcome",
+   "id": "hasOutcome",
+   "name": "has outcome",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/hasOutcome.html",
+   "json": "o/hasOutcome.json",
+   "ttl": "o/hasOutcome.ttl",
+   "jsonld": "o/hasOutcome.jsonld",
+   "md": "o/hasOutcome.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPayload",
+   "id": "hasPayload",
+   "name": "has payload",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/hasPayload.html",
+   "json": "o/hasPayload.json",
+   "ttl": "o/hasPayload.ttl",
+   "jsonld": "o/hasPayload.jsonld",
+   "md": "o/hasPayload.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchDesignation",
+   "id": "launchDesignation",
+   "name": "launch designation",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/launchDesignation.html",
+   "json": "o/launchDesignation.json",
+   "ttl": "o/launchDesignation.ttl",
+   "jsonld": "o/launchDesignation.jsonld",
+   "md": "o/launchDesignation.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedFrom",
+   "id": "launchedFrom",
+   "name": "launched from",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/launchedFrom.html",
+   "json": "o/launchedFrom.json",
+   "ttl": "o/launchedFrom.ttl",
+   "jsonld": "o/launchedFrom.jsonld",
+   "md": "o/launchedFrom.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedWith",
+   "id": "launchedWith",
+   "name": "launched with",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/launchedWith.html",
+   "json": "o/launchedWith.json",
+   "ttl": "o/launchedWith.ttl",
+   "jsonld": "o/launchedWith.jsonld",
+   "md": "o/launchedWith.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/payloadOf",
+   "id": "payloadOf",
+   "name": "payload of",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/payloadOf.html",
+   "json": "o/payloadOf.json",
+   "ttl": "o/payloadOf.ttl",
+   "jsonld": "o/payloadOf.jsonld",
+   "md": "o/payloadOf.md"
+  }
+ ],
+ "individuals": [],
+ "groups": [],
+ "questions": [
+  {
+   "question": "Which launch brought a given space object to space?",
+   "phrasings": [
+    "On which rocket did this small satellite go up, when it was released from a space station?"
+   ],
+   "onboarding": true,
+   "answered": true
+  },
+  {
+   "question": "For each launch vehicle type, which share of the orbital launches had success as their outcome?",
+   "phrasings": [
+    "Which rockets are the most reliable?"
+   ],
+   "onboarding": false,
+   "answered": true
+  },
+  {
+   "question": "How many orbital launches started from each launch site, whatever its name was at the time?",
+   "phrasings": [
+    "Which spaceport is the busiest?"
+   ],
+   "onboarding": false,
+   "answered": true
+  }
+ ]
+}

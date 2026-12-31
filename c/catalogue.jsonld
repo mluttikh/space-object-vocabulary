@@ -1,0 +1,42 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:catalogue",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Catalogue",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Catalog",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A list of space objects or launches that somebody keeps up to date.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "The satellite catalogue of the United States",
+    "@language": "en"
+   },
+   "skos:related": {
+    "@id": "space:catalogue-entry"
+   },
+   "skos:topConceptOf": {
+    "@id": "space:catalogues"
+   },
+   "skos:inScheme": {
+    "@id": "space:catalogues"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

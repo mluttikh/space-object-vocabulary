@@ -1,0 +1,74 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/perigee",
+ "page": "c/perigee.html",
+ "name": "Perigee",
+ "kind": "term",
+ "id": "perigee",
+ "path": "vocab/orbits/perigee.ttl",
+ "module": {
+  "id": "orbits",
+  "title": "Orbits"
+ },
+ "labels": {
+  "en": "Perigee"
+ },
+ "definitions": {
+  "en": "The height of the lowest point of an orbit around the Earth, above its surface."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "340 km"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "The word also names the point itself. Here it is always the height. It is below 0 for a path that ends on the ground."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Orbits"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Perigee is a top term of Orbits."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Orbit."
+  }
+ ]
+}

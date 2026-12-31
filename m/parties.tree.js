@@ -1,0 +1,1 @@
+(window.termloomTrees = window.termloomTrees || {})["parties"] = {"terms":[["Change of owner","c/change-of-owner.html",[]],["Organization","c/organization.html",[]],["Owner","c/owner.html",[]],["Renaming","c/renaming.html",[]]],"classes":[["Organization","o/Organization.html",[]],["Owner","o/Owner.html",[0]]]};

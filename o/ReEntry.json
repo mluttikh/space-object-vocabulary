@@ -1,0 +1,122 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ReEntry",
+ "page": "o/ReEntry.html",
+ "name": "Re-entry",
+ "kind": "class",
+ "id": "ReEntry",
+ "path": "vocab/events/_ontology/ReEntry.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Re-entry"
+ },
+ "definitions": {
+  "en": "The event in which a space object comes back into the atmosphere."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/re-entry"
+ ],
+ "superclasses": [
+  "http://purl.obolibrary.org/obo/BFO_0000015"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000015",
+    "name": "process"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000003",
+    "name": "occurrent"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo"
+   },
+   ": at least one ",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [
+  {
+   "from": "http://purl.obolibrary.org/obo/BFO_0000015",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Re-entry is a process."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Re-entry happened to: at least one Space object."
+  }
+ ]
+}

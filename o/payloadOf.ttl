@@ -1,0 +1,23 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+bfo:0000056
+    a owl:ObjectProperty ;
+    rdfs:label "participates in"@en .
+
+spaceo:payloadOf
+    a owl:ObjectProperty ;
+    rdfs:label "payload of"@en ;
+    skos:definition "The launch that was meant to bring a space object to space."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf spaceo:hasPayload ;
+    rdfs:domain spaceo:SpaceObject ;
+    rdfs:isDefinedBy space:launches ;
+    rdfs:range spaceo:Launch ;
+    rdfs:subPropertyOf bfo:0000056 .

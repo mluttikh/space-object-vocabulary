@@ -1,0 +1,81 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:endsWith",
+   "@type": [
+    "owl:FunctionalProperty",
+    "owl:ObjectProperty"
+   ],
+   "rdfs:label": {
+    "@value": "ends with",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The event that ends a phase.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:Phase"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:events"
+   },
+   "rdfs:range": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000015"
+   },
+   "rdfs:subPropertyOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000063"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000015",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "process",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000003"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000063",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "precedes",
+    "@language": "en"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000003",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "occurrent",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000001"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000001",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "entity",
+    "@language": "en"
+   }
+  }
+ ]
+}

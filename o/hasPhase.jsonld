@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:hasPhase",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "has phase",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A phase that a space object was or is in.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "owl:inverseOf": {
+    "@id": "spaceo:phaseOf"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:SpaceObject"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:events"
+   },
+   "rdfs:range": {
+    "@id": "spaceo:Phase"
+   },
+   "rdfs:subPropertyOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000056"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000056",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "participates in",
+    "@language": "en"
+   }
+  }
+ ]
+}

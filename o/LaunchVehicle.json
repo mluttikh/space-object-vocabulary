@@ -1,0 +1,146 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle",
+ "page": "o/LaunchVehicle.html",
+ "name": "Launch vehicle",
+ "kind": "class",
+ "id": "LaunchVehicle",
+ "path": "vocab/launches/_ontology/LaunchVehicle.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Launch vehicle"
+ },
+ "definitions": {
+  "en": "A rocket that brings payloads to space."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle"
+ ],
+ "superclasses": [
+  "https://www.commoncoreontologies.org/ont00001185"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00001185",
+    "name": "Rocket"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000713",
+    "name": "Vehicle"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000995",
+    "name": "Material Artifact"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000040",
+    "name": "material entity"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000004",
+    "name": "independent continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000002",
+    "name": "continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/builtTo"
+   },
+   ": exactly 1 ",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType"
+   }
+  ]
+ ],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/builtTo",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType"
+     }
+    ]
+   ]
+  }
+ ],
+ "inheritedProperties": [],
+ "members": [],
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+   ]
+  },
+  {
+   "how": "The value of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedWith"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Launch vehicle is a Rocket."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Launch vehicle built to: exactly 1 Launch vehicle type."
+  }
+ ]
+}

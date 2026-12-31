@@ -1,0 +1,59 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:attachedTo",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "attached to",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The space object that the one in the phase is docked to, or fixed to. Who is attached to a module is also attached to the station that it is part of.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "owl:propertyChainAxiom": {
+    "@id": "_:b0"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:Phase"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:events"
+   },
+   "rdfs:range": {
+    "@id": "spaceo:SpaceObject"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "rdf:first": {
+    "@id": "spaceo:attachedTo"
+   },
+   "rdf:rest": {
+    "@id": "_:b1"
+   }
+  },
+  {
+   "@id": "_:b1",
+   "rdf:first": {
+    "@id": "spaceo:partOf"
+   },
+   "rdf:rest": {
+    "@id": "rdf:nil"
+   }
+  }
+ ]
+}

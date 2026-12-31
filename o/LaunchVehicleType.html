@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch vehicle type · Space Object Vocabulary</title>
+<link rel="stylesheet" href="../assets/tokens.css?v=5e263567d5">
+<link rel="stylesheet" href="../assets/style.css?v=5e263567d5">
+<script>(function () {
+  var root = document.documentElement, dark = [], locked = false;
+  root.classList.add("js");
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    var sheet = document.styleSheets[i], rules;
+    try { rules = sheet.cssRules; } catch (e) { locked = locked || /(tokens|style|site|editor)\.css/.test(sheet.href); continue; }
+    for (var j = 0; j < rules.length; j++) {
+      var m = rules[j].media;
+      if (m && /prefers-color-scheme:\s*dark/.test(m.mediaText)) dark.push([m, m.mediaText]);
+    }
+  }
+  function apply() {
+    var t;
+    try { t = localStorage.getItem("termloom-theme"); } catch (e) {}
+    if (locked || (t !== "light" && t !== "dark")) t = "";
+    dark.forEach(function (d) { d[0].mediaText = t ? (t === "dark" ? "all" : "not all") : d[1]; });
+    if (t) root.setAttribute("data-theme", t); else root.removeAttribute("data-theme");
+    root.style.colorScheme = t;
+    return t;
+  }
+  window.termloomTheme = function (theme) {
+    if (theme === undefined) return apply();
+    try { if (theme) localStorage.setItem("termloom-theme", theme); else localStorage.removeItem("termloom-theme"); } catch (e) {}
+    theme = apply();
+    dispatchEvent(new Event("termloom-theme"));
+    return theme;
+  };
+  window.termloomTheme.locked = locked; /* pages opened from a file: the browser keeps their rules from scripts */
+  addEventListener("storage", function (e) {
+    if (e.key === "termloom-theme") { apply(); dispatchEvent(new Event("termloom-theme")); }
+  });
+  apply();
+})();</script><script src="../assets/search.js?v=5e263567d5" defer></script>
+<script src="../m/launches.tree.js" defer></script><script src="../assets/app.js?v=5e263567d5" defer></script>
+<script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": {"pathname": "/*.html"}}, {"not": {"href_matches": {"pathname": "/edit/*"}}}, {"not": {"href_matches": {"pathname": "/*/edit/*"}}}, {"not": {"selector_matches": "[target], [download], [rel~=nofollow]"}}]}, "eagerness": "moderate"}]}</script><link rel="alternate" type="application/atom+xml" title="Changes · Space Object Vocabulary" href="../feed.xml">
+<link rel="alternate" type="text/turtle" href="LaunchVehicleType.ttl">
+<link rel="alternate" type="application/ld+json" href="LaunchVehicleType.jsonld">
+<link rel="alternate" type="application/json" href="LaunchVehicleType.json">
+<link rel="alternate" type="text/markdown" href="LaunchVehicleType.md">
+</head>
+<body class="site has-side" data-root="../" data-v="5e263567d5">
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="../index.html">Space Object Vocabulary</a>    <nav class="site-switch" aria-label="Vocabulary or data"><a href="../index.html" aria-current="true">Vocabulary</a><a href="https://mluttikh.github.io/space-object-mart/" title="Space object mart">Data</a></nav><nav class="site-nav" aria-label="Sections">
+      <ul class="nav-list">
+        <li><a href="../terms.html">Terms</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-modules">
+          <summary aria-current="page">Modules</summary>
+          <ul class="nav-menu-list">
+<li><a href="../m/objects.html">Objects</a></li><li><a href="../m/launches.html" aria-current="page">Launches</a></li><li><a href="../m/events.html">Events and phases</a></li><li><a href="../m/orbits.html">Orbits</a></li><li><a href="../m/parties.html">Organizations</a></li><li><a href="../m/catalogues.html">Catalogues</a></li>            <li class="nav-all"><a href="../index.html#modules">All 6 modules, with their progress</a></li>
+          </ul>
+        </details></li>        <li><a href="../recent.html">Changes</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-explore">
+          <summary>Explore</summary>
+          <ul class="nav-menu-list">
+            <li class="js-only"><a href="../map.html">Map</a></li>            <li><a href="../sources.html">Sources</a></li>            <li><a href="../data/index.html">Data sources</a></li>          </ul>
+        </details></li>      </ul>
+      <details class="nav-menu nav-more js-only" hidden>
+        <summary>More</summary>
+        <ul class="nav-menu-list nav-more-list"></ul>
+      </details>
+    </nav>
+    <div class="search js-only">
+      <input id="q" type="search" placeholder="Search terms and tables" autocomplete="off" aria-label="Search terms and tables"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results"        data-propose="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=new-term.yml" data-ask="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=term-comment.yml">
+      <div class="search-pop" hidden>
+        <div class="search-facets" hidden>
+          <select id="q-module" aria-label="Only in module"></select>
+          <select id="q-status" aria-label="Only with status"></select>
+        </div>
+        <ol id="results" class="results" role="listbox" aria-label="Search results"></ol>
+      </div>
+    </div>
+    <button type="button" class="theme-toggle js-only" data-theme-now="" hidden><span data-for=""><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</span><span data-for="light"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</span><span data-for="dark"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</span></button>
+  </div>
+</header>
+<main class="wrap with-side">
+<nav class="side-tree js-only" aria-label="Classes in Launches" data-module="launches" data-kind="classes" data-current="o/LaunchVehicleType.html">
+  <p class="side-tree-head"><a href="../m/launches.html">Launches</a> <span class="muted small">classes</span></p>
+</nav>
+<div class="main-col">
+<div class="concept">
+  <div>
+  <article class="entity entity-class" data-key="https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType"><nav class="crumbs" aria-label="Where it sits"><div><a href="../index.html">Home</a> › <a href="../m/launches.html#classes">Launches</a></div></nav>
+<nav class="views" aria-label="Launch vehicle type: the views of this word"><a href="../c/launch-vehicle-type.html">The term</a><a href="../o/LaunchVehicleType.html" aria-current="page">The class</a></nav>
+<div class="card-top"><div class="card-lead">
+<p class="kind"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>Class<span class="kind-means">: the things themselves, and what is true of every one of them</span> <a class="explain" data-word="Class" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#class" title="What this means" aria-label="Class: what this means">?</a></p>
+<h1 lang="en">Launch vehicle type <span class="badge s-draft"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.1 2.182a10 10 0 0 1 3.8 0"/><path d="M13.9 21.818a10 10 0 0 1-3.8 0"/><path d="M17.609 3.721a10 10 0 0 1 2.69 2.7"/><path d="M2.182 13.9a10 10 0 0 1 0-3.8"/><path d="M20.279 17.609a10 10 0 0 1-2.7 2.69"/><path d="M21.818 10.1a10 10 0 0 1 0 3.8"/><path d="M3.721 6.391a10 10 0 0 1 2.7-2.69"/><path d="M6.391 20.279a10 10 0 0 1-2.69-2.7"/></svg>Draft</span></h1>
+<p class="ident"><code>spaceo:LaunchVehicleType</code> <button type="button" class="copy js-only" data-copy="https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType" title="Copy the full identifier" aria-label="Copy the full identifier">Copy</button></p>
+<p class="definition" lang="en">A design that <a class="mention" href="../o/LaunchVehicle.html">launch vehicles</a> are built to.</p>
+<p class="shared muted small">The term and the class share this definition.</p>
+<p class="fb-jump">Is this right? <a href="#fb-title">Ask or comment</a> · <a href="#fb-title">Suggest a change</a></p>
+<section class="summary" aria-label="In short"><ul><li class="aspect-is">Every <strong>Launch vehicle type</strong> is an <a href="https://www.commoncoreontologies.org/ont00001045" rel="noopener" title="A Prescriptive Information Content Entity that prescribes a common set of Functions and Qualities to inhere in a set of artifact instances.">Artifact Model</a>.</li></ul></section>
+</div>
+<aside class="facts-box" aria-label="About this class"><dl><dt>Module</dt><dd><a href="../m/launches.html#classes">Launches</a></dd><dt>Steward</dt><dd><a href="https://github.com/mluttikh" rel="noopener">@mluttikh</a></dd><dt>Changed</dt><dd>28 December 2026</dd><dt>Standard</dt><dd>OWL class</dd></dl><div class="facts-actions"><p><a href="#ask">Ask a question</a></p><details class="page-actions"><summary>Use this page</summary><div class="pa-menu"><button type="button" class="pa-item js-only" data-copy-url="LaunchVehicleType.md">Copy as Markdown<span class="pa-hint">As text, for a document or a chat</span></button><button type="button" class="pa-item js-only" data-copy="https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType">Copy the identifier<span class="pa-hint">https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType</span></button><p class="pa-row"><span class="pa-label">As data</span> <a href="LaunchVehicleType.md">Markdown</a> · <a href="LaunchVehicleType.ttl">Turtle</a> · <a href="LaunchVehicleType.jsonld">JSON-LD</a> · <a href="LaunchVehicleType.json">JSON</a></p><p class="pa-row"><span class="pa-label">On GitHub</span> <a href="https://github.com/mluttikh/space-object-vocabulary/blob/main/vocab/launches/_ontology/LaunchVehicleType.ttl" rel="noopener">The file</a> · <a href="https://github.com/mluttikh/space-object-vocabulary/commits/main/vocab/launches/_ontology/LaunchVehicleType.ttl" rel="noopener">Its history</a> · <a href="https://github.com/mluttikh/space-object-vocabulary/edit/main/vocab/launches/_ontology/LaunchVehicleType.ttl" rel="noopener">Edit it</a></p></div></details></div></aside>
+</div>
+<div class="part part-use">
+<h2>Connections</h2><figure class="graph-wrap lens-wrap"><style>@container lens (width < 528px) { #lens-fit > .lens-across { display: none; } #lens-fit > .lens-down { display: block; } }</style><div class="lens-fit" id="lens-fit"><div class="lens-scroll lens-across"><svg class="lens" style="min-width:528px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 601 195" width="601" height="195" aria-hidden="true" data-focus="https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType"><defs><marker id="lens-to" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" class="lens-head"/></marker></defs><path d="M319,115 C319,89.5 319,89.5 319,64" class="lens-e lens-subclass"/><path d="M381,139 C401,139 401,139 421,139 H472" class="lens-e lens-term" marker-end="url(#lens-to)"/><path d="M148,140 H217 C237,140 237,139 257,139" class="lens-e lens-rule" marker-end="url(#lens-to)"/><text x="463" y="134" class="lens-el" text-anchor="end">models</text><text x="157" y="135" class="lens-el" text-anchor="start">built to</text><text x="157" y="152" class="lens-el" text-anchor="start">exactly 1</text><a href="../o/LaunchVehicleType.html" tabindex="-1"><g class="lens-n lens-class lens-focus lens-s-draft" transform="translate(257,115)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType"><title>Launch vehicle type (class), draft</title><rect x="0" y="0" width="124" height="48" rx="17"/><circle class="lens-mark" cx="35" cy="17.3" r="4"/><text x="44" y="17.3" dominant-baseline="central" class="lens-name">Launch</text><text x="62" y="30.8" text-anchor="middle" dominant-baseline="central" class="lens-name">vehicle type</text></g></a><g class="lens-n lens-external" transform="translate(260,30)" data-key="https://www.commoncoreontologies.org/ont00001045"><title>Artifact Model (external class)</title><rect x="0" y="0" width="118" height="34" rx="17"/><text x="59" y="17" text-anchor="middle" dominant-baseline="central" class="lens-name">Artifact Model</text></g><a href="../c/launch-vehicle-type.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(472,115)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle-type"><title>Launch vehicle type (term), draft</title><rect x="0" y="0" width="117" height="48" rx="7"/><circle class="lens-mark" cx="34" cy="17.3" r="4"/><text x="43" y="17.3" dominant-baseline="central" class="lens-name">Launch</text><text x="58.5" y="30.8" text-anchor="middle" dominant-baseline="central" class="lens-name">vehicle type</text></g></a><a href="../o/LaunchVehicle.html" tabindex="-1"><g class="lens-n lens-class lens-s-draft" transform="translate(12,123)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"><title>Launch vehicle (class), draft</title><rect x="0" y="0" width="136" height="34" rx="17"/><circle class="lens-mark" cx="19" cy="17" r="4"/><text x="28" y="17" dominant-baseline="central" class="lens-name">Launch vehicle</text></g></a></svg></div><div class="lens-scroll lens-down"><svg class="lens" style="min-width:205px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 233 232" width="233" height="232" aria-hidden="true" data-focus="https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType"><defs><marker id="lens-column-to" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" class="lens-head"/></marker></defs><path d="M30,98 V203" class="lens-e"/><path d="M30,46 v18" class="lens-e lens-broader"/><path d="M30,142 H52" class="lens-e lens-term" marker-end="url(#lens-column-to)"/><path d="M52,203 H30" class="lens-e lens-rule" marker-end="url(#lens-column-to)"/><text x="52" y="120" class="lens-el">models</text><text x="52" y="181" class="lens-el">built to: exactly 1</text><g class="lens-n lens-external" transform="translate(12,12)" data-key="https://www.commoncoreontologies.org/ont00001045"><title>Artifact Model (external class)</title><rect x="0" y="0" width="118" height="34" rx="17"/><text x="59" y="17" text-anchor="middle" dominant-baseline="central" class="lens-name">Artifact Model</text></g><a href="../o/LaunchVehicleType.html" tabindex="-1"><g class="lens-n lens-class lens-focus lens-s-draft" transform="translate(12,64)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType"><title>Launch vehicle type (class), draft</title><rect x="0" y="0" width="182" height="34" rx="17"/><circle class="lens-mark" cx="23" cy="17" r="4"/><text x="32" y="17" dominant-baseline="central" class="lens-name">Launch vehicle type</text></g></a><a href="../c/launch-vehicle-type.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(52,125)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle-type"><title>Launch vehicle type (term), draft</title><rect x="0" y="0" width="169" height="34" rx="7"/><circle class="lens-mark" cx="21" cy="17" r="4"/><text x="30" y="17" dominant-baseline="central" class="lens-name">Launch vehicle type</text></g></a><a href="../o/LaunchVehicle.html" tabindex="-1"><g class="lens-n lens-class lens-s-draft" transform="translate(52,186)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"><title>Launch vehicle (class), draft</title><rect x="0" y="0" width="136" height="34" rx="17"/><circle class="lens-mark" cx="19" cy="17" r="4"/><text x="28" y="17" dominant-baseline="central" class="lens-name">Launch vehicle</text></g></a></svg></div></div><figcaption><p class="lens-draft-key small"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><circle class="lens-mark" cx="6" cy="6" r="4"/></svg> draft</p><details class="lens-words"><summary>The picture in words</summary><ul class="lens-list"><li><a href="../o/LaunchVehicleType.html">Launch vehicle type</a> is a kind of Artifact Model</li><li><a href="../o/LaunchVehicleType.html">Launch vehicle type</a> models the term <a href="../c/launch-vehicle-type.html">Launch vehicle type</a></li><li><a href="../o/LaunchVehicle.html">Launch vehicle</a> built to: exactly 1 <a href="../o/LaunchVehicleType.html">Launch vehicle type</a></li><li>Draft: <a href="../o/LaunchVehicleType.html">Launch vehicle type</a>, <a href="../c/launch-vehicle-type.html">Launch vehicle type</a>, <a href="../o/LaunchVehicle.html">Launch vehicle</a></li></ul></details></figcaption></figure>
+<h2>Place in the ontology</h2><div class="grid3"><div><h3>Is a kind of <a class="explain" data-word="Subclass of" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#subclass-of" title="What this means" aria-label="Subclass of: what this means">?</a></h3><ul class="refs"><li><a href="https://www.commoncoreontologies.org/ont00001045" rel="noopener" title="A Prescriptive Information Content Entity that prescribes a common set of Functions and Qualities to inhere in a set of artifact instances.">Artifact Model</a></li></ul></div><div><h3>Kinds of Launch vehicle type</h3><p class="muted">None</p></div><div><h3>Never also <a class="explain" data-word="Disjoint with" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#disjoint-with" title="What this means" aria-label="Disjoint with: what this means">?</a></h3><p class="muted">None</p></div></div><p class="other-place small">The term has a place of its own. It is a top term.</p><details><summary>All the way up</summary><p class="small"><a href="https://www.commoncoreontologies.org/ont00001045" rel="noopener" title="A Prescriptive Information Content Entity that prescribes a common set of Functions and Qualities to inhere in a set of artifact instances.">Artifact Model</a> → <a href="https://www.commoncoreontologies.org/ont00000319" rel="noopener" title="A Prescriptive Information Content Entity that is a specification of an object, manifested by an agent, intended to accomplish goals, in a particular environment, using a set of primitive components, satisfying a set of requirements, subject to constraints.">Artifact Design</a> → <a href="https://www.commoncoreontologies.org/ont00000965" rel="noopener" title="An Information Content Entity that prescribes some Entity.">Prescriptive Information Content Entity</a> → <a href="https://www.commoncoreontologies.org/ont00000958" rel="noopener" title="A Generically Dependent Continuant that generically depends on some Information Bearing Entity and stands in relation of aboutness to some Entity.">Information Content Entity</a> → <a href="http://purl.obolibrary.org/obo/BFO_0000031" rel="noopener" title="(Elucidation) A generically dependent continuant is an entity that exists in virtue of the fact that there is at least one of what may be multiple copies which is the content or the pattern that multiple copies would share">generically dependent continuant</a> → <a href="http://purl.obolibrary.org/obo/BFO_0000002" rel="noopener" title="(Elucidation) A continuant is an entity that persists, endures, or continues to exist through time while maintaining its identity">continuant</a> → <a href="http://purl.obolibrary.org/obo/BFO_0000001" rel="noopener" title="(Elucidation) An entity is anything that exists or has existed or will exist">entity</a></p><p class="muted small">Each is a kind of the next. Built on Basic Formal Ontology 2020 and Common Core Ontologies 2.2.</p></details>
+<details class="formal"><summary>Formal notation</summary><p class="muted small">Manchester syntax, as in Protégé.</p><div class="copy-box"><pre class="source" tabindex="0"><code>Class: spaceo:LaunchVehicleType
+  SubClassOf:
+    cco:ont00001045</code></pre><button type="button" class="copy-icon js-only" title="Copy the notation" aria-label="Copy the notation"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></button><span class="copy-said" role="status"></span></div></details>
+<h2>Properties</h2>
+<p class="muted">No properties have this class as their domain.</p>
+  <section class="in-data" aria-labelledby="data-title">
+    <h2 id="data-title">In the data</h2>
+    <p><a href="../data/space-object-mart.html">Space object mart</a> 0.1.0: 1 place</p>
+<ul class="data-uses">
+<li><a href="https://mluttikh.github.io/space-object-mart/tables/launch-vehicle-type.html" data-card="../data/space-object-mart/mart.dim_launch_vehicle_type.json">Launch vehicle type</a> (<code>mart.dim_launch_vehicle_type</code>) has a row for each</li>    </ul>  </section>
+
+<p class="ask muted small" id="ask"><span class="label">Ask about this class</span> <a href="https://github.com/mluttikh" rel="noopener">@mluttikh</a> (steward of Launches)</p>
+</div>
+<div class="part part-ref"><p class="part-head">Reference</p>
+<h2>Used by</h2><dl class="facts used-by"><dt>In the rules of</dt><dd><a href="../o/LaunchVehicle.html" title="A rocket that brings payloads to space.">Launch vehicle</a></dd><dt>The value of</dt><dd><a href="../o/builtTo.html" title="The design that a launch vehicle was built to.">built to</a></dd></dl>
+<details class="ref-fold history"><summary><h2>History</h2> <span class="muted small">last changed 28 December 2026</span></summary><ol class="history"><li><span class="muted small">28 December 2026</span> 31 classes, each with its place in BFO or the Common Core Ontologies, and 24 test sentences <span class="muted small">· mluttikh</span></li></ol><p class="muted small">Contributors: mluttikh. <a href="https://github.com/mluttikh/space-object-vocabulary/commits/main/vocab/launches/_ontology/LaunchVehicleType.ttl">All changes</a></p></details>
+<details class="expert"><summary>Technical details</summary><p><span class="label">Identifier</span> <code class="iri">https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType</code> <button type="button" class="copy js-only" data-copy="https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType">Copy</button></p><p><span class="label">Short form</span> <code>spaceo:LaunchVehicleType</code> · <span class="label">File</span> <code>vocab/launches/_ontology/LaunchVehicleType.ttl</code></p><div class="copy-box"><pre class="source" tabindex="0"><code>@prefix adms: &lt;http://www.w3.org/ns/adms#&gt; .
+@prefix admsstatus: &lt;http://purl.org/adms/status/&gt; .
+@prefix bfo: &lt;http://purl.obolibrary.org/obo/BFO_&gt; .
+@prefix cco: &lt;https://www.commoncoreontologies.org/&gt; .
+@prefix dcterms: &lt;http://purl.org/dc/terms/&gt; .
+@prefix owl: &lt;http://www.w3.org/2002/07/owl#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix skos: &lt;http://www.w3.org/2004/02/skos/core#&gt; .
+@prefix space: &lt;https://mluttikh.github.io/space-object-vocabulary/def/&gt; .
+@prefix spaceo: &lt;https://mluttikh.github.io/space-object-vocabulary/def/ontology/&gt; .
+
+bfo:0000001
+    a owl:Class ;
+    rdfs:label &quot;entity&quot;@en .
+
+bfo:0000002
+    a owl:Class ;
+    rdfs:label &quot;continuant&quot;@en ;
+    rdfs:subClassOf bfo:0000001 .
+
+bfo:0000031
+    a owl:Class ;
+    rdfs:label &quot;generically dependent continuant&quot;@en ;
+    rdfs:subClassOf bfo:0000002 .
+
+spaceo:LaunchVehicleType
+    a owl:Class ;
+    rdfs:label &quot;Launch vehicle type&quot;@en ;
+    skos:definition &quot;A design that launch vehicles are built to.&quot;@en ;
+    rdfs:subClassOf cco:ont00001045 ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:launch-vehicle-type ;
+    rdfs:isDefinedBy space:launches .
+
+cco:ont00000319
+    a owl:Class ;
+    rdfs:label &quot;Artifact Design&quot;@en ;
+    rdfs:subClassOf cco:ont00000965 .
+
+cco:ont00000958
+    a owl:Class ;
+    rdfs:label &quot;Information Content Entity&quot;@en ;
+    rdfs:subClassOf bfo:0000031 .
+
+cco:ont00000965
+    a owl:Class ;
+    rdfs:label &quot;Prescriptive Information Content Entity&quot;@en ;
+    rdfs:subClassOf cco:ont00000958 .
+
+cco:ont00001045
+    a owl:Class ;
+    rdfs:label &quot;Artifact Model&quot;@en ;
+    rdfs:subClassOf cco:ont00000319 .
+</code></pre><button type="button" class="copy-icon js-only" title="Copy the file" aria-label="Copy the file"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></button><span class="copy-said" role="status"></span></div></details>
+</div></article>
+  </div>  <aside class="feedback" aria-labelledby="fb-title">
+<h2 id="fb-title">Is this right?</h2>    <p>Your input goes straight to the people who maintain this class (@mluttikh).</p>
+    <div class="fb-buttons">
+<a class="btn primary" href="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=term-comment.yml&amp;title=%5Bcomment%5D+Launch+vehicle+type&amp;concept=Launch+vehicle+type+%28https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fdef%2Fontology%2FLaunchVehicleType%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fo%2FLaunchVehicleType.html&amp;version=b998354&amp;current=A+design+that+launch+vehicles+are+built+to." target="_blank" rel="noopener">Ask or comment</a><a class="btn" href="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=suggest-change.yml&amp;title=%5Bchange%5D+Launch+vehicle+type&amp;concept=Launch+vehicle+type+%28https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fdef%2Fontology%2FLaunchVehicleType%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fo%2FLaunchVehicleType.html&amp;version=b998354&amp;current=A+design+that+launch+vehicles+are+built+to." target="_blank" rel="noopener">Suggest a change</a>    <p class="muted small">Opens a short form on GitHub with this class already filled in. <a href="../feedback.html">How this works</a></p>
+    </div>
+<p class="muted small edit-link">Maintainer? <a href="../edit/#class=LaunchVehicleType">Edit this class</a></p>  </aside></div>
+</div></main>
+<footer class="wrap foot">
+  <span>Space Object Vocabulary · version 0.1.0 · this page: b998354, changed 28 December 2026<br>License: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · Made from <a href="https://planet4589.org/space/gcat">GCAT (J. McDowell)</a></span>
+  <div class="theme-switch js-only" role="group" aria-label="Theme">
+    <button type="button" data-theme-choice="" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</button><button type="button" data-theme-choice="light" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</button><button type="button" data-theme-choice="dark" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</button>
+  </div>
+  <span><a href="../feedback.html">How to give feedback</a> · <a href="../picker.html">Use these terms in your forms</a> · made with termloom 0.25.1</span>
+</footer>
+</body>
+</html>

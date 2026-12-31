@@ -1,0 +1,98 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit",
+ "page": "c/transfer-orbit.html",
+ "name": "Transfer orbit",
+ "kind": "term",
+ "id": "transfer-orbit",
+ "path": "vocab/orbits/transfer-orbit.ttl",
+ "module": {
+  "id": "orbits",
+  "title": "Orbits"
+ },
+ "labels": {
+  "en": "Transfer orbit"
+ },
+ "definitions": {
+  "en": "The orbit type of long, narrow paths that are used to get from a low orbit to a geosynchronous one."
+ },
+ "synonyms": {
+  "en": [
+   "Geosynchronous transfer orbit"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The path of a rocket stage after it brought up a television satellite"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Rocket stages often stay behind in one."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit",
+  "https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit",
+   "name": "Highly elliptical orbit",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Orbits",
+  "Orbit type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Transfer orbit is a kind of Orbit type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Geosynchronous orbit and Highly elliptical orbit."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Orbit type."
+  }
+ ]
+}

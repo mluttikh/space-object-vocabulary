@@ -1,0 +1,1 @@
+{"columns": {"launch_vehicle_type_key": {"type": "integer"}, "vehicle_family": {"type": "string"}, "vehicle_type_name": {"type": "string"}}, "description": "A design of rocket that many were built to, such as Falcon 9.", "kind": "Dimension", "name": "mart.dim_launch_vehicle_type", "source": "Space object mart", "title": "Launch vehicle type"}

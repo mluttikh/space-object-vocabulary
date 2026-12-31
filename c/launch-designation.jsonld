@@ -1,0 +1,55 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:launch-designation",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Launch designation",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "International designation",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "COSPAR ID",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A code for a launch: the year, and the number of the launch in that year.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Launches that didn't reach an orbit have no international one. Some catalogues make their own for those.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "1998-067",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:launch"
+    },
+    {
+     "@id": "space:piece-designation"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:catalogues"
+   },
+   "skos:inScheme": {
+    "@id": "space:catalogues"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

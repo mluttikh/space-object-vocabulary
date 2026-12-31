@@ -1,0 +1,286 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Satellite",
+ "page": "o/Satellite.html",
+ "name": "Satellite",
+ "kind": "class",
+ "id": "Satellite",
+ "path": "vocab/objects/_ontology/Satellite.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "Satellite"
+ },
+ "definitions": {
+  "en": "A spacecraft that was made to work in an orbit around the Earth or another body in space."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/satellite"
+ ],
+ "superclasses": [
+  "https://www.commoncoreontologies.org/ont00000352",
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000352",
+    "name": "Satellite Artifact"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00001139",
+    "name": "Spacecraft"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000713",
+    "name": "Vehicle"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000995",
+    "name": "Material Artifact"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000040",
+    "name": "material entity"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000004",
+    "name": "independent continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000002",
+    "name": "continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ],
+  [
+   {
+    "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft",
+    "name": "Spacecraft"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00001139",
+    "name": "Spacecraft"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000713",
+    "name": "Vehicle"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000995",
+    "name": "Material Artifact"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000040",
+    "name": "material entity"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000004",
+    "name": "independent continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000002",
+    "name": "continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [],
+ "inheritedDisjoint": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft",
+   "disjoint": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Fragment"
+   ]
+  }
+ ],
+ "disjointSiblings": [],
+ "rules": [],
+ "inheritedRules": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+   "rules": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy"
+     },
+     ": at least one ",
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+     }
+    ]
+   ]
+  }
+ ],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/stoppedWorkingAt",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfOperation"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/wentSilentAt",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfTransmission"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPhase",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ownedBy",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/partOf",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/payloadOf",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "from": "http://purl.obolibrary.org/obo/BFO_0000040",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/knownAs",
+     "range": [
+      [
+       {
+        "key": "http://www.w3.org/2001/XMLSchema#string"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects",
+  "Space object",
+  "Spacecraft"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Satellite is a Satellite Artifact and Spacecraft."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Satellite brought to space by: at least one Launch (as every Space object)."
+  }
+ ]
+}

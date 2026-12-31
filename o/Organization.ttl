@@ -1,0 +1,53 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix cco: <https://www.commoncoreontologies.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+bfo:0000001
+    a owl:Class ;
+    rdfs:label "entity"@en .
+
+bfo:0000002
+    a owl:Class ;
+    rdfs:label "continuant"@en ;
+    rdfs:subClassOf bfo:0000001 .
+
+bfo:0000004
+    a owl:Class ;
+    rdfs:label "independent continuant"@en ;
+    rdfs:subClassOf bfo:0000002 .
+
+bfo:0000027
+    a owl:Class ;
+    rdfs:label "object aggregate"@en ;
+    rdfs:subClassOf bfo:0000040 .
+
+bfo:0000040
+    a owl:Class ;
+    rdfs:label "material entity"@en ;
+    rdfs:subClassOf bfo:0000004 .
+
+spaceo:Organization
+    a owl:Class ;
+    rdfs:label "Organization"@en ;
+    skos:definition "A group of people that works together under one name, such as a company, an agency or an army unit."@en ;
+    rdfs:subClassOf cco:ont00001180 ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:organization ;
+    rdfs:isDefinedBy space:parties .
+
+cco:ont00000300
+    a owl:Class ;
+    rdfs:label "Group of Agents"@en ;
+    rdfs:subClassOf bfo:0000027 .
+
+cco:ont00001180
+    a owl:Class ;
+    rdfs:label "Organization"@en ;
+    rdfs:subClassOf cco:ont00000300 .

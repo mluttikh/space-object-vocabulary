@@ -1,0 +1,93 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit",
+ "page": "c/geosynchronous-orbit.html",
+ "name": "Geosynchronous orbit",
+ "kind": "term",
+ "id": "geosynchronous-orbit",
+ "path": "vocab/orbits/geosynchronous-orbit.ttl",
+ "module": {
+  "id": "orbits",
+  "title": "Orbits"
+ },
+ "labels": {
+  "en": "Geosynchronous orbit"
+ },
+ "definitions": {
+  "en": "The orbit type of paths that take about as long as one turn of the Earth."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A satellite for television"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "An object that stays above one point of the equator is in a geostationary orbit, which is one kind of geosynchronous orbit."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit",
+   "name": "Highly elliptical orbit",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Orbits",
+  "Orbit type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Geosynchronous orbit is a kind of Orbit type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Transfer orbit."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Orbit type."
+  }
+ ]
+}

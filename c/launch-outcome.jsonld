@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:launch-outcome",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Launch outcome",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Launch result",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "How well a launch did what it was meant to do.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "For an orbital launch, what counts is whether the payload reached an orbit that it can use. Whether the payload works after that is not part of it.",
+    "@language": "en"
+   },
+   "skos:example": [
+    {
+     "@value": "Success",
+     "@language": "en"
+    },
+    {
+     "@value": "failure",
+     "@language": "en"
+    }
+   ],
+   "skos:related": [
+    {
+     "@id": "space:launch"
+    },
+    {
+     "@id": "space:orbital-launch"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:launches"
+   },
+   "skos:inScheme": {
+    "@id": "space:launches"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

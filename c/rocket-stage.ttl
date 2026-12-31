@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:rocket-stage
+    a skos:Concept ;
+    skos:prefLabel "Rocket stage"@en ;
+    skos:altLabel "Rocket body"@en,
+        "Upper stage"@en ;
+    skos:definition "A part of a rocket with its own engines, which is dropped when its work is done."@en ;
+    skos:scopeNote "Only stages that reached space count here."@en ;
+    skos:example "The third stage of a Saturn V"@en ;
+    skos:broader space:space-object ;
+    skos:related space:launch-vehicle ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .

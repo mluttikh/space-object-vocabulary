@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:piece-designation
+    a skos:Concept ;
+    skos:prefLabel "Piece designation"@en ;
+    skos:hiddenLabel "COSPAR ID"@en,
+        "International designator"@en ;
+    skos:definition "A code for a space object: a launch designation, and letters for the object."@en ;
+    skos:scopeNote "The launch in the code isn't always the launch that brought the object. Whatever is released from the International Space Station gets the code of its first part, from 1998."@en ;
+    skos:example "1998-067A"@en ;
+    skos:related space:launch-designation,
+        space:separation ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .

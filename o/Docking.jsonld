@@ -1,0 +1,111 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cco": "https://www.commoncoreontologies.org/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:Docking",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Docking",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The event in which two spacecraft join in space.",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": [
+    {
+     "@id": "cco:ont00000228"
+    },
+    {
+     "@id": "_:b0"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "space:docking"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:events"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "@type": "owl:Restriction",
+   "owl:minQualifiedCardinality": {
+    "@value": "2",
+    "@type": "xsd:nonNegativeInteger"
+   },
+   "owl:onClass": {
+    "@id": "spaceo:Spacecraft"
+   },
+   "owl:onProperty": {
+    "@id": "spaceo:happenedTo"
+   }
+  },
+  {
+   "@id": "cco:ont00000228",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Planned Act",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "cco:ont00000005"
+   }
+  },
+  {
+   "@id": "cco:ont00000005",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Act",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000015"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000015",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "process",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000003"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000003",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "occurrent",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000001"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000001",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "entity",
+    "@language": "en"
+   }
+  }
+ ]
+}

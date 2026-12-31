@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:partOf",
+   "@type": [
+    "owl:ObjectProperty",
+    "owl:TransitiveProperty"
+   ],
+   "rdfs:label": {
+    "@value": "part of",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The larger space object that a space object is built into, such as a station for a module.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:SpaceObject"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:objects"
+   },
+   "rdfs:range": {
+    "@id": "spaceo:SpaceObject"
+   },
+   "rdfs:subPropertyOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000176"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000176",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "continuant part of",
+    "@language": "en"
+   }
+  }
+ ]
+}

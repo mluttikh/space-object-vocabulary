@@ -1,0 +1,108 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/describesObject",
+ "page": "o/describesObject.html",
+ "name": "describes object",
+ "kind": "object",
+ "id": "describesObject",
+ "path": "vocab/catalogues/_ontology/describesObject.ttl",
+ "module": {
+  "id": "catalogues",
+  "title": "Catalogues"
+ },
+ "labels": {
+  "en": "describes object"
+ },
+ "definitions": {
+  "en": "The space object that a catalogue entry is about."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "superproperties": [
+  "https://www.commoncoreontologies.org/ont00001982"
+ ],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "forward": {
+   "min": 1,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Catalogue entry links to exactly one Space object; each Space object is linked from any number of Catalogue entries.",
+  "short": "exactly one Space object per Catalogue entry; any number of Catalogue entries per Space object",
+  "toWords": "exactly one Space object"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Catalogues"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "describes object links Catalogue entry to Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of describes."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Catalogue entry links to exactly one Space object; each Space object is linked from any number of Catalogue entries (many-to-one)."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-number",
+ "page": "c/catalogue-number.html",
+ "name": "Catalogue number",
+ "kind": "term",
+ "id": "catalogue-number",
+ "path": "vocab/catalogues/catalogue-number.ttl",
+ "module": {
+  "id": "catalogues",
+  "title": "Catalogues"
+ },
+ "labels": {
+  "en": "Catalogue number"
+ },
+ "definitions": {
+  "en": "A number that identifies one entry in a catalogue."
+ },
+ "synonyms": {
+  "en": [
+   "Catalog number"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "S00005"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Each catalogue has its own numbers."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-entry",
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-designation",
+  "https://mluttikh.github.io/space-object-vocabulary/def/piece-designation"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/reflight",
+   "name": "Reflight",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Catalogues"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Catalogue number is a top term of Catalogues."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Catalogue entry, Launch designation and Piece designation."
+  }
+ ]
+}

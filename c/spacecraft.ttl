@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:spacecraft
+    a skos:Concept ;
+    skos:prefLabel "Spacecraft"@en ;
+    skos:hiddenLabel "space craft"@en ;
+    skos:definition "A space object that was made to do its work in space."@en ;
+    skos:scopeNote "A rocket stage is not a spacecraft: its work is to bring something else to space."@en ;
+    skos:example "A weather satellite"@en,
+        "a space probe"@en ;
+    skos:broader space:space-object ;
+    skos:related space:payload ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .

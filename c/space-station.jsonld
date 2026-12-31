@@ -1,0 +1,48 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:space-station",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Space station",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A spacecraft in which people can live for weeks or longer, and where other spacecraft can dock.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "A station that is built from modules is one space object, and so is each module.",
+    "@language": "en"
+   },
+   "skos:example": [
+    {
+     "@value": "Mir",
+     "@language": "en"
+    },
+    {
+     "@value": "the International Space Station",
+     "@language": "en"
+    }
+   ],
+   "skos:broader": {
+    "@id": "space:spacecraft"
+   },
+   "skos:related": {
+    "@id": "space:docking"
+   },
+   "skos:inScheme": {
+    "@id": "space:objects"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

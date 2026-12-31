@@ -1,0 +1,31 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:success",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Success",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A launch outcome in which the payload reached an orbit that it can use, or a suborbital launch did what it was meant to do.",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "space:launch-outcome"
+   },
+   "skos:inScheme": {
+    "@id": "space:launches"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

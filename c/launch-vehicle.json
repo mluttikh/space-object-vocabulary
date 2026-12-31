@@ -1,0 +1,87 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle",
+ "page": "c/launch-vehicle.html",
+ "name": "Launch vehicle",
+ "kind": "term",
+ "id": "launch-vehicle",
+ "path": "vocab/launches/launch-vehicle.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Launch vehicle"
+ },
+ "definitions": {
+  "en": "A rocket that brings payloads to space."
+ },
+ "synonyms": {
+  "en": [
+   "Carrier rocket",
+   "Launcher"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The one rocket that launched Sputnik 1"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "One rocket, not the design that it was built to. \"Falcon 9\" is a launch vehicle type."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch",
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle-type",
+  "https://mluttikh.github.io/space-object-vocabulary/def/rocket-stage"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Launch vehicle is a top term of Launches."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Launch, Launch vehicle type and Rocket stage."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Launch vehicle."
+  }
+ ]
+}

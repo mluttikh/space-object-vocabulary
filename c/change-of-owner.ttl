@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:change-of-owner
+    a skos:Concept ;
+    skos:prefLabel "Change of owner"@en ;
+    skos:altLabel "Transfer of ownership"@en ;
+    skos:hiddenLabel "sale"@en ;
+    skos:definition "The event in which a space object goes from one owner to another."@en ;
+    skos:scopeNote "When only the name of the owner changes, that is a renaming."@en ;
+    skos:example "A satellite that is sold in orbit"@en ;
+    skos:related space:owner,
+        space:renaming ;
+    skos:topConceptOf space:parties ;
+    skos:inScheme space:parties ;
+    adms:status admsstatus:UnderDevelopment .

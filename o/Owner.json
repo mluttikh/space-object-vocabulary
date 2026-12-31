@@ -1,0 +1,169 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Owner",
+ "page": "o/Owner.html",
+ "name": "Owner",
+ "kind": "class",
+ "id": "Owner",
+ "path": "vocab/parties/_ontology/Owner.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Organizations"
+ },
+ "labels": {
+  "en": "Owner"
+ },
+ "definitions": {
+  "en": "The organization that a space object belongs to."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/owner"
+ ],
+ "superclasses": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization",
+    "name": "Organization"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00001180",
+    "name": "Organization"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000300",
+    "name": "Group of Agents"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000027",
+    "name": "object aggregate"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000040",
+    "name": "material entity"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000004",
+    "name": "independent continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000002",
+    "name": "continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [],
+ "inheritedDisjoint": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization",
+   "disjoint": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite"
+   ]
+  }
+ ],
+ "disjointSiblings": [],
+ "rules": [],
+ "inheritedRules": [],
+ "equivalent": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization"
+   },
+   " and (",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/owns"
+   },
+   ": at least one ",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   },
+   ")"
+  ]
+ ],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ceasedToExistOn",
+     "range": [
+      [
+       {
+        "key": "http://www.w3.org/2001/XMLSchema#date"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/owns",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Organizations",
+  "Organization"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Owner is an Organization."
+  },
+  {
+   "aspect": "is",
+   "text": "Anything that is Organization and (owns: at least one Space object) is an Owner, and the other way round."
+  }
+ ]
+}

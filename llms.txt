@@ -1,0 +1,45 @@
+# Space Object Vocabulary
+
+> What the words mean in a catalogue of satellites, rocket stages and debris, and of the launches that brought them to space.
+
+License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Made from: [GCAT (J. McDowell)](https://planet4589.org/space/gcat)
+
+Every term, group of terms, class, property and individual has a page (HTML) and the same as data next to it: <page>.md (the page in words, as Markdown), <page>.json (what the page shows, with the summary in words), <page>.ttl (Turtle) and <page>.jsonld (JSON-LD). For example c/<id>.html, c/<id>.md.
+
+## Modules
+
+- [Objects](https://mluttikh.github.io/space-object-vocabulary/m/objects.html): 10 terms, 9 classes. The things that people brought to space, and the pieces that came from them.
+- [Launches](https://mluttikh.github.io/space-object-vocabulary/m/launches.html): 11 terms, 7 classes. How things get to space: rockets, launch sites, and how a launch turned out.
+- [Events and phases](https://mluttikh.github.io/space-object-vocabulary/m/events.html): 10 terms, 9 classes. What happens to an object after its launch, and the phases between those events.
+- [Orbits](https://mluttikh.github.io/space-object-vocabulary/m/orbits.html): 10 terms, 2 classes. The paths that objects follow, and the types they are divided into.
+- [Organizations](https://mluttikh.github.io/space-object-vocabulary/m/parties.html): 4 terms, 2 classes. Who objects belong to, also after an organization changed its name.
+- [Catalogues](https://mluttikh.github.io/space-object-vocabulary/m/catalogues.html): 6 terms, 2 classes. What a catalogue writes down about objects, and the numbers it gives them.
+
+## Data
+
+- [Turtle (RDF)](https://mluttikh.github.io/space-object-vocabulary/downloads/space.ttl): everything
+- [JSON-LD](https://mluttikh.github.io/space-object-vocabulary/downloads/space.jsonld): everything
+- [SHACL rules](https://mluttikh.github.io/space-object-vocabulary/downloads/space-shapes.ttl): everything
+- [Spreadsheet (CSV)](https://mluttikh.github.io/space-object-vocabulary/downloads/space.csv): everything
+- [Turtle that imports Common Core Ontologies, for Protégé](https://mluttikh.github.io/space-object-vocabulary/downloads/space-with-import.ttl): everything
+- [Turtle without Common Core Ontologies](https://mluttikh.github.io/space-object-vocabulary/downloads/space-without-foundation.ttl): everything
+- [API](https://mluttikh.github.io/space-object-vocabulary/api/index.json): every module, with each term's page and data (JSON)
+- [Every term in words](https://mluttikh.github.io/space-object-vocabulary/llms-full.txt): names, definitions and how they connect, as text
+
+## Context packs
+
+Each module's approved vocabulary, compact (at most 8,000 bytes each): read the one for the domain at hand first.
+
+- [Objects](https://mluttikh.github.io/space-object-vocabulary/packs/objects.md) (JSON: https://mluttikh.github.io/space-object-vocabulary/packs/objects.json)
+- [Launches](https://mluttikh.github.io/space-object-vocabulary/packs/launches.md) (JSON: https://mluttikh.github.io/space-object-vocabulary/packs/launches.json)
+- [Events and phases](https://mluttikh.github.io/space-object-vocabulary/packs/events.md) (JSON: https://mluttikh.github.io/space-object-vocabulary/packs/events.json)
+- [Orbits](https://mluttikh.github.io/space-object-vocabulary/packs/orbits.md) (JSON: https://mluttikh.github.io/space-object-vocabulary/packs/orbits.json)
+- [Organizations](https://mluttikh.github.io/space-object-vocabulary/packs/parties.md) (JSON: https://mluttikh.github.io/space-object-vocabulary/packs/parties.json)
+- [Catalogues](https://mluttikh.github.io/space-object-vocabulary/packs/catalogues.md) (JSON: https://mluttikh.github.io/space-object-vocabulary/packs/catalogues.json)
+
+## Data that uses the vocabulary
+
+- [Space object mart](https://mluttikh.github.io/space-object-vocabulary/data/space-object-mart.html): space-object-mart 0.1.0, 10 tables, 73 columns
+- [Where data uses each entity](https://mluttikh.github.io/space-object-vocabulary/api/data.json): for each IRI, the tables, columns and codes that use it (JSON)

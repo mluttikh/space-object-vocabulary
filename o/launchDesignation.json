@@ -1,0 +1,87 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchDesignation",
+ "page": "o/launchDesignation.html",
+ "name": "launch designation",
+ "kind": "datatype",
+ "id": "launchDesignation",
+ "path": "vocab/launches/_ontology/launchDesignation.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "launch designation"
+ },
+ "definitions": {
+  "en": "The code of a launch: the year, and the number of the launch in that year."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": null,
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "launch designation gives Launch a value: text."
+  },
+  {
+   "aspect": "has",
+   "text": "It is functional: a thing has it once, or not at all."
+  }
+ ]
+}

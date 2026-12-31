@@ -1,0 +1,86 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/end-of-operation",
+ "page": "c/end-of-operation.html",
+ "name": "End of operation",
+ "kind": "term",
+ "id": "end-of-operation",
+ "path": "vocab/events/end-of-operation.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "End of operation"
+ },
+ "definitions": {
+  "en": "The moment at which a spacecraft stops doing the work that it was made for."
+ },
+ "synonyms": {
+  "en": [
+   "End of mission"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A weather satellite that is replaced and switched to stand-by"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "The spacecraft may still be used for tests, or still send a signal. Often only the year is known."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/end-of-transmission",
+  "https://mluttikh.github.io/space-object-vocabulary/def/satellite",
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-debris"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfOperation"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "End of operation is a top term of Events and phases."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to End of transmission, Satellite and Space debris."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class End of operation."
+  }
+ ]
+}

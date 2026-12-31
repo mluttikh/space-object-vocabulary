@@ -1,0 +1,1533 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+space:ontology
+    a owl:Ontology ;
+    dcterms:title "Space Object Vocabulary ontology"@en ;
+    dcterms:source <https://planet4589.org/space/gcat> ;
+    dcterms:description "What the words mean in a catalogue of satellites, rocket stages and debris, and of the launches that brought them to space."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI spaceo:0.1.0 ;
+    owl:versionInfo "0.1.0" .
+
+space:catalogues
+    a skos:ConceptScheme ;
+    skos:prefLabel "Catalogues"@en ;
+    skos:definition "What a catalogue writes down about objects, and the numbers it gives them."@en ;
+    dcterms:source <https://planet4589.org/space/gcat> ;
+    skos:hasTopConcept space:approximate-date,
+        space:catalogue,
+        space:catalogue-entry,
+        space:catalogue-number,
+        space:launch-designation,
+        space:piece-designation ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" .
+
+space:events
+    a skos:ConceptScheme ;
+    skos:prefLabel "Events and phases"@en ;
+    skos:definition "What happens to an object after its launch, and the phases between those events."@en ;
+    dcterms:source <https://planet4589.org/space/gcat> ;
+    skos:hasTopConcept space:break-up,
+        space:collision,
+        space:docking,
+        space:end-of-operation,
+        space:end-of-transmission,
+        space:parent-object,
+        space:phase,
+        space:re-entry,
+        space:separation,
+        space:undocking ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" .
+
+space:launches
+    a skos:ConceptScheme ;
+    skos:prefLabel "Launches"@en ;
+    skos:definition "How things get to space: rockets, launch sites, and how a launch turned out."@en ;
+    dcterms:source <https://planet4589.org/space/gcat> ;
+    skos:hasTopConcept space:launch,
+        space:launch-outcome,
+        space:launch-site,
+        space:launch-vehicle,
+        space:launch-vehicle-type,
+        space:success-share ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" .
+
+space:objects
+    a skos:ConceptScheme ;
+    skos:prefLabel "Objects"@en ;
+    skos:definition "The things that people brought to space, and the pieces that came from them."@en ;
+    dcterms:source <https://planet4589.org/space/gcat> ;
+    skos:hasTopConcept space:initial-mass,
+        space:space-object ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" .
+
+space:orbits
+    a skos:ConceptScheme ;
+    skos:prefLabel "Orbits"@en ;
+    skos:definition "The paths that objects follow, and the types they are divided into."@en ;
+    dcterms:source <https://planet4589.org/space/gcat> ;
+    skos:hasTopConcept space:apogee,
+        space:inclination,
+        space:orbit,
+        space:orbit-type,
+        space:perigee ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" .
+
+space:parties
+    a skos:ConceptScheme ;
+    skos:prefLabel "Organizations"@en ;
+    skos:definition "Who objects belong to, also after an organization changed its name."@en ;
+    dcterms:source <https://planet4589.org/space/gcat> ;
+    skos:hasTopConcept space:change-of-owner,
+        space:organization,
+        space:owner,
+        space:renaming ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" .
+
+space:apogee
+    a skos:Concept ;
+    skos:prefLabel "Apogee"@en ;
+    skos:definition "The height of the highest point of an orbit around the Earth, above its surface."@en ;
+    skos:scopeNote "The word also names the point itself. Here it is always the height."@en ;
+    skos:example "35,786 km for a geosynchronous orbit that is a circle"@en ;
+    skos:related space:orbit ;
+    skos:topConceptOf space:orbits ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:approximate-date
+    a skos:Concept ;
+    skos:prefLabel "Approximate date"@en ;
+    skos:altLabel "Vague date"@en ;
+    skos:definition "A date of which only the day, month, year or decade is known, or which is a guess."@en ;
+    skos:scopeNote "Write down how precise it is. \"2001\" is not 1 January 2001."@en ;
+    skos:example "1960 June, perhaps"@en ;
+    skos:related space:catalogue-entry ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:break-up
+    a skos:Concept ;
+    skos:prefLabel "Break-up"@en ;
+    skos:altLabel "Fragmentation event"@en ;
+    skos:hiddenLabel "breakup"@en,
+        "explosion"@en ;
+    skos:definition "The event in which a space object falls apart in space, and leaves fragments."@en ;
+    skos:scopeNote "The cause can be an explosion, a collision or a test of a weapon. An object that burns up on its way down is a re-entry."@en ;
+    skos:example "A rocket stage that explodes because of fuel left in its tank"@en ;
+    skos:related space:collision,
+        space:fragment,
+        space:separation ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:catalogue
+    a skos:Concept ;
+    skos:prefLabel "Catalogue"@en ;
+    skos:altLabel "Catalog"@en ;
+    skos:definition "A list of space objects or launches that somebody keeps up to date."@en ;
+    skos:example "The satellite catalogue of the United States"@en ;
+    skos:related space:catalogue-entry ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:catalogue-entry
+    a skos:Concept ;
+    skos:prefLabel "Catalogue entry"@en ;
+    skos:altLabel "Catalog entry"@en ;
+    skos:definition "A record in a catalogue that describes one space object during one flight."@en ;
+    skos:scopeNote "The entry is information, the object is a thing. An object that flew twice has two entries, so the number of entries is not the number of objects."@en ;
+    skos:example "The line about Sputnik 1"@en ;
+    skos:related space:catalogue,
+        space:catalogue-number,
+        space:reflight,
+        space:space-object ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:catalogue-number
+    a skos:Concept ;
+    skos:prefLabel "Catalogue number"@en ;
+    skos:altLabel "Catalog number"@en ;
+    skos:hiddenLabel "NORAD ID"@en,
+        "SATCAT number"@en ;
+    skos:definition "A number that identifies one entry in a catalogue."@en ;
+    skos:scopeNote "Each catalogue has its own numbers."@en ;
+    skos:example "S00005"@en ;
+    skos:related space:catalogue-entry,
+        space:launch-designation,
+        space:piece-designation ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:change-of-owner
+    a skos:Concept ;
+    skos:prefLabel "Change of owner"@en ;
+    skos:altLabel "Transfer of ownership"@en ;
+    skos:hiddenLabel "sale"@en ;
+    skos:definition "The event in which a space object goes from one owner to another."@en ;
+    skos:scopeNote "When only the name of the owner changes, that is a renaming."@en ;
+    skos:example "A satellite that is sold in orbit"@en ;
+    skos:related space:owner,
+        space:renaming ;
+    skos:topConceptOf space:parties ;
+    skos:inScheme space:parties ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:collision
+    a skos:Concept ;
+    skos:prefLabel "Collision"@en ;
+    skos:hiddenLabel "crash"@en,
+        "impact"@en ;
+    skos:definition "The event in which two space objects hit each other."@en ;
+    skos:scopeNote "A collision may cause a break-up of both, of one, or of none."@en ;
+    skos:example "The crash of two satellites, Iridium 33 and Kosmos 2251, in 2009"@en ;
+    skos:related space:break-up ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:component
+    a skos:Concept ;
+    skos:prefLabel "Component"@en ;
+    skos:definition "A part of a spacecraft or rocket that came loose in one piece, and is followed as an object of its own."@en ;
+    skos:scopeNote "Most components were meant to come loose. A piece that broke off is a fragment."@en ;
+    skos:example "A lens cap"@en,
+        "a clamp that held a satellite on its rocket"@en ;
+    skos:broader space:space-object ;
+    skos:related space:fragment,
+        space:separation ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:docking
+    a skos:Concept ;
+    skos:prefLabel "Docking"@en ;
+    skos:altLabel "Berthing"@en ;
+    skos:hiddenLabel "rendezvous"@en ;
+    skos:definition "The event in which two spacecraft join in space."@en ;
+    skos:scopeNote "Also when an arm of one of them pulls the other in."@en ;
+    skos:example "A cargo ship arriving at a space station"@en ;
+    skos:related space:space-station,
+        space:undocking ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:end-of-operation
+    a skos:Concept ;
+    skos:prefLabel "End of operation"@en ;
+    skos:altLabel "End of mission"@en ;
+    skos:hiddenLabel "retired"@en ;
+    skos:definition "The moment at which a spacecraft stops doing the work that it was made for."@en ;
+    skos:scopeNote "The spacecraft may still be used for tests, or still send a signal. Often only the year is known."@en ;
+    skos:example "A weather satellite that is replaced and switched to stand-by"@en ;
+    skos:related space:end-of-transmission,
+        space:satellite ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:end-of-transmission
+    a skos:Concept ;
+    skos:prefLabel "End of transmission"@en ;
+    skos:definition "The moment after which a spacecraft doesn't send any signal again."@en ;
+    skos:scopeNote "A spacecraft is dead from this moment. For many old satellites it is a guess."@en ;
+    skos:example "An old satellite whose radio beacon goes silent"@en ;
+    skos:related space:end-of-operation,
+        space:satellite ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:failure
+    a skos:Concept,
+        spaceo:LaunchOutcome ;
+    skos:prefLabel "Failure"@en ;
+    skos:definition "A launch outcome in which the payload didn't reach an orbit that it can use, or a suborbital launch didn't do what it was meant to do."@en ;
+    skos:broader space:launch-outcome ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:fragment
+    a skos:Concept ;
+    skos:prefLabel "Fragment"@en ;
+    skos:altLabel "Fragmentation debris"@en ;
+    skos:definition "A piece of a space object that broke up."@en ;
+    skos:scopeNote "Some catalogues call only these pieces \"debris\". Here space debris is wider: it includes whole objects without a use."@en ;
+    skos:example "A piece of a weather satellite that was hit on purpose"@en ;
+    skos:broader space:space-object ;
+    skos:related space:break-up,
+        space:component,
+        space:space-debris ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:geosynchronous-orbit
+    a skos:Concept,
+        spaceo:OrbitType ;
+    skos:prefLabel "Geosynchronous orbit"@en ;
+    skos:hiddenLabel "GEO"@en,
+        "geostationary"@en ;
+    skos:definition "The orbit type of paths that take about as long as one turn of the Earth."@en ;
+    skos:scopeNote "An object that stays above one point of the equator is in a geostationary orbit, which is one kind of geosynchronous orbit."@en ;
+    skos:example "A satellite for television"@en ;
+    skos:broader space:orbit-type ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:highly-elliptical-orbit
+    a skos:Concept,
+        spaceo:OrbitType ;
+    skos:prefLabel "Highly elliptical orbit"@en ;
+    skos:hiddenLabel "HEO"@en ;
+    skos:definition "The orbit type of long, narrow paths that come close to the Earth on one side and go far away on the other."@en ;
+    skos:scopeNote "Paths that lead to a geosynchronous orbit are a type of their own: transfer orbit."@en ;
+    skos:example "A satellite that hangs above the far north for hours"@en ;
+    skos:broader space:orbit-type ;
+    skos:related space:transfer-orbit ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:inclination
+    a skos:Concept ;
+    skos:prefLabel "Inclination"@en ;
+    skos:definition "The angle between the plane of an orbit and the plane of the equator."@en ;
+    skos:scopeNote "Above 90 degrees the object goes around against the rotation of the Earth."@en ;
+    skos:example "51.6 degrees for the International Space Station"@en ;
+    skos:related space:orbit ;
+    skos:topConceptOf space:orbits ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:initial-mass
+    a skos:Concept ;
+    skos:prefLabel "Initial mass"@en ;
+    skos:altLabel "launch mass"@en ;
+    skos:definition "The mass of a space object when its flight in space begins, with its fuel."@en ;
+    skos:scopeNote "Without its fuel it is the dry mass. The initial mass doesn't count what is still attached to the object, such as an adapter."@en ;
+    skos:example "A satellite of 500 kg that carries 100 kg of fuel has an initial mass of 600 kg."@en ;
+    skos:related space:space-object ;
+    skos:topConceptOf space:objects ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:launch
+    a skos:Concept ;
+    skos:prefLabel "Launch"@en ;
+    skos:hiddenLabel "lift-off"@en,
+        "liftoff"@en ;
+    skos:definition "The act of sending a rocket on its way to space."@en ;
+    skos:scopeNote "A launch starts when the rocket first moves. An attempt that ends before that is not a launch."@en ;
+    skos:example "The launch of Sputnik 1 on 4 October 1957"@en ;
+    skos:narrower space:orbital-launch,
+        space:reflight,
+        space:suborbital-launch ;
+    skos:related space:launch-site,
+        space:launch-vehicle,
+        space:payload ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:launch-designation
+    a skos:Concept ;
+    skos:prefLabel "Launch designation"@en ;
+    skos:altLabel "International designation"@en ;
+    skos:hiddenLabel "COSPAR ID"@en ;
+    skos:definition "A code for a launch: the year, and the number of the launch in that year."@en ;
+    skos:scopeNote "Launches that didn't reach an orbit have no international one. Some catalogues make their own for those."@en ;
+    skos:example "1998-067"@en ;
+    skos:related space:launch,
+        space:piece-designation ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:launch-outcome
+    a skos:Concept ;
+    skos:prefLabel "Launch outcome"@en ;
+    skos:altLabel "Launch result"@en ;
+    skos:definition "How well a launch did what it was meant to do."@en ;
+    skos:scopeNote "For an orbital launch, what counts is whether the payload reached an orbit that it can use. Whether the payload works after that is not part of it."@en ;
+    skos:example "Success"@en,
+        "failure"@en ;
+    skos:narrower space:failure,
+        space:success ;
+    skos:related space:launch,
+        space:orbital-launch ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:launch-site
+    a skos:Concept ;
+    skos:prefLabel "Launch site"@en ;
+    skos:altLabel "Cosmodrome"@en,
+        "Spaceport"@en ;
+    skos:definition "A place with the buildings and equipment that rockets are launched from."@en ;
+    skos:scopeNote "A site stays the same place when it gets another name. A ship or an aircraft that launches rockets is not a site."@en ;
+    skos:example "Baikonur"@en,
+        "Cape Canaveral"@en ;
+    skos:related space:launch ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:launch-vehicle
+    a skos:Concept ;
+    skos:prefLabel "Launch vehicle"@en ;
+    skos:altLabel "Carrier rocket"@en,
+        "Launcher"@en ;
+    skos:definition "A rocket that brings payloads to space."@en ;
+    skos:scopeNote "One rocket, not the design that it was built to. \"Falcon 9\" is a launch vehicle type."@en ;
+    skos:example "The one rocket that launched Sputnik 1"@en ;
+    skos:related space:launch,
+        space:launch-vehicle-type,
+        space:rocket-stage ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:launch-vehicle-type
+    a skos:Concept ;
+    skos:prefLabel "Launch vehicle type"@en ;
+    skos:altLabel "Rocket type"@en ;
+    skos:hiddenLabel "rocket model"@en ;
+    skos:definition "A design that launch vehicles are built to."@en ;
+    skos:scopeNote "A type isn't launched, the rockets of that type are. So how often it fails is a share of launches."@en ;
+    skos:example "Falcon 9"@en,
+        "Soyuz-U"@en ;
+    skos:related space:launch-vehicle ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:low-earth-orbit
+    a skos:Concept,
+        spaceo:OrbitType ;
+    skos:prefLabel "Low Earth orbit"@en ;
+    skos:hiddenLabel "LEO"@en ;
+    skos:definition "The orbit type of paths less than 2,000 kilometres above the Earth."@en ;
+    skos:scopeNote "Some catalogues take a time of two hours for one round as the limit."@en ;
+    skos:example "A space station at 400 kilometres"@en ;
+    skos:broader space:orbit-type ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:medium-earth-orbit
+    a skos:Concept,
+        spaceo:OrbitType ;
+    skos:prefLabel "Medium Earth orbit"@en ;
+    skos:hiddenLabel "MEO"@en ;
+    skos:definition "The orbit type of nearly round paths between low Earth orbit and geosynchronous orbit."@en ;
+    skos:example "Satellites for navigation, at about 20,000 kilometres"@en ;
+    skos:broader space:orbit-type ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+
+spaceo:BreakUp
+    a owl:Class ;
+    rdfs:label "Break-up"@en ;
+    skos:definition "The event in which a space object falls apart in space, and leaves fragments."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass spaceo:SpaceObject ;
+        owl:onProperty spaceo:happenedTo ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:break-up ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:Catalogue
+    a owl:Class ;
+    rdfs:label "Catalogue"@en ;
+    skos:definition "A list of space objects or launches that somebody keeps up to date."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:catalogue ;
+    owl:disjointWith spaceo:CatalogueEntry ;
+    rdfs:isDefinedBy space:catalogues .
+
+spaceo:CatalogueEntry
+    a owl:Class ;
+    rdfs:label "Catalogue entry"@en ;
+    skos:definition "A record in a catalogue that describes one space object during one flight."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass spaceo:Catalogue ;
+        owl:onProperty spaceo:inCatalogue ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ],
+        [
+            a owl:Restriction ;
+            owl:onClass spaceo:SpaceObject ;
+            owl:onProperty spaceo:describesObject ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+        ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:catalogue-entry ;
+    owl:hasKey ( spaceo:inCatalogue spaceo:catalogueNumber ) ;
+    rdfs:isDefinedBy space:catalogues .
+
+spaceo:Collision
+    a owl:Class ;
+    rdfs:label "Collision"@en ;
+    skos:definition "The event in which two space objects hit each other."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+        owl:onClass spaceo:SpaceObject ;
+        owl:onProperty spaceo:happenedTo
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:collision ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:Component
+    a owl:Class ;
+    rdfs:label "Component"@en ;
+    skos:definition "A part of a spacecraft or rocket that came loose in one piece, and is followed as an object of its own."@en ;
+    rdfs:subClassOf spaceo:SpaceObject ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:component ;
+    rdfs:isDefinedBy space:objects .
+
+spaceo:Docking
+    a owl:Class ;
+    rdfs:label "Docking"@en ;
+    skos:definition "The event in which two spacecraft join in space."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+        owl:onClass spaceo:Spacecraft ;
+        owl:onProperty spaceo:happenedTo
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:docking ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:EndOfOperation
+    a owl:Class ;
+    rdfs:label "End of operation"@en ;
+    skos:definition "The moment at which a spacecraft stops doing the work that it was made for."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:end-of-operation ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:EndOfTransmission
+    a owl:Class ;
+    rdfs:label "End of transmission"@en ;
+    skos:definition "The moment after which a spacecraft doesn't send any signal again."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:end-of-transmission ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:Fragment
+    a owl:Class ;
+    rdfs:label "Fragment"@en ;
+    skos:definition "A piece of a space object that broke up."@en ;
+    rdfs:subClassOf spaceo:SpaceObject,
+        [
+            a owl:Restriction ;
+            owl:onProperty spaceo:cameFromBreakUp ;
+            owl:someValuesFrom spaceo:BreakUp
+        ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:fragment ;
+    owl:disjointWith spaceo:Component,
+        spaceo:RocketStage,
+        spaceo:Spacecraft ;
+    rdfs:isDefinedBy space:objects .
+
+spaceo:Launch
+    a owl:Class ;
+    rdfs:label "Launch"@en ;
+    skos:definition "The act of sending a rocket on its way to space."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass spaceo:LaunchVehicle ;
+        owl:onProperty spaceo:launchedWith ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:launch ;
+    owl:hasKey ( spaceo:launchDesignation ) ;
+    rdfs:isDefinedBy space:launches .
+
+spaceo:LaunchOutcome
+    a owl:Class ;
+    rdfs:label "Launch outcome"@en ;
+    skos:definition "How well a launch did what it was meant to do."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:launch-outcome ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:hasValue space:launch-outcome ;
+        owl:onProperty skos:broaderTransitive
+    ] ;
+    rdfs:isDefinedBy space:launches .
+
+spaceo:LaunchSite
+    a owl:Class ;
+    rdfs:label "Launch site"@en ;
+    skos:definition "A place with the buildings and equipment that rockets are launched from."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:launch-site ;
+    owl:disjointWith spaceo:Organization ;
+    rdfs:isDefinedBy space:launches .
+
+spaceo:LaunchVehicle
+    a owl:Class ;
+    rdfs:label "Launch vehicle"@en ;
+    skos:definition "A rocket that brings payloads to space."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass spaceo:LaunchVehicleType ;
+        owl:onProperty spaceo:builtTo ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:launch-vehicle ;
+    rdfs:isDefinedBy space:launches .
+
+spaceo:LaunchVehicleType
+    a owl:Class ;
+    rdfs:label "Launch vehicle type"@en ;
+    skos:definition "A design that launch vehicles are built to."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:launch-vehicle-type ;
+    rdfs:isDefinedBy space:launches .
+
+spaceo:Orbit
+    a owl:Class ;
+    rdfs:label "Orbit"@en ;
+    skos:definition "The path that a space object follows around the Earth or another body in space."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass spaceo:OrbitType ;
+        owl:onProperty spaceo:hasOrbitType ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:orbit ;
+    rdfs:isDefinedBy space:orbits .
+
+spaceo:OrbitType
+    a owl:Class ;
+    rdfs:label "Orbit type"@en ;
+    skos:definition "A kind of orbit, by its height, its shape and the time that it takes to go round."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:orbit-type ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:hasValue space:orbit-type ;
+        owl:onProperty skos:broaderTransitive
+    ] ;
+    rdfs:isDefinedBy space:orbits .
+
+spaceo:OrbitalLaunch
+    a owl:Class ;
+    rdfs:label "Orbital launch"@en ;
+    skos:definition "A launch that is meant to bring something into an orbit, or farther away."@en ;
+    rdfs:subClassOf spaceo:Launch ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:orbital-launch ;
+    owl:disjointWith spaceo:SuborbitalLaunch ;
+    rdfs:isDefinedBy space:launches .
+
+spaceo:Organization
+    a owl:Class ;
+    rdfs:label "Organization"@en ;
+    skos:definition "A group of people that works together under one name, such as a company, an agency or an army unit."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:organization ;
+    rdfs:isDefinedBy space:parties .
+
+spaceo:Owner
+    a owl:Class ;
+    rdfs:label "Owner"@en ;
+    skos:definition "The organization that a space object belongs to."@en ;
+    rdfs:subClassOf spaceo:Organization ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:owner ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            spaceo:Organization
+            [
+                a owl:Restriction ;
+                owl:onProperty spaceo:owns ;
+                owl:someValuesFrom spaceo:SpaceObject
+            ]
+        )
+    ] ;
+    rdfs:isDefinedBy space:parties .
+
+spaceo:Payload
+    a owl:Class ;
+    rdfs:label "Payload"@en ;
+    skos:definition "A space object that a launch was meant to bring to space."@en ;
+    rdfs:subClassOf spaceo:SpaceObject ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:payload ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            spaceo:SpaceObject
+            [
+                a owl:Restriction ;
+                owl:onProperty spaceo:payloadOf ;
+                owl:someValuesFrom spaceo:Launch
+            ]
+        )
+    ] ;
+    rdfs:isDefinedBy space:objects .
+
+spaceo:Phase
+    a owl:Class ;
+    rdfs:label "Phase"@en ;
+    skos:definition "A period in which a space object stays in the same state, such as in free flight or docked."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass spaceo:SpaceObject ;
+        owl:onProperty spaceo:phaseOf ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:phase ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:ReEntry
+    a owl:Class ;
+    rdfs:label "Re-entry"@en ;
+    skos:definition "The event in which a space object comes back into the atmosphere."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty spaceo:happenedTo ;
+        owl:someValuesFrom spaceo:SpaceObject
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:re-entry ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:RocketStage
+    a owl:Class ;
+    rdfs:label "Rocket stage"@en ;
+    skos:definition "A part of a rocket with its own engines, which is dropped when its work is done."@en ;
+    rdfs:subClassOf spaceo:SpaceObject ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:rocket-stage ;
+    rdfs:isDefinedBy space:objects .
+
+spaceo:Satellite
+    a owl:Class ;
+    rdfs:label "Satellite"@en ;
+    skos:definition "A spacecraft that was made to work in an orbit around the Earth or another body in space."@en ;
+    rdfs:subClassOf spaceo:Spacecraft ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:satellite ;
+    rdfs:isDefinedBy space:objects .
+
+spaceo:Separation
+    a owl:Class ;
+    rdfs:label "Separation"@en ;
+    skos:definition "The event in which a space object comes loose from the object that carried it."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+        owl:onClass spaceo:SpaceObject ;
+        owl:onProperty spaceo:happenedTo
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:separation ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:SpaceDebris
+    a owl:Class ;
+    rdfs:label "Space debris"@en ;
+    skos:definition "A space object that has no use any more, or never had one."@en ;
+    rdfs:subClassOf spaceo:SpaceObject ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:space-debris ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            spaceo:SpaceObject
+            [
+                a owl:Class ;
+                owl:unionOf (
+                    spaceo:Fragment
+                    spaceo:Component
+                    spaceo:RocketStage
+                    [
+                        a owl:Restriction ;
+                        owl:onProperty spaceo:stoppedWorkingAt ;
+                        owl:someValuesFrom spaceo:EndOfOperation
+                    ]
+                )
+            ]
+        )
+    ] ;
+    rdfs:isDefinedBy space:objects .
+
+spaceo:SpaceObject
+    a owl:Class ;
+    rdfs:label "Space object"@en ;
+    skos:definition "A thing that people made, or a piece of such a thing, that is or was in space."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty spaceo:broughtToSpaceBy ;
+        owl:someValuesFrom spaceo:Launch
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:space-object ;
+    rdfs:isDefinedBy space:objects .
+
+spaceo:SpaceStation
+    a owl:Class ;
+    rdfs:label "Space station"@en ;
+    skos:definition "A spacecraft in which people can live for weeks or longer, and where other spacecraft can dock."@en ;
+    rdfs:subClassOf spaceo:Spacecraft ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:space-station ;
+    rdfs:isDefinedBy space:objects .
+
+spaceo:Spacecraft
+    a owl:Class ;
+    rdfs:label "Spacecraft"@en ;
+    skos:definition "A space object that was made to do its work in space."@en ;
+    rdfs:subClassOf spaceo:SpaceObject ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:spacecraft ;
+    rdfs:isDefinedBy space:objects .
+
+spaceo:SuborbitalLaunch
+    a owl:Class ;
+    rdfs:label "Suborbital launch"@en ;
+    skos:definition "A launch that is meant to go up and come down again without going around the Earth."@en ;
+    rdfs:subClassOf spaceo:Launch ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:suborbital-launch ;
+    rdfs:isDefinedBy space:launches .
+
+spaceo:Undocking
+    a owl:Class ;
+    rdfs:label "Undocking"@en ;
+    skos:definition "The event in which two spacecraft that were joined in space come apart again."@en ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+        owl:onClass spaceo:Spacecraft ;
+        owl:onProperty spaceo:happenedTo
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:undocking ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:aboutFlight
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "about flight"@en ;
+    skos:definition "The launch that starts the flight that a catalogue entry is about."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:CatalogueEntry ;
+    rdfs:isDefinedBy space:catalogues ;
+    rdfs:range spaceo:Launch .
+
+spaceo:attachedTo
+    a owl:ObjectProperty ;
+    rdfs:label "attached to"@en ;
+    skos:definition "The space object that the one in the phase is docked to, or fixed to. Who is attached to a module is also attached to the station that it is part of."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:propertyChainAxiom ( spaceo:attachedTo spaceo:partOf ) ;
+    rdfs:domain spaceo:Phase ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range spaceo:SpaceObject .
+
+spaceo:beginsOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "begins on"@en ;
+    skos:definition "The day on which a phase begins. When only the month, year or decade is known: its first day."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Phase ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range xsd:date .
+
+spaceo:beginsWith
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "begins with"@en ;
+    skos:definition "The event that starts a phase."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Phase ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:belongsTo
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "belongs to"@en ;
+    skos:definition "The organization that the space object belongs to during the phase."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Phase ;
+    rdfs:isDefinedBy space:parties ;
+    rdfs:range spaceo:Organization .
+
+spaceo:broughtToSpaceBy
+    a owl:ObjectProperty ;
+    rdfs:label "brought to space by"@en ;
+    skos:definition "The launch that really brought a space object to space. What comes from another object in space was brought by the launch of that one."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:propertyChainAxiom ( spaceo:cameFrom spaceo:broughtToSpaceBy ) ;
+    rdfs:domain spaceo:SpaceObject ;
+    rdfs:isDefinedBy space:launches ;
+    rdfs:range spaceo:Launch .
+
+spaceo:builtTo
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "built to"@en ;
+    skos:definition "The design that a launch vehicle was built to."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:LaunchVehicle ;
+    rdfs:isDefinedBy space:launches ;
+    rdfs:range spaceo:LaunchVehicleType .
+
+spaceo:cameFrom
+    a owl:ObjectProperty ;
+    rdfs:label "came from"@en ;
+    skos:definition "The space object that another one came loose from, or broke off from."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:propertyChainAxiom ( spaceo:cameFromBreakUp spaceo:happenedTo ) ;
+    rdfs:domain spaceo:SpaceObject ;
+    rdfs:isDefinedBy space:objects ;
+    rdfs:range spaceo:SpaceObject .
+
+spaceo:cameFromBreakUp
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "came from break-up"@en ;
+    skos:definition "The break-up that a fragment came from."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Fragment ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range spaceo:BreakUp .
+
+spaceo:catalogueNumber
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "catalogue number"@en ;
+    skos:definition "The number of an entry in its catalogue."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:CatalogueEntry ;
+    rdfs:isDefinedBy space:catalogues ;
+    rdfs:range xsd:string .
+
+spaceo:ceasedToExistOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "ceased to exist on"@en ;
+    skos:definition "The day on which an organization stopped to exist. Not the day on which it only got another name."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Organization ;
+    rdfs:isDefinedBy space:parties ;
+    rdfs:range xsd:date .
+
+spaceo:dateKnownToThe
+    a owl:DatatypeProperty ;
+    rdfs:label "date known to the"@en ;
+    skos:definition "How precise the date of an event or a phase is."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range [
+        a rdfs:Datatype ;
+        owl:onDatatype xsd:string ;
+        owl:withRestrictions (
+            [
+                xsd:pattern "day|month|year|decade"
+            ]
+        )
+    ] .
+
+spaceo:describesObject
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "describes object"@en ;
+    skos:definition "The space object that a catalogue entry is about."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:CatalogueEntry ;
+    rdfs:isDefinedBy space:catalogues ;
+    rdfs:range spaceo:SpaceObject .
+
+spaceo:endsOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "ends on"@en ;
+    skos:definition "The day on which a phase ends. When only the month, year or decade is known: its first day."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Phase ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range xsd:date .
+
+spaceo:endsWith
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "ends with"@en ;
+    skos:definition "The event that ends a phase."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Phase ;
+    rdfs:isDefinedBy space:events .
+
+spaceo:happenedOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "happened on"@en ;
+    skos:definition "The day of an event. When only the month, year or decade is known: its first day."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range xsd:date .
+
+spaceo:happenedTo
+    a owl:ObjectProperty ;
+    rdfs:label "happened to"@en ;
+    skos:definition "A space object that an event happens to."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range spaceo:SpaceObject .
+
+spaceo:hasOrbitType
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has orbit type"@en ;
+    skos:definition "The type that an orbit counts as."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Orbit ;
+    rdfs:isDefinedBy space:orbits ;
+    rdfs:range spaceo:OrbitType .
+
+spaceo:hasOutcome
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has outcome"@en ;
+    skos:definition "How well a launch did what it was meant to do."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Launch ;
+    rdfs:isDefinedBy space:launches ;
+    rdfs:range spaceo:LaunchOutcome .
+
+spaceo:hasPayload
+    a owl:ObjectProperty ;
+    rdfs:label "has payload"@en ;
+    skos:definition "A space object that a launch was meant to bring to space."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Launch ;
+    rdfs:isDefinedBy space:launches ;
+    rdfs:range spaceo:SpaceObject .
+
+spaceo:hasPhase
+    a owl:ObjectProperty ;
+    rdfs:label "has phase"@en ;
+    skos:definition "A phase that a space object was or is in."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf spaceo:phaseOf ;
+    rdfs:domain spaceo:SpaceObject ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range spaceo:Phase .
+
+spaceo:inCatalogue
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "in catalogue"@en ;
+    skos:definition "The catalogue that an entry is in."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:CatalogueEntry ;
+    rdfs:isDefinedBy space:catalogues ;
+    rdfs:range spaceo:Catalogue .
+
+spaceo:inOrbit
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "in orbit"@en ;
+    skos:definition "The orbit that the space object follows during the phase."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Phase ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range spaceo:Orbit .
+
+spaceo:knownAs
+    a owl:DatatypeProperty ;
+    rdfs:label "known as"@en ;
+    skos:definition "A name that an organization or a launch site has, or had."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:isDefinedBy space:parties ;
+    rdfs:range xsd:string .
+
+spaceo:launchDesignation
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "launch designation"@en ;
+    skos:definition "The code of a launch: the year, and the number of the launch in that year."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Launch ;
+    rdfs:isDefinedBy space:launches ;
+    rdfs:range xsd:string .
+
+spaceo:launchedFrom
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "launched from"@en ;
+    skos:definition "The site that a launch started from. A launch from a ship or an aircraft has none."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Launch ;
+    rdfs:isDefinedBy space:launches ;
+    rdfs:range spaceo:LaunchSite .
+
+spaceo:launchedWith
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "launched with"@en ;
+    skos:definition "The rocket that a launch sent on its way."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Launch ;
+    rdfs:isDefinedBy space:launches ;
+    rdfs:range spaceo:LaunchVehicle .
+
+spaceo:ledToBreakUp
+    a owl:ObjectProperty ;
+    rdfs:label "led to break-up"@en ;
+    skos:definition "The break-up that a collision caused."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Collision ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range spaceo:BreakUp .
+
+spaceo:ownedBy
+    a owl:ObjectProperty ;
+    rdfs:label "owned by"@en ;
+    skos:definition "An organization that a space object belongs to or belonged to."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:propertyChainAxiom ( spaceo:hasPhase spaceo:belongsTo ) ;
+    rdfs:domain spaceo:SpaceObject ;
+    rdfs:isDefinedBy space:parties ;
+    rdfs:range spaceo:Organization .
+
+spaceo:owns
+    a owl:ObjectProperty ;
+    rdfs:label "owns"@en ;
+    skos:definition "A space object that belongs to an organization, or did."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf spaceo:ownedBy ;
+    rdfs:domain spaceo:Organization ;
+    rdfs:isDefinedBy space:parties ;
+    rdfs:range spaceo:SpaceObject .
+
+spaceo:partOf
+    a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "part of"@en ;
+    skos:definition "The larger space object that a space object is built into, such as a station for a module."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:SpaceObject ;
+    rdfs:isDefinedBy space:objects ;
+    rdfs:range spaceo:SpaceObject .
+
+spaceo:payloadOf
+    a owl:ObjectProperty ;
+    rdfs:label "payload of"@en ;
+    skos:definition "The launch that was meant to bring a space object to space."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf spaceo:hasPayload ;
+    rdfs:domain spaceo:SpaceObject ;
+    rdfs:isDefinedBy space:launches ;
+    rdfs:range spaceo:Launch .
+
+spaceo:phaseOf
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "phase of"@en ;
+    skos:definition "The space object that is in the phase."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Phase ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range spaceo:SpaceObject .
+
+spaceo:pieceDesignation
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "piece designation"@en ;
+    skos:definition "The code of a space object: a launch designation and letters. The launch in it isn't always the one that brought the object."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:CatalogueEntry ;
+    rdfs:isDefinedBy space:catalogues ;
+    rdfs:range xsd:string .
+
+spaceo:stoppedWorkingAt
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "stopped working at"@en ;
+    skos:definition "The moment at which a spacecraft stopped doing the work that it was made for."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Spacecraft ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range spaceo:EndOfOperation .
+
+spaceo:wentSilentAt
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "went silent at"@en ;
+    skos:definition "The moment after which a spacecraft doesn't send any signal again."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Spacecraft ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range spaceo:EndOfTransmission .
+
+space:orbit
+    a skos:Concept ;
+    skos:prefLabel "Orbit"@en ;
+    skos:hiddenLabel "trajectory"@en ;
+    skos:definition "The path that a space object follows around the Earth or another body in space."@en ;
+    skos:scopeNote "An orbit changes all the time, so a catalogue gives it for one date. Two objects can follow almost the same orbit."@en ;
+    skos:example "The path of a space station around the Earth"@en ;
+    skos:related space:orbit-type,
+        space:space-object ;
+    skos:topConceptOf space:orbits ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:orbit-type
+    a skos:Concept ;
+    skos:prefLabel "Orbit type"@en ;
+    skos:altLabel "Orbital regime"@en ;
+    skos:hiddenLabel "orbit class"@en ;
+    skos:definition "A kind of orbit, by its height, its shape and the time that it takes to go round."@en ;
+    skos:scopeNote "The limits between the types are agreements, and other catalogues choose other ones."@en ;
+    skos:example "Low Earth orbit"@en ;
+    skos:narrower space:geosynchronous-orbit,
+        space:highly-elliptical-orbit,
+        space:low-earth-orbit,
+        space:medium-earth-orbit,
+        space:transfer-orbit ;
+    skos:related space:orbit ;
+    skos:topConceptOf space:orbits ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:orbital-launch
+    a skos:Concept ;
+    skos:prefLabel "Orbital launch"@en ;
+    skos:definition "A launch that is meant to bring something into an orbit, or farther away."@en ;
+    skos:scopeNote "What counts is the aim. A launch that failed on its way to an orbit is an orbital launch too."@en ;
+    skos:example "A launch that brings a crew to a space station"@en ;
+    skos:broader space:launch ;
+    skos:related space:orbit,
+        space:suborbital-launch ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:organization
+    a skos:Concept ;
+    skos:prefLabel "Organization"@en ;
+    skos:altLabel "Organisation"@en ;
+    skos:definition "A group of people that works together under one name, such as a company, an agency or an army unit."@en ;
+    skos:scopeNote "An organization stays the same when its name changes."@en ;
+    skos:example "NASA"@en ;
+    skos:related space:owner,
+        space:renaming ;
+    skos:topConceptOf space:parties ;
+    skos:inScheme space:parties ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:owner
+    a skos:Concept ;
+    skos:prefLabel "Owner"@en ;
+    skos:definition "The organization that a space object belongs to."@en ;
+    skos:scopeNote "An organization is an owner only because of the objects it has, and only as long as it has them."@en ;
+    skos:example "A television company that has three satellites"@en ;
+    skos:related space:change-of-owner,
+        space:organization,
+        space:satellite ;
+    skos:topConceptOf space:parties ;
+    skos:inScheme space:parties ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:parent-object
+    a skos:Concept ;
+    skos:prefLabel "Parent object"@en ;
+    skos:definition "The space object that another space object came from."@en ;
+    skos:scopeNote "An object is the parent of what came loose or broke off. From parent to parent you get back to the rocket, and so to the right launch."@en ;
+    skos:example "The space station that a small satellite was released from"@en ;
+    skos:related space:fragment,
+        space:separation ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:payload
+    a skos:Concept ;
+    skos:prefLabel "Payload"@en ;
+    skos:definition "A space object that a launch was meant to bring to space."@en ;
+    skos:scopeNote "The word says why the object was on the rocket, not what it is. Most payloads are spacecraft, but a ball to test a radar with is one too."@en ;
+    skos:example "The Hubble Space Telescope on its launch in 1990"@en ;
+    skos:broader space:space-object ;
+    skos:related space:launch,
+        space:spacecraft ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:perigee
+    a skos:Concept ;
+    skos:prefLabel "Perigee"@en ;
+    skos:definition "The height of the lowest point of an orbit around the Earth, above its surface."@en ;
+    skos:scopeNote "The word also names the point itself. Here it is always the height. It is below 0 for a path that ends on the ground."@en ;
+    skos:example "340 km"@en ;
+    skos:related space:orbit ;
+    skos:topConceptOf space:orbits ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:phase
+    a skos:Concept ;
+    skos:prefLabel "Phase"@en ;
+    skos:definition "A period in which a space object stays in the same state, such as in free flight or docked."@en ;
+    skos:scopeNote "A new phase starts when something changes: the object docks, comes loose, breaks up, or gets another owner. Phases of one object follow each other."@en ;
+    skos:example "The months that a crew ship was docked to a space station"@en ;
+    skos:related space:docking,
+        space:separation,
+        space:space-object ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:piece-designation
+    a skos:Concept ;
+    skos:prefLabel "Piece designation"@en ;
+    skos:hiddenLabel "COSPAR ID"@en,
+        "International designator"@en ;
+    skos:definition "A code for a space object: a launch designation, and letters for the object."@en ;
+    skos:scopeNote "The launch in the code isn't always the launch that brought the object. Whatever is released from the International Space Station gets the code of its first part, from 1998."@en ;
+    skos:example "1998-067A"@en ;
+    skos:related space:launch-designation,
+        space:separation ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:re-entry
+    a skos:Concept ;
+    skos:prefLabel "Re-entry"@en ;
+    skos:altLabel "Decay"@en ;
+    skos:hiddenLabel "deorbit"@en,
+        "reentry"@en ;
+    skos:definition "The event in which a space object comes back into the atmosphere."@en ;
+    skos:scopeNote "Most objects burn up then. Those with a heat shield can land. The word doesn't say whether it was planned."@en ;
+    skos:example "A crew capsule on its way home"@en ;
+    skos:related space:phase ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:reflight
+    a skos:Concept ;
+    skos:prefLabel "Reflight"@en ;
+    skos:altLabel "Relaunch"@en ;
+    skos:hiddenLabel "reuse"@en ;
+    skos:definition "A launch of an object that was in space before."@en ;
+    skos:scopeNote "An object gets a new catalogue number at each launch, so its earlier flights are under other numbers. A first stage that flew again, but never reached space, is outside this vocabulary."@en ;
+    skos:example "The second flight of the Space Shuttle Columbia"@en ;
+    skos:broader space:launch ;
+    skos:related space:catalogue-entry ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:renaming
+    a skos:Concept ;
+    skos:prefLabel "Renaming"@en ;
+    skos:hiddenLabel "name change"@en ;
+    skos:definition "The event in which an organization gets another name, and stays the same organization."@en ;
+    skos:scopeNote "A catalogue may close the old name and open a new one. So a name that ended doesn't mean that the owner is gone."@en ;
+    skos:example "An aircraft maker that takes the name of its new parent company"@en ;
+    skos:related space:change-of-owner,
+        space:organization ;
+    skos:topConceptOf space:parties ;
+    skos:inScheme space:parties ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:rocket-stage
+    a skos:Concept ;
+    skos:prefLabel "Rocket stage"@en ;
+    skos:altLabel "Rocket body"@en,
+        "Upper stage"@en ;
+    skos:definition "A part of a rocket with its own engines, which is dropped when its work is done."@en ;
+    skos:scopeNote "Only stages that reached space count here."@en ;
+    skos:example "The third stage of a Saturn V"@en ;
+    skos:broader space:space-object ;
+    skos:related space:launch-vehicle ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:satellite
+    a skos:Concept ;
+    skos:prefLabel "Satellite"@en ;
+    skos:altLabel "Artificial satellite"@en ;
+    skos:definition "A spacecraft that was made to work in an orbit around the Earth or another body in space."@en ;
+    skos:scopeNote "It stays a satellite when it stops working. The Moon is a natural satellite, and is not meant here."@en ;
+    skos:example "Sputnik 1"@en ;
+    skos:broader space:spacecraft ;
+    skos:related space:end-of-operation,
+        space:orbit ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:separation
+    a skos:Concept ;
+    skos:prefLabel "Separation"@en ;
+    skos:altLabel "Deployment"@en ;
+    skos:definition "The event in which a space object comes loose from the object that carried it."@en ;
+    skos:scopeNote "The two objects stay whole. When an object falls apart, that is a break-up."@en ;
+    skos:example "A satellite leaving its rocket stage"@en ;
+    skos:related space:break-up,
+        space:docking,
+        space:parent-object ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:space-debris
+    a skos:Concept ;
+    skos:prefLabel "Space debris"@en ;
+    skos:altLabel "Orbital debris"@en,
+        "Space junk"@en ;
+    skos:hiddenLabel "space waste"@en ;
+    skos:definition "A space object that has no use any more, or never had one."@en ;
+    skos:scopeNote "Fragments, used rocket stages and components are space debris, and so is a satellite that stopped working. In some data \"debris\" means only fragments."@en ;
+    skos:example "A satellite that ran out of power, but still goes around the Earth"@en ;
+    skos:broader space:space-object ;
+    skos:related space:end-of-operation,
+        space:fragment ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:space-object
+    a skos:Concept ;
+    skos:prefLabel "Space object"@en ;
+    skos:altLabel "Artificial space object"@en ;
+    skos:definition "A thing that people made, or a piece of such a thing, that is or was in space."@en ;
+    skos:scopeNote "Stones, comets and planets don't count. One object can have several catalogue entries, and is still one object."@en ;
+    skos:example "The International Space Station"@en,
+        "a lost glove"@en ;
+    skos:narrower space:component,
+        space:fragment,
+        space:payload,
+        space:rocket-stage,
+        space:space-debris,
+        space:spacecraft ;
+    skos:topConceptOf space:objects ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:space-station
+    a skos:Concept ;
+    skos:prefLabel "Space station"@en ;
+    skos:definition "A spacecraft in which people can live for weeks or longer, and where other spacecraft can dock."@en ;
+    skos:scopeNote "A station that is built from modules is one space object, and so is each module."@en ;
+    skos:example "Mir"@en,
+        "the International Space Station"@en ;
+    skos:broader space:spacecraft ;
+    skos:related space:docking ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:spacecraft
+    a skos:Concept ;
+    skos:prefLabel "Spacecraft"@en ;
+    skos:hiddenLabel "space craft"@en ;
+    skos:definition "A space object that was made to do its work in space."@en ;
+    skos:scopeNote "A rocket stage is not a spacecraft: its work is to bring something else to space."@en ;
+    skos:example "A weather satellite"@en,
+        "a space probe"@en ;
+    skos:broader space:space-object ;
+    skos:narrower space:satellite,
+        space:space-station ;
+    skos:related space:payload ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:suborbital-launch
+    a skos:Concept ;
+    skos:prefLabel "Suborbital launch"@en ;
+    skos:hiddenLabel "sub-orbital launch"@en ;
+    skos:definition "A launch that is meant to go up and come down again without going around the Earth."@en ;
+    skos:scopeNote "Most launches in history are suborbital, such as those of sounding rockets and missile tests."@en ;
+    skos:example "A flight that measures the upper air for ten minutes"@en ;
+    skos:broader space:launch ;
+    skos:related space:orbital-launch ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:success
+    a skos:Concept,
+        spaceo:LaunchOutcome ;
+    skos:prefLabel "Success"@en ;
+    skos:definition "A launch outcome in which the payload reached an orbit that it can use, or a suborbital launch did what it was meant to do."@en ;
+    skos:broader space:launch-outcome ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:success-share
+    a skos:Concept ;
+    skos:prefLabel "Success share"@en ;
+    skos:altLabel "success fraction"@en ;
+    skos:definition "How much of what a launch had to do succeeded, as a number from 0 to 1."@en ;
+    skos:scopeNote "It is a judgement of the catalogue. A launch can count as a failure and still have a share above 0, for example when a satellite ends up in an orbit that is too low."@en ;
+    skos:example "0.4 for a launch that reached an orbit, but not the one that was meant"@en ;
+    skos:related space:launch-outcome ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:transfer-orbit
+    a skos:Concept,
+        spaceo:OrbitType ;
+    skos:prefLabel "Transfer orbit"@en ;
+    skos:altLabel "Geosynchronous transfer orbit"@en ;
+    skos:hiddenLabel "GTO"@en ;
+    skos:definition "The orbit type of long, narrow paths that are used to get from a low orbit to a geosynchronous one."@en ;
+    skos:scopeNote "Rocket stages often stay behind in one."@en ;
+    skos:example "The path of a rocket stage after it brought up a television satellite"@en ;
+    skos:broader space:orbit-type ;
+    skos:related space:geosynchronous-orbit,
+        space:highly-elliptical-orbit ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+
+space:undocking
+    a skos:Concept ;
+    skos:prefLabel "Undocking"@en ;
+    skos:hiddenLabel "departure"@en ;
+    skos:definition "The event in which two spacecraft that were joined in space come apart again."@en ;
+    skos:scopeNote "What was never docked can't undock: a satellite that leaves the ship that brought it is a separation."@en ;
+    skos:example "A crew ship leaving a space station"@en ;
+    skos:related space:docking ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .

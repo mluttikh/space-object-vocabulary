@@ -1,0 +1,86 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/collision",
+ "page": "c/collision.html",
+ "name": "Collision",
+ "kind": "term",
+ "id": "collision",
+ "path": "vocab/events/collision.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Collision"
+ },
+ "definitions": {
+  "en": "The event in which two space objects hit each other."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The crash of two satellites, Iridium 33 and Kosmos 2251, in 2009"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "A collision may cause a break-up of both, of one, or of none."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/break-up"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Collision"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/break-up",
+   "name": "Break-up",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Collision is a top term of Events and phases."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Break-up."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Collision."
+  }
+ ]
+}

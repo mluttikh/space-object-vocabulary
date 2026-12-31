@@ -1,0 +1,117 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo",
+ "page": "o/happenedTo.html",
+ "name": "happened to",
+ "kind": "object",
+ "id": "happenedTo",
+ "path": "vocab/events/_ontology/happenedTo.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "happened to"
+ },
+ "definitions": {
+  "en": "A space object that an event happens to."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "http://purl.obolibrary.org/obo/BFO_0000015"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "superproperties": [
+  "http://purl.obolibrary.org/obo/BFO_0000057"
+ ],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "http://purl.obolibrary.org/obo/BFO_0000015",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each process links to any number of Space objects; each Space object is linked from any number of processes.",
+  "short": "any number of Space objects per process; any number of processes per Space object",
+  "toWords": "any number of Space objects"
+ },
+ "usedBy": [
+  {
+   "how": "Mentioned by",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom"
+   ]
+  },
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp",
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Collision",
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Docking",
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ReEntry",
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Separation",
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Undocking"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "happened to links process to Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of has participant."
+  },
+  {
+   "aspect": "has",
+   "text": "Each process links to any number of Space objects; each Space object is linked from any number of processes (many-to-many)."
+  }
+ ]
+}

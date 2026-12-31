@@ -1,0 +1,102 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/attachedTo",
+ "page": "o/attachedTo.html",
+ "name": "attached to",
+ "kind": "object",
+ "id": "attachedTo",
+ "path": "vocab/events/_ontology/attachedTo.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "attached to"
+ },
+ "definitions": {
+  "en": "The space object that the one in the phase is docked to, or fixed to. Who is attached to a module is also attached to the station that it is part of."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/attachedTo",
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/partOf"
+  ]
+ ],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Phase links to any number of Space objects; each Space object is linked from any number of Phases.",
+  "short": "any number of Space objects per Phase; any number of Phases per Space object",
+  "toWords": "any number of Space objects"
+ },
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "attached to links Phase to Space object."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Phase links to any number of Space objects; each Space object is linked from any number of Phases (many-to-many)."
+  },
+  {
+   "aspect": "is",
+   "text": "It follows from attached to, then part of."
+  }
+ ]
+}

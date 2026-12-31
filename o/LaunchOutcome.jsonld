@@ -1,0 +1,48 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:LaunchOutcome",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Launch outcome",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "How well a launch did what it was meant to do.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "space:launch-outcome"
+   },
+   "owl:equivalentClass": {
+    "@id": "_:b0"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:launches"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "@type": "owl:Restriction",
+   "owl:hasValue": {
+    "@id": "space:launch-outcome"
+   },
+   "owl:onProperty": {
+    "@id": "skos:broaderTransitive"
+   }
+  }
+ ]
+}

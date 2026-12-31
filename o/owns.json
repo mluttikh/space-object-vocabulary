@@ -1,0 +1,106 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/owns",
+ "page": "o/owns.html",
+ "name": "owns",
+ "kind": "object",
+ "id": "owns",
+ "path": "vocab/parties/_ontology/owns.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Organizations"
+ },
+ "labels": {
+  "en": "owns"
+ },
+ "definitions": {
+  "en": "A space object that belongs to an organization, or did."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ownedBy"
+ ],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Organization links to any number of Space objects; each Space object is linked from any number of Organizations.",
+  "short": "any number of Space objects per Organization; any number of Organizations per Space object",
+  "toWords": "any number of Space objects"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Owner"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Organizations"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "owns links Organization to Space object."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Organization links to any number of Space objects; each Space object is linked from any number of Organizations (many-to-many)."
+  },
+  {
+   "aspect": "is",
+   "text": "The other direction is owned by."
+  }
+ ]
+}

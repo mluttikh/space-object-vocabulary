@@ -1,0 +1,37 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+bfo:0000001
+    a owl:Class ;
+    rdfs:label "entity"@en .
+
+bfo:0000003
+    a owl:Class ;
+    rdfs:label "occurrent"@en ;
+    rdfs:subClassOf bfo:0000001 .
+
+bfo:0000015
+    a owl:Class ;
+    rdfs:label "process"@en ;
+    rdfs:subClassOf bfo:0000003 .
+
+bfo:0000063
+    a owl:ObjectProperty ;
+    rdfs:label "precedes"@en .
+
+spaceo:endsWith
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "ends with"@en ;
+    skos:definition "The event that ends a phase."@en ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain spaceo:Phase ;
+    rdfs:isDefinedBy space:events ;
+    rdfs:range bfo:0000015 ;
+    rdfs:subPropertyOf bfo:0000063 .

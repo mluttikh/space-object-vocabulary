@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:catalogue-entry
+    a skos:Concept ;
+    skos:prefLabel "Catalogue entry"@en ;
+    skos:altLabel "Catalog entry"@en ;
+    skos:definition "A record in a catalogue that describes one space object during one flight."@en ;
+    skos:scopeNote "The entry is information, the object is a thing. An object that flew twice has two entries, so the number of entries is not the number of objects."@en ;
+    skos:example "The line about Sputnik 1"@en ;
+    skos:related space:catalogue,
+        space:catalogue-number,
+        space:reflight,
+        space:space-object ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .

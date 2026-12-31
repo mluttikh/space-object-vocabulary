@@ -1,0 +1,179 @@
+{
+ "id": "orbits",
+ "title": "Orbits",
+ "page": "m/orbits.html",
+ "terms": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/apogee",
+   "id": "apogee",
+   "name": "Apogee",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/apogee.html",
+   "json": "c/apogee.json",
+   "ttl": "c/apogee.ttl",
+   "jsonld": "c/apogee.jsonld",
+   "md": "c/apogee.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit",
+   "id": "geosynchronous-orbit",
+   "name": "Geosynchronous orbit",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/geosynchronous-orbit.html",
+   "json": "c/geosynchronous-orbit.json",
+   "ttl": "c/geosynchronous-orbit.ttl",
+   "jsonld": "c/geosynchronous-orbit.jsonld",
+   "md": "c/geosynchronous-orbit.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit",
+   "id": "highly-elliptical-orbit",
+   "name": "Highly elliptical orbit",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/highly-elliptical-orbit.html",
+   "json": "c/highly-elliptical-orbit.json",
+   "ttl": "c/highly-elliptical-orbit.ttl",
+   "jsonld": "c/highly-elliptical-orbit.jsonld",
+   "md": "c/highly-elliptical-orbit.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/inclination",
+   "id": "inclination",
+   "name": "Inclination",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/inclination.html",
+   "json": "c/inclination.json",
+   "ttl": "c/inclination.ttl",
+   "jsonld": "c/inclination.jsonld",
+   "md": "c/inclination.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/low-earth-orbit",
+   "id": "low-earth-orbit",
+   "name": "Low Earth orbit",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/low-earth-orbit.html",
+   "json": "c/low-earth-orbit.json",
+   "ttl": "c/low-earth-orbit.ttl",
+   "jsonld": "c/low-earth-orbit.jsonld",
+   "md": "c/low-earth-orbit.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/medium-earth-orbit",
+   "id": "medium-earth-orbit",
+   "name": "Medium Earth orbit",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/medium-earth-orbit.html",
+   "json": "c/medium-earth-orbit.json",
+   "ttl": "c/medium-earth-orbit.ttl",
+   "jsonld": "c/medium-earth-orbit.jsonld",
+   "md": "c/medium-earth-orbit.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/orbit",
+   "id": "orbit",
+   "name": "Orbit",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/orbit.html",
+   "json": "c/orbit.json",
+   "ttl": "c/orbit.ttl",
+   "jsonld": "c/orbit.jsonld",
+   "md": "c/orbit.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type",
+   "id": "orbit-type",
+   "name": "Orbit type",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/orbit-type.html",
+   "json": "c/orbit-type.json",
+   "ttl": "c/orbit-type.ttl",
+   "jsonld": "c/orbit-type.jsonld",
+   "md": "c/orbit-type.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/perigee",
+   "id": "perigee",
+   "name": "Perigee",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/perigee.html",
+   "json": "c/perigee.json",
+   "ttl": "c/perigee.ttl",
+   "jsonld": "c/perigee.jsonld",
+   "md": "c/perigee.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit",
+   "id": "transfer-orbit",
+   "name": "Transfer orbit",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/transfer-orbit.html",
+   "json": "c/transfer-orbit.json",
+   "ttl": "c/transfer-orbit.ttl",
+   "jsonld": "c/transfer-orbit.jsonld",
+   "md": "c/transfer-orbit.md"
+  }
+ ],
+ "classes": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Orbit",
+   "id": "Orbit",
+   "name": "Orbit",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Orbit.html",
+   "json": "o/Orbit.json",
+   "ttl": "o/Orbit.ttl",
+   "jsonld": "o/Orbit.jsonld",
+   "md": "o/Orbit.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType",
+   "id": "OrbitType",
+   "name": "Orbit type",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/OrbitType.html",
+   "json": "o/OrbitType.json",
+   "ttl": "o/OrbitType.ttl",
+   "jsonld": "o/OrbitType.jsonld",
+   "md": "o/OrbitType.md"
+  }
+ ],
+ "properties": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOrbitType",
+   "id": "hasOrbitType",
+   "name": "has orbit type",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/hasOrbitType.html",
+   "json": "o/hasOrbitType.json",
+   "ttl": "o/hasOrbitType.ttl",
+   "jsonld": "o/hasOrbitType.jsonld",
+   "md": "o/hasOrbitType.md"
+  }
+ ],
+ "individuals": [],
+ "groups": [],
+ "questions": [
+  {
+   "question": "How many space objects are there now in each orbit type, and which share of them is space debris?",
+   "phrasings": [
+    "Where is it the most crowded?"
+   ],
+   "onboarding": true,
+   "answered": true
+  }
+ ]
+}

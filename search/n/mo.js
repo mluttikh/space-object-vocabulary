@@ -1,0 +1,1 @@
+TermloomShard("n/mo",[[93,"Launch vehicle type","Rocket type",null,"rocket model"],[94,"Launch vehicle type","mart.dim_launch_vehicle_type","Launch vehicle type","Rocket type",null,"rocket model"],[117,"mart.dim_date.calendar_month","calendar_month"],[159,"mart.dim_space_object.is_station_module","is_station_module"]]);

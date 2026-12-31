@@ -1,0 +1,41 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:pieceDesignation",
+   "@type": [
+    "owl:DatatypeProperty",
+    "owl:FunctionalProperty"
+   ],
+   "rdfs:label": {
+    "@value": "piece designation",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The code of a space object: a launch designation and letters. The launch in it isn't always the one that brought the object.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:CatalogueEntry"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:catalogues"
+   },
+   "rdfs:range": {
+    "@id": "xsd:string"
+   }
+  }
+ ]
+}

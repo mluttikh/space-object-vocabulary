@@ -1,0 +1,114 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/phaseOf",
+ "page": "o/phaseOf.html",
+ "name": "phase of",
+ "kind": "object",
+ "id": "phaseOf",
+ "path": "vocab/events/_ontology/phaseOf.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "phase of"
+ },
+ "definitions": {
+  "en": "The space object that is in the phase."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "superproperties": [
+  "http://purl.obolibrary.org/obo/BFO_0000057"
+ ],
+ "subproperties": [],
+ "inverse": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPhase"
+ ],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "forward": {
+   "min": 1,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Phase links to exactly one Space object; each Space object is linked from any number of Phases.",
+  "short": "exactly one Space object per Phase; any number of Phases per Space object",
+  "toWords": "exactly one Space object"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "phase of links Phase to Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of has participant."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Phase links to exactly one Space object; each Space object is linked from any number of Phases (many-to-one)."
+  },
+  {
+   "aspect": "is",
+   "text": "The other direction is has phase."
+  }
+ ]
+}

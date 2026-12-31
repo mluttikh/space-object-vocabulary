@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geosynchronous orbit · Space Object Vocabulary</title>
+<link rel="stylesheet" href="../assets/tokens.css?v=5e263567d5">
+<link rel="stylesheet" href="../assets/style.css?v=5e263567d5">
+<script>(function () {
+  var root = document.documentElement, dark = [], locked = false;
+  root.classList.add("js");
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    var sheet = document.styleSheets[i], rules;
+    try { rules = sheet.cssRules; } catch (e) { locked = locked || /(tokens|style|site|editor)\.css/.test(sheet.href); continue; }
+    for (var j = 0; j < rules.length; j++) {
+      var m = rules[j].media;
+      if (m && /prefers-color-scheme:\s*dark/.test(m.mediaText)) dark.push([m, m.mediaText]);
+    }
+  }
+  function apply() {
+    var t;
+    try { t = localStorage.getItem("termloom-theme"); } catch (e) {}
+    if (locked || (t !== "light" && t !== "dark")) t = "";
+    dark.forEach(function (d) { d[0].mediaText = t ? (t === "dark" ? "all" : "not all") : d[1]; });
+    if (t) root.setAttribute("data-theme", t); else root.removeAttribute("data-theme");
+    root.style.colorScheme = t;
+    return t;
+  }
+  window.termloomTheme = function (theme) {
+    if (theme === undefined) return apply();
+    try { if (theme) localStorage.setItem("termloom-theme", theme); else localStorage.removeItem("termloom-theme"); } catch (e) {}
+    theme = apply();
+    dispatchEvent(new Event("termloom-theme"));
+    return theme;
+  };
+  window.termloomTheme.locked = locked; /* pages opened from a file: the browser keeps their rules from scripts */
+  addEventListener("storage", function (e) {
+    if (e.key === "termloom-theme") { apply(); dispatchEvent(new Event("termloom-theme")); }
+  });
+  apply();
+})();</script><script src="../assets/search.js?v=5e263567d5" defer></script>
+<script src="../m/orbits.tree.js" defer></script><script src="../assets/app.js?v=5e263567d5" defer></script>
+<script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": {"pathname": "/*.html"}}, {"not": {"href_matches": {"pathname": "/edit/*"}}}, {"not": {"href_matches": {"pathname": "/*/edit/*"}}}, {"not": {"selector_matches": "[target], [download], [rel~=nofollow]"}}]}, "eagerness": "moderate"}]}</script><link rel="alternate" type="application/atom+xml" title="Changes · Space Object Vocabulary" href="../feed.xml">
+<link rel="alternate" type="text/turtle" href="geosynchronous-orbit.ttl">
+<link rel="alternate" type="application/ld+json" href="geosynchronous-orbit.jsonld">
+<link rel="alternate" type="application/json" href="geosynchronous-orbit.json">
+<link rel="alternate" type="text/markdown" href="geosynchronous-orbit.md">
+</head>
+<body class="site has-side" data-root="../" data-v="5e263567d5">
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="../index.html">Space Object Vocabulary</a>    <nav class="site-switch" aria-label="Vocabulary or data"><a href="../index.html" aria-current="true">Vocabulary</a><a href="https://mluttikh.github.io/space-object-mart/" title="Space object mart">Data</a></nav><nav class="site-nav" aria-label="Sections">
+      <ul class="nav-list">
+        <li><a href="../terms.html">Terms</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-modules">
+          <summary aria-current="page">Modules</summary>
+          <ul class="nav-menu-list">
+<li><a href="../m/objects.html">Objects</a></li><li><a href="../m/launches.html">Launches</a></li><li><a href="../m/events.html">Events and phases</a></li><li><a href="../m/orbits.html" aria-current="page">Orbits</a></li><li><a href="../m/parties.html">Organizations</a></li><li><a href="../m/catalogues.html">Catalogues</a></li>            <li class="nav-all"><a href="../index.html#modules">All 6 modules, with their progress</a></li>
+          </ul>
+        </details></li>        <li><a href="../recent.html">Changes</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-explore">
+          <summary>Explore</summary>
+          <ul class="nav-menu-list">
+            <li class="js-only"><a href="../map.html">Map</a></li>            <li><a href="../sources.html">Sources</a></li>            <li><a href="../data/index.html">Data sources</a></li>          </ul>
+        </details></li>      </ul>
+      <details class="nav-menu nav-more js-only" hidden>
+        <summary>More</summary>
+        <ul class="nav-menu-list nav-more-list"></ul>
+      </details>
+    </nav>
+    <div class="search js-only">
+      <input id="q" type="search" placeholder="Search terms and tables" autocomplete="off" aria-label="Search terms and tables"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results"        data-propose="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=new-term.yml" data-ask="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=term-comment.yml">
+      <div class="search-pop" hidden>
+        <div class="search-facets" hidden>
+          <select id="q-module" aria-label="Only in module"></select>
+          <select id="q-status" aria-label="Only with status"></select>
+        </div>
+        <ol id="results" class="results" role="listbox" aria-label="Search results"></ol>
+      </div>
+    </div>
+    <button type="button" class="theme-toggle js-only" data-theme-now="" hidden><span data-for=""><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</span><span data-for="light"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</span><span data-for="dark"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</span></button>
+  </div>
+</header>
+<main class="wrap with-side">
+<nav class="side-tree js-only" aria-label="Terms in Orbits" data-module="orbits" data-kind="terms" data-current="c/geosynchronous-orbit.html">
+  <p class="side-tree-head"><a href="../m/orbits.html">Orbits</a> <span class="muted small">terms</span></p>
+</nav>
+<div class="main-col">
+<div class="concept">
+  <div>
+  <article class="entity entity-term" data-key="https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit"><nav class="crumbs" aria-label="Where it sits"><div><a href="../index.html">Home</a> › <a href="../m/orbits.html">Orbits</a> › <a href="../c/orbit-type.html" title="A kind of orbit, by its height, its shape and the time that it takes to go round.">Orbit type</a></div></nav>
+<div class="card-top"><div class="card-lead">
+<p class="kind"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg>Term<span class="kind-means">: what people mean by this word</span></p>
+<h1 lang="en">Geosynchronous orbit <span class="badge s-draft"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.1 2.182a10 10 0 0 1 3.8 0"/><path d="M13.9 21.818a10 10 0 0 1-3.8 0"/><path d="M17.609 3.721a10 10 0 0 1 2.69 2.7"/><path d="M2.182 13.9a10 10 0 0 1 0-3.8"/><path d="M20.279 17.609a10 10 0 0 1-2.7 2.69"/><path d="M21.818 10.1a10 10 0 0 1 0 3.8"/><path d="M3.721 6.391a10 10 0 0 1 2.7-2.69"/><path d="M6.391 20.279a10 10 0 0 1-2.69-2.7"/></svg>Draft</span></h1>
+<p class="ident"><code>space:geosynchronous-orbit</code> <button type="button" class="copy js-only" data-copy="https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit" title="Copy the full identifier" aria-label="Copy the full identifier">Copy</button></p>
+<p class="definition" lang="en">The <a class="mention" href="../c/orbit-type.html">orbit type</a> of paths that take about as long as one turn of the Earth.</p>
+<p class="fb-jump">Is this right? <a href="#fb-title">Ask or comment</a> · <a href="#fb-title">Suggest a change</a></p>
+<section class="summary" aria-label="In short"><ul><li class="aspect-is">It is a value of the class <a href="../o/OrbitType.html" title="A kind of orbit, by its height, its shape and the time that it takes to go round.">Orbit type</a>.</li></ul></section>
+</div>
+<aside class="facts-box" aria-label="About this term"><dl><dt>Module</dt><dd><a href="../m/orbits.html">Orbits</a></dd><dt>Steward</dt><dd><a href="https://github.com/mluttikh" rel="noopener">@mluttikh</a></dd><dt>Changed</dt><dd>28 December 2026</dd><dt>Standard</dt><dd>SKOS concept</dd></dl><div class="facts-actions"><p><a href="#ask">Ask a question</a></p><details class="page-actions"><summary>Use this page</summary><div class="pa-menu"><button type="button" class="pa-item js-only" data-copy-url="geosynchronous-orbit.md">Copy as Markdown<span class="pa-hint">As text, for a document or a chat</span></button><button type="button" class="pa-item js-only" data-copy="https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit">Copy the identifier<span class="pa-hint">https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit</span></button><p class="pa-row"><span class="pa-label">As data</span> <a href="geosynchronous-orbit.md">Markdown</a> · <a href="geosynchronous-orbit.ttl">Turtle</a> · <a href="geosynchronous-orbit.jsonld">JSON-LD</a> · <a href="geosynchronous-orbit.json">JSON</a></p><p class="pa-row"><span class="pa-label">On GitHub</span> <a href="https://github.com/mluttikh/space-object-vocabulary/blob/main/vocab/orbits/geosynchronous-orbit.ttl" rel="noopener">The file</a> · <a href="https://github.com/mluttikh/space-object-vocabulary/commits/main/vocab/orbits/geosynchronous-orbit.ttl" rel="noopener">Its history</a> · <a href="https://github.com/mluttikh/space-object-vocabulary/edit/main/vocab/orbits/geosynchronous-orbit.ttl" rel="noopener">Edit it</a></p></div></details></div></aside>
+</div>
+<div class="part part-use"><p class="part-head">Using this term</p>
+<section class="usage"><h2>How to use</h2>
+<p lang="en"><span class="label">Scope</span> An object that stays above one point of the equator is in a geostationary <a class="mention" href="../c/orbit.html">orbit</a>, which is one kind of geosynchronous orbit.</p>
+</section>
+<section class="examples"><h2>Examples</h2>
+<ul lang="en"><li>A satellite for television</li></ul>
+</section>
+<h2>Connections</h2>
+<figure class="graph-wrap lens-wrap"><style>@container lens (width < 498px) { #lens-fit > .lens-across { display: none; } #lens-fit > .lens-down { display: block; } }</style><div class="lens-fit" id="lens-fit"><div class="lens-scroll lens-across"><svg class="lens" style="min-width:498px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 260" width="566" height="260" aria-hidden="true" data-focus="https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit"><defs><marker id="lens-to" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" class="lens-head"/></marker></defs><path d="M273.5,115 C273.5,89.5 274,89.5 274,64" class="lens-e lens-broader"/><path d="M140,128 C160,128 160,139 180,139 H196" class="lens-e lens-related"/><path d="M325,47 H375 V108 H391" class="lens-e lens-broader lens-context"/><path d="M375,108 V163 H391" class="lens-e lens-broader lens-context"/><path d="M375,163 V211 H391" class="lens-e lens-broader lens-context"/><path d="M140,150 C160,150 160,47 180,47 H223" class="lens-e lens-broader"/><a href="../c/geosynchronous-orbit.html" tabindex="-1"><g class="lens-n lens-term lens-focus lens-s-draft" transform="translate(196,115)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit"><title>Geosynchronous orbit (term), draft</title><rect x="0" y="0" width="155" height="48" rx="7"/><circle class="lens-mark" cx="21" cy="17.3" r="4"/><text x="30" y="17.3" dominant-baseline="central" class="lens-name">Geosynchronous</text><text x="77.5" y="30.8" text-anchor="middle" dominant-baseline="central" class="lens-name">orbit</text></g></a><a href="../c/orbit-type.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(223,30)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"><title>Orbit type (term), draft</title><rect x="0" y="0" width="102" height="34" rx="7"/><circle class="lens-mark" cx="18" cy="17" r="4"/><text x="27" y="17" dominant-baseline="central" class="lens-name">Orbit type</text></g></a><a href="../c/transfer-orbit.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(12,122)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit"><title>Transfer orbit (term), draft</title><rect x="0" y="0" width="128" height="34" rx="7"/><circle class="lens-mark" cx="19" cy="17" r="4"/><text x="28" y="17" dominant-baseline="central" class="lens-name">Transfer orbit</text></g></a><a href="../c/highly-elliptical-orbit.html" tabindex="-1"><g class="lens-n lens-term lens-context lens-s-draft" transform="translate(391,84)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit"><title>Highly elliptical orbit (term, beside it), draft</title><rect x="0" y="0" width="129" height="48" rx="7"/><circle class="lens-mark" cx="43" cy="17.3" r="4"/><text x="52" y="17.3" dominant-baseline="central" class="lens-name">Highly</text><text x="64.5" y="30.8" text-anchor="middle" dominant-baseline="central" class="lens-name">elliptical orbit</text></g></a><a href="../c/low-earth-orbit.html" tabindex="-1"><g class="lens-n lens-term lens-context lens-s-draft" transform="translate(391,146)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/low-earth-orbit"><title>Low Earth orbit (term, beside it), draft</title><rect x="0" y="0" width="139" height="34" rx="7"/><circle class="lens-mark" cx="20" cy="17" r="4"/><text x="29" y="17" dominant-baseline="central" class="lens-name">Low Earth orbit</text></g></a><a href="../c/medium-earth-orbit.html" tabindex="-1"><g class="lens-n lens-term lens-context lens-s-draft" transform="translate(391,194)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/medium-earth-orbit"><title>Medium Earth orbit (term, beside it), draft</title><rect x="0" y="0" width="163" height="34" rx="7"/><circle class="lens-mark" cx="21" cy="17" r="4"/><text x="30" y="17" dominant-baseline="central" class="lens-name">Medium Earth orbit</text></g></a></svg></div><div class="lens-scroll lens-down"><svg class="lens" style="min-width:241px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274 322" width="274" height="322" aria-hidden="true" data-focus="https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit"><defs><marker id="lens-column-to" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" class="lens-head"/></marker></defs><path d="M30,98 V142" class="lens-e"/><path d="M30,46 v18" class="lens-e lens-broader"/><path d="M52,142 H30" class="lens-e lens-related"/><text x="52" y="120" class="lens-el">related</text><text x="12" y="187" class="lens-el">Beside it, also narrower than Orbit type:</text><a href="../c/orbit-type.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(12,12)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"><title>Orbit type (term), draft</title><rect x="0" y="0" width="102" height="34" rx="7"/><circle class="lens-mark" cx="18" cy="17" r="4"/><text x="27" y="17" dominant-baseline="central" class="lens-name">Orbit type</text></g></a><a href="../c/geosynchronous-orbit.html" tabindex="-1"><g class="lens-n lens-term lens-focus lens-s-draft" transform="translate(12,64)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit"><title>Geosynchronous orbit (term), draft</title><rect x="0" y="0" width="193" height="34" rx="7"/><circle class="lens-mark" cx="23" cy="17" r="4"/><text x="32" y="17" dominant-baseline="central" class="lens-name">Geosynchronous orbit</text></g></a><a href="../c/transfer-orbit.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(52,125)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit"><title>Transfer orbit (term), draft</title><rect x="0" y="0" width="128" height="34" rx="7"/><circle class="lens-mark" cx="19" cy="17" r="4"/><text x="28" y="17" dominant-baseline="central" class="lens-name">Transfer orbit</text></g></a><a href="../c/highly-elliptical-orbit.html" tabindex="-1"><g class="lens-n lens-term lens-context lens-s-draft" transform="translate(12,192)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit"><title>Highly elliptical orbit (term, beside it), draft</title><rect x="0" y="0" width="174" height="34" rx="7"/><circle class="lens-mark" cx="21" cy="17" r="4"/><text x="30" y="17" dominant-baseline="central" class="lens-name">Highly elliptical orbit</text></g></a><a href="../c/low-earth-orbit.html" tabindex="-1"><g class="lens-n lens-term lens-context lens-s-draft" transform="translate(12,234)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/low-earth-orbit"><title>Low Earth orbit (term, beside it), draft</title><rect x="0" y="0" width="139" height="34" rx="7"/><circle class="lens-mark" cx="20" cy="17" r="4"/><text x="29" y="17" dominant-baseline="central" class="lens-name">Low Earth orbit</text></g></a><a href="../c/medium-earth-orbit.html" tabindex="-1"><g class="lens-n lens-term lens-context lens-s-draft" transform="translate(12,276)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/medium-earth-orbit"><title>Medium Earth orbit (term, beside it), draft</title><rect x="0" y="0" width="163" height="34" rx="7"/><circle class="lens-mark" cx="21" cy="17" r="4"/><text x="30" y="17" dominant-baseline="central" class="lens-name">Medium Earth orbit</text></g></a></svg></div></div><figcaption><p class="lens-draft-key small"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><circle class="lens-mark" cx="6" cy="6" r="4"/></svg> draft</p><details class="lens-words"><summary>The picture in words</summary><ul class="lens-list"><li><a href="../c/geosynchronous-orbit.html">Geosynchronous orbit</a> is narrower than <a href="../c/orbit-type.html">Orbit type</a></li><li><a href="../c/transfer-orbit.html">Transfer orbit</a> is related to <a href="../c/geosynchronous-orbit.html">Geosynchronous orbit</a></li><li><a href="../c/transfer-orbit.html">Transfer orbit</a> is narrower than <a href="../c/orbit-type.html">Orbit type</a></li><li>Beside it, also narrower than <a href="../c/orbit-type.html">Orbit type</a>: <a href="../c/highly-elliptical-orbit.html">Highly elliptical orbit</a>, <a href="../c/low-earth-orbit.html">Low Earth orbit</a> and <a href="../c/medium-earth-orbit.html">Medium Earth orbit</a></li><li>Draft: <a href="../c/geosynchronous-orbit.html">Geosynchronous orbit</a>, <a href="../c/orbit-type.html">Orbit type</a>, <a href="../c/transfer-orbit.html">Transfer orbit</a>, <a href="../c/highly-elliptical-orbit.html">Highly elliptical orbit</a>, <a href="../c/low-earth-orbit.html">Low Earth orbit</a>, <a href="../c/medium-earth-orbit.html">Medium Earth orbit</a></li></ul></details></figcaption></figure>
+<dl class="relations"><dt>Broader <a class="explain" data-word="Broader term" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#broader-term" title="What this means" aria-label="Broader term: what this means">?</a></dt><dd><span class="chip chip-link"><a href="../c/orbit-type.html" title="A kind of orbit, by its height, its shape and the time that it takes to go round.">Orbit type</a></span></dd><dt>Related <a class="explain" data-word="Related term" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#related-term" title="What this means" aria-label="Related term: what this means">?</a></dt><dd><span class="chip chip-link"><a href="../c/transfer-orbit.html" title="The orbit type of long, narrow paths that are used to get from a low orbit to a geosynchronous one.">Transfer orbit</a></span></dd></dl>
+<p><span class="label">Mentioned in</span> the scope note of <a href="../c/highly-elliptical-orbit.html" title="The orbit type of long, narrow paths that come close to the Earth on one side and go far away on the other.">Highly elliptical orbit</a></p>
+  <section class="in-data" aria-labelledby="data-title">
+    <h2 id="data-title">In the data</h2>
+    <p><a href="../data/space-object-mart.html">Space object mart</a> 0.1.0: 1 place</p>
+<ul class="data-uses">
+<li><a href="https://mluttikh.github.io/space-object-mart/tables/phase.html#orbit_type" data-card="../data/space-object-mart/mart.fct_phase.json" data-column="orbit_type">Phase</a> (<code>mart.fct_phase.orbit_type</code>) holds the code <code>GEO</code> for it</li>    </ul>  </section>
+
+<p class="ask muted small" id="ask"><span class="label">Ask about this term</span> <a href="https://github.com/mluttikh" rel="noopener">@mluttikh</a> (steward of Orbits)</p>
+</div>
+<div class="part part-ref"><p class="part-head">Reference</p>
+<details class="ref-fold history"><summary><h2>History</h2> <span class="muted small">last changed 28 December 2026</span></summary><ol class="history"><li><span class="muted small">28 December 2026</span> 44 words about objects in space, and the ten questions they must help to answer <span class="muted small">· mluttikh</span></li></ol><p class="muted small">Contributors: mluttikh. <a href="https://github.com/mluttikh/space-object-vocabulary/commits/main/vocab/orbits/geosynchronous-orbit.ttl">All changes</a></p></details>
+<details class="expert"><summary>Technical details</summary><p><span class="label">Identifier</span> <code class="iri">https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit</code> <button type="button" class="copy js-only" data-copy="https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit">Copy</button></p><p><span class="label">Short form</span> <code>space:geosynchronous-orbit</code> · <span class="label">File</span> <code>vocab/orbits/geosynchronous-orbit.ttl</code></p><div class="copy-box"><pre class="source" tabindex="0"><code>@prefix adms: &lt;http://www.w3.org/ns/adms#&gt; .
+@prefix admsstatus: &lt;http://purl.org/adms/status/&gt; .
+@prefix skos: &lt;http://www.w3.org/2004/02/skos/core#&gt; .
+@prefix space: &lt;https://mluttikh.github.io/space-object-vocabulary/def/&gt; .
+
+space:geosynchronous-orbit
+    a skos:Concept ;
+    skos:prefLabel &quot;Geosynchronous orbit&quot;@en ;
+    skos:hiddenLabel &quot;GEO&quot;@en,
+        &quot;geostationary&quot;@en ;
+    skos:definition &quot;The orbit type of paths that take about as long as one turn of the Earth.&quot;@en ;
+    skos:scopeNote &quot;An object that stays above one point of the equator is in a geostationary orbit, which is one kind of geosynchronous orbit.&quot;@en ;
+    skos:example &quot;A satellite for television&quot;@en ;
+    skos:broader space:orbit-type ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .
+</code></pre><button type="button" class="copy-icon js-only" title="Copy the file" aria-label="Copy the file"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></button><span class="copy-said" role="status"></span></div></details>
+</div></article>
+  </div>  <aside class="feedback" aria-labelledby="fb-title">
+<h2 id="fb-title">Is this right?</h2>    <p>Your input goes straight to the people who maintain this term (@mluttikh).</p>
+    <div class="fb-buttons">
+<a class="btn primary" href="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=term-comment.yml&amp;title=%5Bcomment%5D+Geosynchronous+orbit&amp;concept=Geosynchronous+orbit+%28https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fdef%2Fgeosynchronous-orbit%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fc%2Fgeosynchronous-orbit.html&amp;version=2ca32e7&amp;current=The+orbit+type+of+paths+that+take+about+as+long+as+one+turn+of+the+Earth." target="_blank" rel="noopener">Ask or comment</a>    <details class="fb-more">
+      <summary class="btn">Suggest a change</summary>
+      <div class="fb-choices">
+        <button type="button" class="btn js-only" hidden data-suggest-open data-json="../c/geosynchronous-orbit.json" data-root="../"
+          data-base="https://mluttikh.github.io/space-object-vocabulary/def/" data-languages="en" data-label="Geosynchronous orbit"          data-gh="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=suggest-change.yml&amp;title=%5Bchange%5D+Geosynchronous+orbit&amp;concept=Geosynchronous+orbit+%28https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fdef%2Fgeosynchronous-orbit%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fc%2Fgeosynchronous-orbit.html&amp;version=2ca32e7&amp;current=The+orbit+type+of+paths+that+take+about+as+long+as+one+turn+of+the+Earth.">Change the text fields</button>
+<a class="btn" href="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=suggest-change.yml&amp;title=%5Bchange%5D+Geosynchronous+orbit&amp;concept=Geosynchronous+orbit+%28https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fdef%2Fgeosynchronous-orbit%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fc%2Fgeosynchronous-orbit.html&amp;version=2ca32e7&amp;current=The+orbit+type+of+paths+that+take+about+as+long+as+one+turn+of+the+Earth." target="_blank" rel="noopener">Describe it in words</a>
+<a class="btn" href="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=new-term.yml&amp;title=%5Bnew+term%5D+under+Geosynchronous+orbit&amp;concept=Geosynchronous+orbit+%28https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fdef%2Fgeosynchronous-orbit%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fc%2Fgeosynchronous-orbit.html&amp;version=2ca32e7&amp;parent=Geosynchronous+orbit+%28https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fdef%2Fgeosynchronous-orbit%29" target="_blank" rel="noopener">Propose a narrower term</a>      </div>
+    </details>
+    <p class="muted small">Opens a short form on GitHub with this term already filled in. <a href="../feedback.html">How this works</a></p>
+    </div>
+<p class="muted small edit-link">Maintainer? <a href="../edit/#term=geosynchronous-orbit">Edit this term</a></p>  </aside><script src="../assets/suggest.js?v=5e263567d5" defer></script></div>
+</div></main>
+<footer class="wrap foot">
+  <span>Space Object Vocabulary · version 0.1.0 · this page: 2ca32e7, changed 28 December 2026<br>License: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · Made from <a href="https://planet4589.org/space/gcat">GCAT (J. McDowell)</a></span>
+  <div class="theme-switch js-only" role="group" aria-label="Theme">
+    <button type="button" data-theme-choice="" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</button><button type="button" data-theme-choice="light" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</button><button type="button" data-theme-choice="dark" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</button>
+  </div>
+  <span><a href="../feedback.html">How to give feedback</a> · <a href="../picker.html">Use these terms in your forms</a> · made with termloom 0.25.1</span>
+</footer>
+</body>
+</html>

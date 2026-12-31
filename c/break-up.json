@@ -1,0 +1,97 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/break-up",
+ "page": "c/break-up.html",
+ "name": "Break-up",
+ "kind": "term",
+ "id": "break-up",
+ "path": "vocab/events/break-up.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Break-up"
+ },
+ "definitions": {
+  "en": "The event in which a space object falls apart in space, and leaves fragments."
+ },
+ "synonyms": {
+  "en": [
+   "Fragmentation event"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A rocket stage that explodes because of fuel left in its tank"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "The cause can be an explosion, a collision or a test of a weapon. An object that burns up on its way down is a re-entry."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/collision",
+  "https://mluttikh.github.io/space-object-vocabulary/def/fragment",
+  "https://mluttikh.github.io/space-object-vocabulary/def/separation"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/collision",
+   "name": "Collision",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/separation",
+   "name": "Separation",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Break-up is a top term of Events and phases."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Collision, Fragment and Separation."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Break-up."
+  }
+ ]
+}

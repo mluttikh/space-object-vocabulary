@@ -1,0 +1,63 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cco": "https://www.commoncoreontologies.org/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:builtTo",
+   "@type": [
+    "owl:FunctionalProperty",
+    "owl:ObjectProperty"
+   ],
+   "rdfs:label": {
+    "@value": "built to",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The design that a launch vehicle was built to.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:LaunchVehicle"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:launches"
+   },
+   "rdfs:range": {
+    "@id": "spaceo:LaunchVehicleType"
+   },
+   "rdfs:subPropertyOf": {
+    "@id": "cco:ont00001920"
+   }
+  },
+  {
+   "@id": "cco:ont00001920",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "prescribed by",
+    "@language": "en"
+   },
+   "rdfs:subPropertyOf": {
+    "@id": "cco:ont00001801"
+   }
+  },
+  {
+   "@id": "cco:ont00001801",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "is subject of",
+    "@language": "en"
+   }
+  }
+ ]
+}

@@ -1,0 +1,625 @@
+{
+ "sources": [
+  {
+   "name": "space-object-mart",
+   "title": "Space object mart",
+   "version": "0.1.0",
+   "publish": "full",
+   "page": "data/space-object-mart.html",
+   "site": "https://mluttikh.github.io/space-object-mart/",
+   "tables": 10,
+   "columns": 73
+  }
+ ],
+ "entities": {
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_launch_site",
+    "column": "site_code",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch-site.html#site_code"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_organization",
+    "column": "organization_code",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/organization.html#organization_code"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_space_object",
+    "column": "object_code",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/space-object.html#object_code"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_break_up",
+    "column": "break_up_code",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/break-up.html#break_up_code"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "phase_code",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#phase_code"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase_owner",
+    "column": "phase_code",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase-owner.html#phase_code"
+   }
+  ],
+  "http://purl.org/dc/terms/title": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_launch_site",
+    "column": "site_name",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch-site.html#site_name"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_launch_vehicle_type",
+    "column": "vehicle_type_name",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch-vehicle-type.html#vehicle_type_name"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_organization",
+    "column": "organization_name",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/organization.html#organization_name"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_space_object",
+    "column": "object_name",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/space-object.html#object_name"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/apogee": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "apogee",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#apogee"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/break-up": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "ended_with",
+    "how": "code",
+    "code": "exploded",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#ended_with"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/collision": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "ended_with",
+    "how": "code",
+    "code": "collided",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#ended_with"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/component": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_space_object",
+    "column": "object_kind",
+    "how": "code",
+    "code": "C",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/space-object.html#object_kind"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/failure": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "launch_outcome",
+    "how": "code",
+    "code": "F",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#launch_outcome"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/fragment": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_space_object",
+    "column": "object_kind",
+    "how": "code",
+    "code": "D",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/space-object.html#object_kind"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "orbit_type",
+    "how": "code",
+    "code": "GEO",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#orbit_type"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "orbit_type",
+    "how": "code",
+    "code": "HEO",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#orbit_type"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/inclination": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "inclination",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#inclination"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/initial-mass": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_catalogue_entry",
+    "column": "mass",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/catalogue-entry.html#mass"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/medium-earth-orbit": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "orbit_type",
+    "how": "code",
+    "code": "MEO",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#orbit_type"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_break_up",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/break-up.html"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_catalogue_entry",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/catalogue-entry.html"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_launch_site",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch-site.html"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_launch_vehicle_type",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch-vehicle-type.html"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_organization",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/organization.html"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_space_object",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/space-object.html"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/aboutFlight": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_catalogue_entry",
+    "column": "launch_designation",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/catalogue-entry.html#launch_designation"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/attachedTo": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "attached_to_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#attached_to_key"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "station_key",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#station_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/beginsOn": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "began_on_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#began_on_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/belongsTo": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase_owner",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase-owner.html"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/builtTo": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "vehicle_type_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#vehicle_type_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_catalogue_entry",
+    "column": "came_from_key",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/catalogue-entry.html#came_from_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/catalogueNumber": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_catalogue_entry",
+    "column": "catalogue_number",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/catalogue-entry.html#catalogue_number"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ceasedToExistOn": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_organization",
+    "column": "ended_on",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/organization.html#ended_on"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/dateKnownToThe": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_break_up",
+    "column": "happened_known_to",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/break-up.html#happened_known_to"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "launched_known_to",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#launched_known_to"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "began_known_to",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#began_known_to"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "ended_known_to",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#ended_known_to"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/describesObject": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_catalogue_entry",
+    "column": "object_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/catalogue-entry.html#object_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsOn": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "ended_on_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#ended_on_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsWith": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "ended_with",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#ended_with"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedOn": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_break_up",
+    "column": "happened_on_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/break-up.html#happened_on_key"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "launched_on_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#launched_on_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_break_up",
+    "column": "object_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/break-up.html#object_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOrbitType": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "orbit_type",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#orbit_type"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOutcome": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "launch_outcome",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#launch_outcome"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inCatalogue": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_catalogue_entry",
+    "column": "catalogue",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/catalogue-entry.html#catalogue"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/knownAs": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_launch_site",
+    "column": "other_names",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch-site.html#other_names"
+   },
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_organization",
+    "column": "other_names",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/organization.html#other_names"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchDesignation": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "launch_designation",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#launch_designation"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedFrom": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "site_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#site_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedWith": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "vehicle_number",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#vehicle_number"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/phaseOf": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "object_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#object_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/pieceDesignation": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_catalogue_entry",
+    "column": "piece_designation",
+    "how": "is",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/catalogue-entry.html#piece_designation"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/stoppedWorkingAt": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_catalogue_entry",
+    "column": "stopped_working_on_key",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/catalogue-entry.html#stopped_working_on_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/wentSilentAt": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_catalogue_entry",
+    "column": "went_silent_on_key",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/catalogue-entry.html#went_silent_on_key"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "launch_kind",
+    "how": "code",
+    "code": "O",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#launch_kind"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/perigee": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "perigee",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#perigee"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/reflight": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "ended_with",
+    "how": "code",
+    "code": "flew_again",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#ended_with"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/rocket-stage": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.dim_space_object",
+    "column": "object_kind",
+    "how": "code",
+    "code": "R",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/space-object.html#object_kind"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/separation": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "ended_with",
+    "how": "code",
+    "code": "released",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#ended_with"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/suborbital-launch": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "launch_kind",
+    "how": "code",
+    "code": "S",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#launch_kind"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/success": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "launch_outcome",
+    "how": "code",
+    "code": "S",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#launch_outcome"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/success-share": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_launch",
+    "column": "success_share",
+    "how": "about",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/launch.html#success_share"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "orbit_type",
+    "how": "code",
+    "code": "GTO",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#orbit_type"
+   }
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/undocking": [
+   {
+    "source": "space-object-mart",
+    "table": "mart.fct_phase",
+    "column": "ended_with",
+    "how": "code",
+    "code": "undocked",
+    "page": "https://mluttikh.github.io/space-object-mart/tables/phase.html#ended_with"
+   }
+  ]
+ }
+}

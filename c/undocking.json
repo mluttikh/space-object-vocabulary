@@ -1,0 +1,80 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/undocking",
+ "page": "c/undocking.html",
+ "name": "Undocking",
+ "kind": "term",
+ "id": "undocking",
+ "path": "vocab/events/undocking.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Undocking"
+ },
+ "definitions": {
+  "en": "The event in which two spacecraft that were joined in space come apart again."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A crew ship leaving a space station"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "What was never docked can't undock: a satellite that leaves the ship that brought it is a separation."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/docking"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Undocking"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Undocking is a top term of Events and phases."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Docking."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Undocking."
+  }
+ ]
+}

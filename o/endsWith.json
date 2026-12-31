@@ -1,0 +1,101 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsWith",
+ "page": "o/endsWith.html",
+ "name": "ends with",
+ "kind": "object",
+ "id": "endsWith",
+ "path": "vocab/events/_ontology/endsWith.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "ends with"
+ },
+ "definitions": {
+  "en": "The event that ends a phase."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "http://purl.obolibrary.org/obo/BFO_0000015"
+   }
+  ]
+ ],
+ "superproperties": [
+  "http://purl.obolibrary.org/obo/BFO_0000063"
+ ],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase",
+  "to": "http://purl.obolibrary.org/obo/BFO_0000015",
+  "forward": {
+   "min": 0,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Phase links to at most one process; each process is linked from any number of Phases.",
+  "short": "at most one process per Phase; any number of Phases per process",
+  "toWords": "at most one process"
+ },
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "ends with links Phase to process."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of precedes."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Phase links to at most one process; each process is linked from any number of Phases (many-to-one)."
+  }
+ ]
+}

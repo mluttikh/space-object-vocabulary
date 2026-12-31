@@ -1,0 +1,81 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/failure",
+ "page": "c/failure.html",
+ "name": "Failure",
+ "kind": "term",
+ "id": "failure",
+ "path": "vocab/launches/failure.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Failure"
+ },
+ "definitions": {
+  "en": "A launch outcome in which the payload didn't reach an orbit that it can use, or a suborbital launch didn't do what it was meant to do."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchOutcome"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/success-share",
+   "name": "Success share",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches",
+  "Launch outcome"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Failure is a kind of Launch outcome."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Launch outcome."
+  }
+ ]
+}

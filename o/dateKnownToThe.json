@@ -1,0 +1,75 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/dateKnownToThe",
+ "page": "o/dateKnownToThe.html",
+ "name": "date known to the",
+ "kind": "datatype",
+ "id": "dateKnownToThe",
+ "path": "vocab/events/_ontology/dateKnownToThe.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "date known to the"
+ },
+ "definitions": {
+  "en": "How precise the date of an event or a phase is."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "http://purl.obolibrary.org/obo/BFO_0000003"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "http://www.w3.org/2001/XMLSchema#string"
+   },
+   " (matching day|month|year|decade)"
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": null,
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "date known to the gives occurrent a value: text (matching day|month|year|decade)."
+  }
+ ]
+}

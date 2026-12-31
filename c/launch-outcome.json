@@ -1,0 +1,101 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome",
+ "page": "c/launch-outcome.html",
+ "name": "Launch outcome",
+ "kind": "term",
+ "id": "launch-outcome",
+ "path": "vocab/launches/launch-outcome.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Launch outcome"
+ },
+ "definitions": {
+  "en": "How well a launch did what it was meant to do."
+ },
+ "synonyms": {
+  "en": [
+   "Launch result"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "Success",
+    "failure"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "For an orbital launch, what counts is whether the payload reached an orbit that it can use. Whether the payload works after that is not part of it."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/failure",
+  "https://mluttikh.github.io/space-object-vocabulary/def/success"
+ ],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch",
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch",
+  "https://mluttikh.github.io/space-object-vocabulary/def/success-share"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchOutcome"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchOutcome"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Launch outcome is a top term of Launches."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 2 narrower terms: Failure and Success."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Launch, Orbital launch and Success share."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Launch outcome."
+  }
+ ]
+}

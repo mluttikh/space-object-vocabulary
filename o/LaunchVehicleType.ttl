@@ -1,0 +1,53 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix cco: <https://www.commoncoreontologies.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+
+bfo:0000001
+    a owl:Class ;
+    rdfs:label "entity"@en .
+
+bfo:0000002
+    a owl:Class ;
+    rdfs:label "continuant"@en ;
+    rdfs:subClassOf bfo:0000001 .
+
+bfo:0000031
+    a owl:Class ;
+    rdfs:label "generically dependent continuant"@en ;
+    rdfs:subClassOf bfo:0000002 .
+
+spaceo:LaunchVehicleType
+    a owl:Class ;
+    rdfs:label "Launch vehicle type"@en ;
+    skos:definition "A design that launch vehicles are built to."@en ;
+    rdfs:subClassOf cco:ont00001045 ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:launch-vehicle-type ;
+    rdfs:isDefinedBy space:launches .
+
+cco:ont00000319
+    a owl:Class ;
+    rdfs:label "Artifact Design"@en ;
+    rdfs:subClassOf cco:ont00000965 .
+
+cco:ont00000958
+    a owl:Class ;
+    rdfs:label "Information Content Entity"@en ;
+    rdfs:subClassOf bfo:0000031 .
+
+cco:ont00000965
+    a owl:Class ;
+    rdfs:label "Prescriptive Information Content Entity"@en ;
+    rdfs:subClassOf cco:ont00000958 .
+
+cco:ont00001045
+    a owl:Class ;
+    rdfs:label "Artifact Model"@en ;
+    rdfs:subClassOf cco:ont00000319 .

@@ -1,0 +1,109 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom",
+ "page": "o/cameFrom.html",
+ "name": "came from",
+ "kind": "object",
+ "id": "cameFrom",
+ "path": "vocab/objects/_ontology/cameFrom.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "came from"
+ },
+ "definitions": {
+  "en": "The space object that another one came loose from, or broke off from."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFromBreakUp",
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo"
+  ]
+ ],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Space object links to any number of Space objects; each Space object is linked from any number of Space objects.",
+  "short": "any number of Space objects per Space object; any number of Space objects per Space object",
+  "toWords": "any number of Space objects"
+ },
+ "usedBy": [
+  {
+   "how": "Mentioned by",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "came from links Space object to Space object."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Space object links to any number of Space objects; each Space object is linked from any number of Space objects (many-to-many)."
+  },
+  {
+   "aspect": "is",
+   "text": "It follows from came from break-up, then happened to."
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "checks": [
+  {
+   "key": "definition",
+   "text": "Has a definition",
+   "gap": "no definition"
+  },
+  {
+   "key": "names",
+   "text": "Its name spells words out (no abbreviations)",
+   "gap": "abbreviation in the name"
+  },
+  {
+   "key": "synonyms",
+   "text": "Its other names belong to it alone",
+   "gap": "other name used elsewhere"
+  },
+  {
+   "key": "datatype",
+   "text": "A value says what type it is (a datatype)",
+   "gap": "no datatype"
+  },
+  {
+   "key": "owner",
+   "text": "Has an owner (its module's steward)",
+   "gap": "no owner"
+  },
+  {
+   "key": "approved",
+   "text": "Is approved",
+   "gap": "not approved"
+  },
+  {
+   "key": "ai-checked",
+   "text": "AI-drafted text has been checked by a person",
+   "gap": "AI text not checked"
+  },
+  {
+   "key": "disambiguated",
+   "text": "Says when to use it rather than a term with the same or a similar name",
+   "gap": "not set apart"
+  },
+  {
+   "key": "clean-text",
+   "text": "Its texts are written about the business (no placeholders, capitals or text to an AI)",
+   "gap": "text to fix"
+  },
+  {
+   "key": "guidance",
+   "text": "The module has guidance, within its budget",
+   "gap": "no guidance",
+   "module": true
+  }
+ ],
+ "project": [
+  {
+   "key": "prefixes",
+   "text": "One prefix for each namespace",
+   "ok": true,
+   "items": [],
+   "count": 0
+  }
+ ],
+ "minimum": null,
+ "score": 0.85,
+ "passed": 701,
+ "applicable": 825,
+ "ready": 0,
+ "total": 118,
+ "modules": {
+  "objects": {
+   "score": 0.85,
+   "passed": 125,
+   "applicable": 147,
+   "ready": 0,
+   "total": 21,
+   "complete": false,
+   "gaps": {
+    "definition": 0,
+    "names": 0,
+    "synonyms": 0,
+    "datatype": 0,
+    "owner": 0,
+    "approved": 21,
+    "ai-checked": 0,
+    "disambiguated": 0,
+    "clean-text": 0,
+    "guidance": 1
+   },
+   "items": {
+    "definition": [],
+    "names": [],
+    "synonyms": [],
+    "datatype": [],
+    "owner": [],
+    "approved": [
+     "Component (space:component)",
+     "Fragment (space:fragment)",
+     "Initial mass (space:initial-mass)",
+     "Payload (space:payload)",
+     "Rocket stage (space:rocket-stage)"
+    ],
+    "ai-checked": [],
+    "disambiguated": [],
+    "clean-text": [],
+    "guidance": [
+     "no guidance yet"
+    ]
+   }
+  },
+  "launches": {
+   "score": 0.85,
+   "passed": 153,
+   "applicable": 180,
+   "ready": 0,
+   "total": 26,
+   "complete": false,
+   "gaps": {
+    "definition": 0,
+    "names": 0,
+    "synonyms": 0,
+    "datatype": 0,
+    "owner": 0,
+    "approved": 26,
+    "ai-checked": 0,
+    "disambiguated": 0,
+    "clean-text": 0,
+    "guidance": 1
+   },
+   "items": {
+    "definition": [],
+    "names": [],
+    "synonyms": [],
+    "datatype": [],
+    "owner": [],
+    "approved": [
+     "Failure (space:failure)",
+     "Launch (space:launch)",
+     "Launch outcome (space:launch-outcome)",
+     "Launch site (space:launch-site)",
+     "Launch vehicle (space:launch-vehicle)"
+    ],
+    "ai-checked": [],
+    "disambiguated": [],
+    "clean-text": [],
+    "guidance": [
+     "no guidance yet"
+    ]
+   }
+  },
+  "events": {
+   "score": 0.847,
+   "passed": 194,
+   "applicable": 229,
+   "ready": 0,
+   "total": 34,
+   "complete": false,
+   "gaps": {
+    "definition": 0,
+    "names": 0,
+    "synonyms": 0,
+    "datatype": 0,
+    "owner": 0,
+    "approved": 34,
+    "ai-checked": 0,
+    "disambiguated": 0,
+    "clean-text": 0,
+    "guidance": 1
+   },
+   "items": {
+    "definition": [],
+    "names": [],
+    "synonyms": [],
+    "datatype": [],
+    "owner": [],
+    "approved": [
+     "Break-up (space:break-up)",
+     "Collision (space:collision)",
+     "Docking (space:docking)",
+     "End of operation (space:end-of-operation)",
+     "End of transmission (space:end-of-transmission)"
+    ],
+    "ai-checked": [],
+    "disambiguated": [],
+    "clean-text": [],
+    "guidance": [
+     "no guidance yet"
+    ]
+   }
+  },
+  "orbits": {
+   "score": 0.859,
+   "passed": 85,
+   "applicable": 99,
+   "ready": 0,
+   "total": 13,
+   "complete": false,
+   "gaps": {
+    "definition": 0,
+    "names": 0,
+    "synonyms": 0,
+    "datatype": 0,
+    "owner": 0,
+    "approved": 13,
+    "ai-checked": 0,
+    "disambiguated": 0,
+    "clean-text": 0,
+    "guidance": 1
+   },
+   "items": {
+    "definition": [],
+    "names": [],
+    "synonyms": [],
+    "datatype": [],
+    "owner": [],
+    "approved": [
+     "Apogee (space:apogee)",
+     "Geosynchronous orbit (space:geosynchronous-orbit)",
+     "Highly elliptical orbit (space:highly-elliptical-orbit)",
+     "Inclination (space:inclination)",
+     "Low Earth orbit (space:low-earth-orbit)"
+    ],
+    "ai-checked": [],
+    "disambiguated": [],
+    "clean-text": [],
+    "guidance": [
+     "no guidance yet"
+    ]
+   }
+  },
+  "parties": {
+   "score": 0.844,
+   "passed": 65,
+   "applicable": 77,
+   "ready": 0,
+   "total": 11,
+   "complete": false,
+   "gaps": {
+    "definition": 0,
+    "names": 0,
+    "synonyms": 0,
+    "datatype": 0,
+    "owner": 0,
+    "approved": 11,
+    "ai-checked": 0,
+    "disambiguated": 0,
+    "clean-text": 0,
+    "guidance": 1
+   },
+   "items": {
+    "definition": [],
+    "names": [],
+    "synonyms": [],
+    "datatype": [],
+    "owner": [],
+    "approved": [
+     "Change of owner (space:change-of-owner)",
+     "Organization (space:organization)",
+     "Owner (space:owner)",
+     "Renaming (space:renaming)",
+     "Organization (spaceo:Organization)"
+    ],
+    "ai-checked": [],
+    "disambiguated": [],
+    "clean-text": [],
+    "guidance": [
+     "no guidance yet"
+    ]
+   }
+  },
+  "catalogues": {
+   "score": 0.849,
+   "passed": 79,
+   "applicable": 93,
+   "ready": 0,
+   "total": 13,
+   "complete": false,
+   "gaps": {
+    "definition": 0,
+    "names": 0,
+    "synonyms": 0,
+    "datatype": 0,
+    "owner": 0,
+    "approved": 13,
+    "ai-checked": 0,
+    "disambiguated": 0,
+    "clean-text": 0,
+    "guidance": 1
+   },
+   "items": {
+    "definition": [],
+    "names": [],
+    "synonyms": [],
+    "datatype": [],
+    "owner": [],
+    "approved": [
+     "Approximate date (space:approximate-date)",
+     "Catalogue (space:catalogue)",
+     "Catalogue entry (space:catalogue-entry)",
+     "Catalogue number (space:catalogue-number)",
+     "Launch designation (space:launch-designation)"
+    ],
+    "ai-checked": [],
+    "disambiguated": [],
+    "clean-text": [],
+    "guidance": [
+     "no guidance yet"
+    ]
+   }
+  }
+ },
+ "met": null,
+ "entities": {
+  "https://mluttikh.github.io/space-object-vocabulary/def/apogee": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/approximate-date": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/break-up": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-entry": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-number": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/change-of-owner": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/collision": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/component": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/docking": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/end-of-operation": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/end-of-transmission": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/failure": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/fragment": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/inclination": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/initial-mass": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-designation": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-site": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle-type": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/low-earth-orbit": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/medium-earth-orbit": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Catalogue": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Collision": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Component": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Docking": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfOperation": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfTransmission": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Fragment": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchOutcome": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Orbit": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitalLaunch": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Owner": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Payload": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ReEntry": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/RocketStage": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Satellite": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Separation": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceStation": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SuborbitalLaunch": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Undocking": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/aboutFlight": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/attachedTo": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/beginsOn": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/beginsWith": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/belongsTo": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/builtTo": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFromBreakUp": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/catalogueNumber": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ceasedToExistOn": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/dateKnownToThe": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/describesObject": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsOn": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsWith": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedOn": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOrbitType": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOutcome": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPayload": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPhase": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inCatalogue": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inOrbit": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/knownAs": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchDesignation": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedFrom": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedWith": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ledToBreakUp": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ownedBy": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/owns": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/partOf": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/payloadOf": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/phaseOf": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/pieceDesignation": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/stoppedWorkingAt": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/wentSilentAt": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/organization": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/owner": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/parent-object": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/payload": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/perigee": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/phase": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/piece-designation": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/re-entry": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/reflight": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/renaming": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/rocket-stage": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/satellite": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/separation": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-debris": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-object": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-station": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/spacecraft": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/suborbital-launch": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/success": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/success-share": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/space-object-vocabulary/def/undocking": [
+   "approved"
+  ]
+ },
+ "branches": {
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-object": 8,
+  "https://mluttikh.github.io/space-object-vocabulary/def/spacecraft": 2,
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch": 3,
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome": 2,
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type": 5
+ }
+}

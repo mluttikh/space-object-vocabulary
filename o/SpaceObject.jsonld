@@ -1,0 +1,94 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:SpaceObject",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Space object",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A thing that people made, or a piece of such a thing, that is or was in space.",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/BFO_0000040"
+    },
+    {
+     "@id": "_:b0"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "space:space-object"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:objects"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "@type": "owl:Restriction",
+   "owl:onProperty": {
+    "@id": "spaceo:broughtToSpaceBy"
+   },
+   "owl:someValuesFrom": {
+    "@id": "spaceo:Launch"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000040",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "material entity",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000004"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000004",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "independent continuant",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000002"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000002",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "continuant",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000001"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000001",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "entity",
+    "@language": "en"
+   }
+  }
+ ]
+}

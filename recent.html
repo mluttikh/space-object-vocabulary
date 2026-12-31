@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changes · Space Object Vocabulary</title>
+<link rel="stylesheet" href="assets/tokens.css?v=5e263567d5">
+<link rel="stylesheet" href="assets/style.css?v=5e263567d5">
+<script>(function () {
+  var root = document.documentElement, dark = [], locked = false;
+  root.classList.add("js");
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    var sheet = document.styleSheets[i], rules;
+    try { rules = sheet.cssRules; } catch (e) { locked = locked || /(tokens|style|site|editor)\.css/.test(sheet.href); continue; }
+    for (var j = 0; j < rules.length; j++) {
+      var m = rules[j].media;
+      if (m && /prefers-color-scheme:\s*dark/.test(m.mediaText)) dark.push([m, m.mediaText]);
+    }
+  }
+  function apply() {
+    var t;
+    try { t = localStorage.getItem("termloom-theme"); } catch (e) {}
+    if (locked || (t !== "light" && t !== "dark")) t = "";
+    dark.forEach(function (d) { d[0].mediaText = t ? (t === "dark" ? "all" : "not all") : d[1]; });
+    if (t) root.setAttribute("data-theme", t); else root.removeAttribute("data-theme");
+    root.style.colorScheme = t;
+    return t;
+  }
+  window.termloomTheme = function (theme) {
+    if (theme === undefined) return apply();
+    try { if (theme) localStorage.setItem("termloom-theme", theme); else localStorage.removeItem("termloom-theme"); } catch (e) {}
+    theme = apply();
+    dispatchEvent(new Event("termloom-theme"));
+    return theme;
+  };
+  window.termloomTheme.locked = locked; /* pages opened from a file: the browser keeps their rules from scripts */
+  addEventListener("storage", function (e) {
+    if (e.key === "termloom-theme") { apply(); dispatchEvent(new Event("termloom-theme")); }
+  });
+  apply();
+})();</script><script src="assets/search.js?v=5e263567d5" defer></script>
+<script src="assets/app.js?v=5e263567d5" defer></script>
+<script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": {"pathname": "/*.html"}}, {"not": {"href_matches": {"pathname": "/edit/*"}}}, {"not": {"href_matches": {"pathname": "/*/edit/*"}}}, {"not": {"selector_matches": "[target], [download], [rel~=nofollow]"}}]}, "eagerness": "moderate"}]}</script><link rel="alternate" type="application/atom+xml" title="Changes · Space Object Vocabulary" href="feed.xml">
+</head>
+<body class="site" data-root="" data-v="5e263567d5">
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="index.html">Space Object Vocabulary</a>    <nav class="site-switch" aria-label="Vocabulary or data"><a href="index.html" aria-current="true">Vocabulary</a><a href="https://mluttikh.github.io/space-object-mart/" title="Space object mart">Data</a></nav><nav class="site-nav" aria-label="Sections">
+      <ul class="nav-list">
+        <li><a href="terms.html">Terms</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-modules">
+          <summary>Modules</summary>
+          <ul class="nav-menu-list">
+<li><a href="m/objects.html">Objects</a></li><li><a href="m/launches.html">Launches</a></li><li><a href="m/events.html">Events and phases</a></li><li><a href="m/orbits.html">Orbits</a></li><li><a href="m/parties.html">Organizations</a></li><li><a href="m/catalogues.html">Catalogues</a></li>            <li class="nav-all"><a href="index.html#modules">All 6 modules, with their progress</a></li>
+          </ul>
+        </details></li>        <li><a href="recent.html" aria-current="page">Changes</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-explore">
+          <summary>Explore</summary>
+          <ul class="nav-menu-list">
+            <li class="js-only"><a href="map.html">Map</a></li>            <li><a href="sources.html">Sources</a></li>            <li><a href="data/index.html">Data sources</a></li>          </ul>
+        </details></li>      </ul>
+      <details class="nav-menu nav-more js-only" hidden>
+        <summary>More</summary>
+        <ul class="nav-menu-list nav-more-list"></ul>
+      </details>
+    </nav>
+    <div class="search js-only">
+      <input id="q" type="search" placeholder="Search terms and tables" autocomplete="off" aria-label="Search terms and tables"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results"        data-propose="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=new-term.yml" data-ask="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=term-comment.yml">
+      <div class="search-pop" hidden>
+        <div class="search-facets" hidden>
+          <select id="q-module" aria-label="Only in module"></select>
+          <select id="q-status" aria-label="Only with status"></select>
+        </div>
+        <ol id="results" class="results" role="listbox" aria-label="Search results"></ol>
+      </div>
+    </div>
+    <button type="button" class="theme-toggle js-only" data-theme-now="" hidden><span data-for=""><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</span><span data-for="light"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</span><span data-for="dark"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</span></button>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs"><a href="index.html">Home</a> › Changes</nav>
+<h1>Changes</h1>
+<p class="lead">The terms, classes, properties and articles changed most recently, newest first. <a href="https://github.com/mluttikh/space-object-vocabulary/releases">Every release, with its notes</a>.</p>
+<p class="muted small">Follow the changes in a feed reader, or in a chat program that reads feeds: <a href="feed.xml">everything</a>, or only <a href="m/objects.xml">Objects</a>, <a href="m/launches.xml">Launches</a>, <a href="m/events.xml">Events and phases</a>, <a href="m/orbits.xml">Orbits</a>, <a href="m/parties.xml">Organizations</a> or <a href="m/catalogues.xml">Catalogues</a>.</p>
+<section class="recent-day" aria-labelledby="day-1">
+  <h2 id="day-1">30 December 2026</h2>
+  <ul class="recent-list">
+    <li><span class="recent-message">The orbit types and launch outcomes are values as terms, without an individual for the same word; Success and Failure are terms</span>
+      <ul class="recent-entities"><li><a href="c/failure.html">Failure</a> <span class="muted small">term · Launches</span></li><li><a href="c/launch-outcome.html">Launch outcome</a> <span class="muted small">term · Launches</span></li><li><a href="o/LaunchOutcome.html">Launch outcome</a> <span class="muted small">class · Launches</span></li><li><a href="o/OrbitType.html">Orbit type</a> <span class="muted small">class · Orbits</span></li><li><a href="c/success.html">Success</a> <span class="muted small">term · Launches</span></li></ul>
+    </li>
+  </ul>
+</section>
+<section class="recent-day" aria-labelledby="day-2">
+  <h2 id="day-2">28 December 2026</h2>
+  <ul class="recent-list">
+    <li><span class="recent-message">Initial mass, success share, perigee, apogee and inclination, as the tables asked</span>
+      <ul class="recent-entities"><li><a href="c/apogee.html">Apogee</a> <span class="muted small">term · Orbits</span></li><li><a href="c/inclination.html">Inclination</a> <span class="muted small">term · Orbits</span></li><li><a href="c/initial-mass.html">Initial mass</a> <span class="muted small">term · Objects</span></li><li><a href="c/perigee.html">Perigee</a> <span class="muted small">term · Orbits</span></li><li><a href="c/success-share.html">Success share</a> <span class="muted small">term · Launches</span></li></ul>
+    </li>
+    <li><span class="recent-message">36 relations, rules and three full definitions, and an answer to all ten questions on an example with real cases</span>
+      <ul class="recent-entities"><li><a href="o/beginsWith.html">begins with</a> <span class="muted small">relationship · Events and phases</span></li><li><a href="o/belongsTo.html">belongs to</a> <span class="muted small">relationship · Organizations</span></li><li><a href="o/BreakUp.html">Break-up</a> <span class="muted small">class · Events and phases</span></li><li><a href="o/broughtToSpaceBy.html">brought to space by</a> <span class="muted small">relationship · Launches</span></li><li><a href="o/builtTo.html">built to</a> <span class="muted small">relationship · Launches</span></li><li><a href="o/cameFrom.html">came from</a> <span class="muted small">relationship · Objects</span></li><li><a href="o/cameFromBreakUp.html">came from break-up</a> <span class="muted small">relationship · Events and phases</span></li><li><a href="o/CatalogueEntry.html">Catalogue entry</a> <span class="muted small">class · Catalogues</span></li><li><a href="o/catalogueNumber.html">catalogue number</a> <span class="muted small">value · Catalogues</span></li><li><a href="o/ceasedToExistOn.html">ceased to exist on</a> <span class="muted small">value · Organizations</span></li><li><a href="o/Collision.html">Collision</a> <span class="muted small">class · Events and phases</span></li><li><a href="o/dateKnownToThe.html">date known to the</a> <span class="muted small">value · Events and phases</span></li><li><a href="o/describesObject.html">describes object</a> <span class="muted small">relationship · Catalogues</span></li><li><a href="o/Docking.html">Docking</a> <span class="muted small">class · Events and phases</span></li><li><a href="o/endsOn.html">ends on</a> <span class="muted small">value · Events and phases</span></li><li><a href="o/endsWith.html">ends with</a> <span class="muted small">relationship · Events and phases</span></li><li><a href="o/Fragment.html">Fragment</a> <span class="muted small">class · Objects</span></li><li><a href="o/happenedOn.html">happened on</a> <span class="muted small">value · Events and phases</span></li><li><a href="o/happenedTo.html">happened to</a> <span class="muted small">relationship · Events and phases</span></li><li><a href="o/hasOrbitType.html">has orbit type</a> <span class="muted small">relationship · Orbits</span></li><li><a href="o/hasOutcome.html">has outcome</a> <span class="muted small">relationship · Launches</span></li><li><a href="o/hasPayload.html">has payload</a> <span class="muted small">relationship · Launches</span></li><li><a href="o/hasPhase.html">has phase</a> <span class="muted small">relationship · Events and phases</span></li><li><a href="o/inCatalogue.html">in catalogue</a> <span class="muted small">relationship · Catalogues</span></li><li><a href="o/inOrbit.html">in orbit</a> <span class="muted small">relationship · Events and phases</span></li><li><a href="o/knownAs.html">known as</a> <span class="muted small">value · Organizations</span></li><li><a href="o/Launch.html">Launch</a> <span class="muted small">class · Launches</span></li><li><a href="o/launchDesignation.html">launch designation</a> <span class="muted small">value · Launches</span></li><li><a href="o/LaunchSite.html">Launch site</a> <span class="muted small">class · Launches</span></li><li><a href="o/LaunchVehicle.html">Launch vehicle</a> <span class="muted small">class · Launches</span></li><li><a href="o/launchedFrom.html">launched from</a> <span class="muted small">relationship · Launches</span></li><li><a href="o/launchedWith.html">launched with</a> <span class="muted small">relationship · Launches</span></li><li><a href="o/ledToBreakUp.html">led to break-up</a> <span class="muted small">relationship · Events and phases</span></li><li><a href="o/Orbit.html">Orbit</a> <span class="muted small">class · Orbits</span></li><li><a href="o/ownedBy.html">owned by</a> <span class="muted small">relationship · Organizations</span></li><li><a href="o/Owner.html">Owner</a> <span class="muted small">class · Organizations</span></li><li><a href="o/owns.html">owns</a> <span class="muted small">relationship · Organizations</span></li><li><a href="o/partOf.html">part of</a> <span class="muted small">relationship · Objects</span></li><li><a href="o/Payload.html">Payload</a> <span class="muted small">class · Objects</span></li><li><a href="o/payloadOf.html">payload of</a> <span class="muted small">relationship · Launches</span></li><li><a href="o/Phase.html">Phase</a> <span class="muted small">class · Events and phases</span></li><li><a href="o/phaseOf.html">phase of</a> <span class="muted small">relationship · Events and phases</span></li><li><a href="o/pieceDesignation.html">piece designation</a> <span class="muted small">value · Catalogues</span></li><li><a href="o/ReEntry.html">Re-entry</a> <span class="muted small">class · Events and phases</span></li><li><a href="o/Separation.html">Separation</a> <span class="muted small">class · Events and phases</span></li><li><a href="o/SpaceDebris.html">Space debris</a> <span class="muted small">class · Objects</span></li><li><a href="o/SpaceObject.html">Space object</a> <span class="muted small">class · Objects</span></li><li><a href="o/stoppedWorkingAt.html">stopped working at</a> <span class="muted small">relationship · Events and phases</span></li><li><a href="o/Undocking.html">Undocking</a> <span class="muted small">class · Events and phases</span></li><li><a href="o/wentSilentAt.html">went silent at</a> <span class="muted small">relationship · Events and phases</span></li></ul>
+    </li>
+  </ul>
+</section>
+</main>
+<footer class="wrap foot">
+  <span>Space Object Vocabulary · version 0.1.0 (9c78430) · built 2026-12-31<br>License: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · Made from <a href="https://planet4589.org/space/gcat">GCAT (J. McDowell)</a></span>
+  <div class="theme-switch js-only" role="group" aria-label="Theme">
+    <button type="button" data-theme-choice="" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</button><button type="button" data-theme-choice="light" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</button><button type="button" data-theme-choice="dark" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</button>
+  </div>
+  <span><a href="feedback.html">How to give feedback</a> · <a href="picker.html">Use these terms in your forms</a> · made with termloom 0.25.1</span>
+</footer>
+</body>
+</html>

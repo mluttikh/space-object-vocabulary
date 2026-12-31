@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:approximate-date
+    a skos:Concept ;
+    skos:prefLabel "Approximate date"@en ;
+    skos:altLabel "Vague date"@en ;
+    skos:definition "A date of which only the day, month, year or decade is known, or which is a guess."@en ;
+    skos:scopeNote "Write down how precise it is. \"2001\" is not 1 January 2001."@en ;
+    skos:example "1960 June, perhaps"@en ;
+    skos:related space:catalogue-entry ;
+    skos:topConceptOf space:catalogues ;
+    skos:inScheme space:catalogues ;
+    adms:status admsstatus:UnderDevelopment .

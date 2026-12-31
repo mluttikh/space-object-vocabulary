@@ -1,0 +1,81 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/low-earth-orbit",
+ "page": "c/low-earth-orbit.html",
+ "name": "Low Earth orbit",
+ "kind": "term",
+ "id": "low-earth-orbit",
+ "path": "vocab/orbits/low-earth-orbit.ttl",
+ "module": {
+  "id": "orbits",
+  "title": "Orbits"
+ },
+ "labels": {
+  "en": "Low Earth orbit"
+ },
+ "definitions": {
+  "en": "The orbit type of paths less than 2,000 kilometres above the Earth."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A space station at 400 kilometres"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Some catalogues take a time of two hours for one round as the limit."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Orbits",
+  "Orbit type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Low Earth orbit is a kind of Orbit type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Orbit type."
+  }
+ ]
+}

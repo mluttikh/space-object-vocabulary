@@ -1,0 +1,105 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/space-object",
+ "page": "c/space-object.html",
+ "name": "Space object",
+ "kind": "term",
+ "id": "space-object",
+ "path": "vocab/objects/space-object.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "Space object"
+ },
+ "definitions": {
+  "en": "A thing that people made, or a piece of such a thing, that is or was in space."
+ },
+ "synonyms": {
+  "en": [
+   "Artificial space object"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The International Space Station",
+    "a lost glove"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Stones, comets and planets don't count. One object can have several catalogue entries, and is still one object."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/component",
+  "https://mluttikh.github.io/space-object-vocabulary/def/fragment",
+  "https://mluttikh.github.io/space-object-vocabulary/def/payload",
+  "https://mluttikh.github.io/space-object-vocabulary/def/rocket-stage",
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-debris",
+  "https://mluttikh.github.io/space-object-vocabulary/def/spacecraft"
+ ],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-entry",
+  "https://mluttikh.github.io/space-object-vocabulary/def/initial-mass",
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit",
+  "https://mluttikh.github.io/space-object-vocabulary/def/phase"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/space-station",
+   "name": "Space station",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Space object is a top term of Objects."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 6 narrower terms: Component, Fragment, Payload, Rocket stage, Space debris and Spacecraft."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Catalogue entry, Initial mass, Orbit and Phase."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Space object."
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:piece-designation",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Piece designation",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": [
+    {
+     "@value": "COSPAR ID",
+     "@language": "en"
+    },
+    {
+     "@value": "International designator",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "A code for a space object: a launch designation, and letters for the object.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "The launch in the code isn't always the launch that brought the object. Whatever is released from the International Space Station gets the code of its first part, from 1998.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "1998-067A",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:launch-designation"
+    },
+    {
+     "@id": "space:separation"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:catalogues"
+   },
+   "skos:inScheme": {
+    "@id": "space:catalogues"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

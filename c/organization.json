@@ -1,0 +1,91 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/organization",
+ "page": "c/organization.html",
+ "name": "Organization",
+ "kind": "term",
+ "id": "organization",
+ "path": "vocab/parties/organization.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Organizations"
+ },
+ "labels": {
+  "en": "Organization"
+ },
+ "definitions": {
+  "en": "A group of people that works together under one name, such as a company, an agency or an army unit."
+ },
+ "synonyms": {
+  "en": [
+   "Organisation"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "NASA"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "An organization stays the same when its name changes."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/owner",
+  "https://mluttikh.github.io/space-object-vocabulary/def/renaming"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/owner",
+   "name": "Owner",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Organizations"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Organization is a top term of Organizations."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Owner and Renaming."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Organization."
+  }
+ ]
+}

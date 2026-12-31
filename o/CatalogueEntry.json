@@ -1,0 +1,193 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry",
+ "page": "o/CatalogueEntry.html",
+ "name": "Catalogue entry",
+ "kind": "class",
+ "id": "CatalogueEntry",
+ "path": "vocab/catalogues/_ontology/CatalogueEntry.ttl",
+ "module": {
+  "id": "catalogues",
+  "title": "Catalogues"
+ },
+ "labels": {
+  "en": "Catalogue entry"
+ },
+ "definitions": {
+  "en": "A record in a catalogue that describes one space object during one flight."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-entry"
+ ],
+ "superclasses": [
+  "https://www.commoncoreontologies.org/ont00000853"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000853",
+    "name": "Descriptive Information Content Entity"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000958",
+    "name": "Information Content Entity"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000031",
+    "name": "generically dependent continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000002",
+    "name": "continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Catalogue"
+ ],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/describesObject"
+   },
+   ": exactly 1 ",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ],
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inCatalogue"
+   },
+   ": exactly 1 ",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Catalogue"
+   }
+  ]
+ ],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inCatalogue",
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/catalogueNumber"
+  ]
+ ],
+ "properties": [
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/aboutFlight",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/catalogueNumber",
+   "range": [
+    [
+     {
+      "key": "http://www.w3.org/2001/XMLSchema#string"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/describesObject",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inCatalogue",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Catalogue"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/pieceDesignation",
+   "range": [
+    [
+     {
+      "key": "http://www.w3.org/2001/XMLSchema#string"
+     }
+    ]
+   ]
+  }
+ ],
+ "inheritedProperties": [],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Catalogues"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Catalogue entry is a Descriptive Information Content Entity."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Catalogue entry describes object: exactly 1 Space object."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Catalogue entry in catalogue: exactly 1 Catalogue."
+  },
+  {
+   "aspect": "has",
+   "text": "No two have the same in catalogue and catalogue number."
+  },
+  {
+   "aspect": "not",
+   "text": "A Catalogue entry is never also a Catalogue."
+  }
+ ]
+}

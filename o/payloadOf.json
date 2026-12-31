@@ -1,0 +1,112 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/payloadOf",
+ "page": "o/payloadOf.html",
+ "name": "payload of",
+ "kind": "object",
+ "id": "payloadOf",
+ "path": "vocab/launches/_ontology/payloadOf.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "payload of"
+ },
+ "definitions": {
+  "en": "The launch that was meant to bring a space object to space."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+   }
+  ]
+ ],
+ "superproperties": [
+  "http://purl.obolibrary.org/obo/BFO_0000056"
+ ],
+ "subproperties": [],
+ "inverse": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPayload"
+ ],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Space object links to any number of Launches; each Launch is linked from any number of Space objects.",
+  "short": "any number of Launches per Space object; any number of Space objects per Launch",
+  "toWords": "any number of Launches"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Payload"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "payload of links Space object to Launch."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of participates in."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Space object links to any number of Launches; each Launch is linked from any number of Space objects (many-to-many)."
+  },
+  {
+   "aspect": "is",
+   "text": "The other direction is has payload."
+  }
+ ]
+}

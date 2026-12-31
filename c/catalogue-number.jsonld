@@ -1,0 +1,64 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:catalogue-number",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Catalogue number",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Catalog number",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": [
+    {
+     "@value": "NORAD ID",
+     "@language": "en"
+    },
+    {
+     "@value": "SATCAT number",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "A number that identifies one entry in a catalogue.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Each catalogue has its own numbers.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "S00005",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:catalogue-entry"
+    },
+    {
+     "@id": "space:launch-designation"
+    },
+    {
+     "@id": "space:piece-designation"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:catalogues"
+   },
+   "skos:inScheme": {
+    "@id": "space:catalogues"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

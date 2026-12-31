@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:reflight
+    a skos:Concept ;
+    skos:prefLabel "Reflight"@en ;
+    skos:altLabel "Relaunch"@en ;
+    skos:hiddenLabel "reuse"@en ;
+    skos:definition "A launch of an object that was in space before."@en ;
+    skos:scopeNote "An object gets a new catalogue number at each launch, so its earlier flights are under other numbers. A first stage that flew again, but never reached space, is outside this vocabulary."@en ;
+    skos:example "The second flight of the Space Shuttle Columbia"@en ;
+    skos:broader space:launch ;
+    skos:related space:catalogue-entry ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .

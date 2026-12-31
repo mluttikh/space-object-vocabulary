@@ -1,0 +1,14 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:medium-earth-orbit
+    a skos:Concept ;
+    skos:prefLabel "Medium Earth orbit"@en ;
+    skos:hiddenLabel "MEO"@en ;
+    skos:definition "The orbit type of nearly round paths between low Earth orbit and geosynchronous orbit."@en ;
+    skos:example "Satellites for navigation, at about 20,000 kilometres"@en ;
+    skos:broader space:orbit-type ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .

@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:organization",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Organization",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Organisation",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A group of people that works together under one name, such as a company, an agency or an army unit.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "An organization stays the same when its name changes.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "NASA",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:owner"
+    },
+    {
+     "@id": "space:renaming"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:parties"
+   },
+   "skos:inScheme": {
+    "@id": "space:parties"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

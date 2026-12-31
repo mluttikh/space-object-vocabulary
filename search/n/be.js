@@ -1,0 +1,1 @@
+TermloomShard("n/be",[[9,"Docking","Berthing",null,"rendezvous"],[27,"begins on"],[36,"belongs to"],[42,"begins with"],[50,"Phase owner","mart.fct_phase_owner","belongs to"],[114,"mart.fct_phase.began_on_key","began_on_key","begins on"],[121,"mart.fct_phase.began_known_to","began_known_to","date known to the"]]);

@@ -1,0 +1,80 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ceasedToExistOn",
+ "page": "o/ceasedToExistOn.html",
+ "name": "ceased to exist on",
+ "kind": "datatype",
+ "id": "ceasedToExistOn",
+ "path": "vocab/parties/_ontology/ceasedToExistOn.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Organizations"
+ },
+ "labels": {
+  "en": "ceased to exist on"
+ },
+ "definitions": {
+  "en": "The day on which an organization stopped to exist. Not the day on which it only got another name."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": null,
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Organizations"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "ceased to exist on gives Organization a value: date."
+  },
+  {
+   "aspect": "has",
+   "text": "It is functional: a thing has it once, or not at all."
+  }
+ ]
+}

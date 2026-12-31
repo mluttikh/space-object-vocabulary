@@ -1,0 +1,38 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:SuborbitalLaunch",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Suborbital launch",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A launch that is meant to go up and come down again without going around the Earth.",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "spaceo:Launch"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "space:suborbital-launch"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:launches"
+   }
+  }
+ ]
+}

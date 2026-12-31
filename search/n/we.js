@@ -1,0 +1,1 @@
+TermloomShard("n/we",[[70,"went silent at"],[100,"mart.dim_date.is_weekend","is_weekend"],[102,"mart.dim_date.day_of_week","day_of_week"],[166,"mart.fct_catalogue_entry.went_silent_on_key","went_silent_on_key","went silent at"]]);

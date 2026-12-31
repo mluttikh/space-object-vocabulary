@@ -1,0 +1,47 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:parent-object",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Parent object",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The space object that another space object came from.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "An object is the parent of what came loose or broke off. From parent to parent you get back to the rocket, and so to the right launch.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "The space station that a small satellite was released from",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:fragment"
+    },
+    {
+     "@id": "space:separation"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:events"
+   },
+   "skos:inScheme": {
+    "@id": "space:events"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

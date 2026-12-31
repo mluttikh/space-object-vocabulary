@@ -1,0 +1,46 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:suborbital-launch",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Suborbital launch",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "sub-orbital launch",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A launch that is meant to go up and come down again without going around the Earth.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Most launches in history are suborbital, such as those of sounding rockets and missile tests.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "A flight that measures the upper air for ten minutes",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "space:launch"
+   },
+   "skos:related": {
+    "@id": "space:orbital-launch"
+   },
+   "skos:inScheme": {
+    "@id": "space:launches"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:space-object",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Space object",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Artificial space object",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A thing that people made, or a piece of such a thing, that is or was in space.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Stones, comets and planets don't count. One object can have several catalogue entries, and is still one object.",
+    "@language": "en"
+   },
+   "skos:example": [
+    {
+     "@value": "The International Space Station",
+     "@language": "en"
+    },
+    {
+     "@value": "a lost glove",
+     "@language": "en"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:objects"
+   },
+   "skos:inScheme": {
+    "@id": "space:objects"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

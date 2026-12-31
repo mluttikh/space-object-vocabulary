@@ -1,0 +1,79 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/medium-earth-orbit",
+ "page": "c/medium-earth-orbit.html",
+ "name": "Medium Earth orbit",
+ "kind": "term",
+ "id": "medium-earth-orbit",
+ "path": "vocab/orbits/medium-earth-orbit.ttl",
+ "module": {
+  "id": "orbits",
+  "title": "Orbits"
+ },
+ "labels": {
+  "en": "Medium Earth orbit"
+ },
+ "definitions": {
+  "en": "The orbit type of nearly round paths between low Earth orbit and geosynchronous orbit."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "Satellites for navigation, at about 20,000 kilometres"
+   ]
+  },
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Orbits",
+  "Orbit type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Medium Earth orbit is a kind of Orbit type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Orbit type."
+  }
+ ]
+}

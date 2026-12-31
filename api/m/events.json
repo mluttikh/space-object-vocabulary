@@ -1,0 +1,447 @@
+{
+ "id": "events",
+ "title": "Events and phases",
+ "page": "m/events.html",
+ "terms": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/break-up",
+   "id": "break-up",
+   "name": "Break-up",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/break-up.html",
+   "json": "c/break-up.json",
+   "ttl": "c/break-up.ttl",
+   "jsonld": "c/break-up.jsonld",
+   "md": "c/break-up.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/collision",
+   "id": "collision",
+   "name": "Collision",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/collision.html",
+   "json": "c/collision.json",
+   "ttl": "c/collision.ttl",
+   "jsonld": "c/collision.jsonld",
+   "md": "c/collision.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/docking",
+   "id": "docking",
+   "name": "Docking",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/docking.html",
+   "json": "c/docking.json",
+   "ttl": "c/docking.ttl",
+   "jsonld": "c/docking.jsonld",
+   "md": "c/docking.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/end-of-operation",
+   "id": "end-of-operation",
+   "name": "End of operation",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/end-of-operation.html",
+   "json": "c/end-of-operation.json",
+   "ttl": "c/end-of-operation.ttl",
+   "jsonld": "c/end-of-operation.jsonld",
+   "md": "c/end-of-operation.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/end-of-transmission",
+   "id": "end-of-transmission",
+   "name": "End of transmission",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/end-of-transmission.html",
+   "json": "c/end-of-transmission.json",
+   "ttl": "c/end-of-transmission.ttl",
+   "jsonld": "c/end-of-transmission.jsonld",
+   "md": "c/end-of-transmission.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/parent-object",
+   "id": "parent-object",
+   "name": "Parent object",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/parent-object.html",
+   "json": "c/parent-object.json",
+   "ttl": "c/parent-object.ttl",
+   "jsonld": "c/parent-object.jsonld",
+   "md": "c/parent-object.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/phase",
+   "id": "phase",
+   "name": "Phase",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/phase.html",
+   "json": "c/phase.json",
+   "ttl": "c/phase.ttl",
+   "jsonld": "c/phase.jsonld",
+   "md": "c/phase.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/re-entry",
+   "id": "re-entry",
+   "name": "Re-entry",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/re-entry.html",
+   "json": "c/re-entry.json",
+   "ttl": "c/re-entry.ttl",
+   "jsonld": "c/re-entry.jsonld",
+   "md": "c/re-entry.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/separation",
+   "id": "separation",
+   "name": "Separation",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/separation.html",
+   "json": "c/separation.json",
+   "ttl": "c/separation.ttl",
+   "jsonld": "c/separation.jsonld",
+   "md": "c/separation.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/undocking",
+   "id": "undocking",
+   "name": "Undocking",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/undocking.html",
+   "json": "c/undocking.json",
+   "ttl": "c/undocking.ttl",
+   "jsonld": "c/undocking.jsonld",
+   "md": "c/undocking.md"
+  }
+ ],
+ "classes": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp",
+   "id": "BreakUp",
+   "name": "Break-up",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/BreakUp.html",
+   "json": "o/BreakUp.json",
+   "ttl": "o/BreakUp.ttl",
+   "jsonld": "o/BreakUp.jsonld",
+   "md": "o/BreakUp.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Collision",
+   "id": "Collision",
+   "name": "Collision",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Collision.html",
+   "json": "o/Collision.json",
+   "ttl": "o/Collision.ttl",
+   "jsonld": "o/Collision.jsonld",
+   "md": "o/Collision.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Docking",
+   "id": "Docking",
+   "name": "Docking",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Docking.html",
+   "json": "o/Docking.json",
+   "ttl": "o/Docking.ttl",
+   "jsonld": "o/Docking.jsonld",
+   "md": "o/Docking.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfOperation",
+   "id": "EndOfOperation",
+   "name": "End of operation",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/EndOfOperation.html",
+   "json": "o/EndOfOperation.json",
+   "ttl": "o/EndOfOperation.ttl",
+   "jsonld": "o/EndOfOperation.jsonld",
+   "md": "o/EndOfOperation.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfTransmission",
+   "id": "EndOfTransmission",
+   "name": "End of transmission",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/EndOfTransmission.html",
+   "json": "o/EndOfTransmission.json",
+   "ttl": "o/EndOfTransmission.ttl",
+   "jsonld": "o/EndOfTransmission.jsonld",
+   "md": "o/EndOfTransmission.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase",
+   "id": "Phase",
+   "name": "Phase",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Phase.html",
+   "json": "o/Phase.json",
+   "ttl": "o/Phase.ttl",
+   "jsonld": "o/Phase.jsonld",
+   "md": "o/Phase.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ReEntry",
+   "id": "ReEntry",
+   "name": "Re-entry",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/ReEntry.html",
+   "json": "o/ReEntry.json",
+   "ttl": "o/ReEntry.ttl",
+   "jsonld": "o/ReEntry.jsonld",
+   "md": "o/ReEntry.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Separation",
+   "id": "Separation",
+   "name": "Separation",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Separation.html",
+   "json": "o/Separation.json",
+   "ttl": "o/Separation.ttl",
+   "jsonld": "o/Separation.jsonld",
+   "md": "o/Separation.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Undocking",
+   "id": "Undocking",
+   "name": "Undocking",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Undocking.html",
+   "json": "o/Undocking.json",
+   "ttl": "o/Undocking.ttl",
+   "jsonld": "o/Undocking.jsonld",
+   "md": "o/Undocking.md"
+  }
+ ],
+ "properties": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/attachedTo",
+   "id": "attachedTo",
+   "name": "attached to",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/attachedTo.html",
+   "json": "o/attachedTo.json",
+   "ttl": "o/attachedTo.ttl",
+   "jsonld": "o/attachedTo.jsonld",
+   "md": "o/attachedTo.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/beginsOn",
+   "id": "beginsOn",
+   "name": "begins on",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/beginsOn.html",
+   "json": "o/beginsOn.json",
+   "ttl": "o/beginsOn.ttl",
+   "jsonld": "o/beginsOn.jsonld",
+   "md": "o/beginsOn.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/beginsWith",
+   "id": "beginsWith",
+   "name": "begins with",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/beginsWith.html",
+   "json": "o/beginsWith.json",
+   "ttl": "o/beginsWith.ttl",
+   "jsonld": "o/beginsWith.jsonld",
+   "md": "o/beginsWith.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFromBreakUp",
+   "id": "cameFromBreakUp",
+   "name": "came from break-up",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/cameFromBreakUp.html",
+   "json": "o/cameFromBreakUp.json",
+   "ttl": "o/cameFromBreakUp.ttl",
+   "jsonld": "o/cameFromBreakUp.jsonld",
+   "md": "o/cameFromBreakUp.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/dateKnownToThe",
+   "id": "dateKnownToThe",
+   "name": "date known to the",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/dateKnownToThe.html",
+   "json": "o/dateKnownToThe.json",
+   "ttl": "o/dateKnownToThe.ttl",
+   "jsonld": "o/dateKnownToThe.jsonld",
+   "md": "o/dateKnownToThe.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsOn",
+   "id": "endsOn",
+   "name": "ends on",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/endsOn.html",
+   "json": "o/endsOn.json",
+   "ttl": "o/endsOn.ttl",
+   "jsonld": "o/endsOn.jsonld",
+   "md": "o/endsOn.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsWith",
+   "id": "endsWith",
+   "name": "ends with",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/endsWith.html",
+   "json": "o/endsWith.json",
+   "ttl": "o/endsWith.ttl",
+   "jsonld": "o/endsWith.jsonld",
+   "md": "o/endsWith.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedOn",
+   "id": "happenedOn",
+   "name": "happened on",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/happenedOn.html",
+   "json": "o/happenedOn.json",
+   "ttl": "o/happenedOn.ttl",
+   "jsonld": "o/happenedOn.jsonld",
+   "md": "o/happenedOn.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo",
+   "id": "happenedTo",
+   "name": "happened to",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/happenedTo.html",
+   "json": "o/happenedTo.json",
+   "ttl": "o/happenedTo.ttl",
+   "jsonld": "o/happenedTo.jsonld",
+   "md": "o/happenedTo.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPhase",
+   "id": "hasPhase",
+   "name": "has phase",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/hasPhase.html",
+   "json": "o/hasPhase.json",
+   "ttl": "o/hasPhase.ttl",
+   "jsonld": "o/hasPhase.jsonld",
+   "md": "o/hasPhase.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inOrbit",
+   "id": "inOrbit",
+   "name": "in orbit",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/inOrbit.html",
+   "json": "o/inOrbit.json",
+   "ttl": "o/inOrbit.ttl",
+   "jsonld": "o/inOrbit.jsonld",
+   "md": "o/inOrbit.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ledToBreakUp",
+   "id": "ledToBreakUp",
+   "name": "led to break-up",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/ledToBreakUp.html",
+   "json": "o/ledToBreakUp.json",
+   "ttl": "o/ledToBreakUp.ttl",
+   "jsonld": "o/ledToBreakUp.jsonld",
+   "md": "o/ledToBreakUp.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/phaseOf",
+   "id": "phaseOf",
+   "name": "phase of",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/phaseOf.html",
+   "json": "o/phaseOf.json",
+   "ttl": "o/phaseOf.ttl",
+   "jsonld": "o/phaseOf.jsonld",
+   "md": "o/phaseOf.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/stoppedWorkingAt",
+   "id": "stoppedWorkingAt",
+   "name": "stopped working at",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/stoppedWorkingAt.html",
+   "json": "o/stoppedWorkingAt.json",
+   "ttl": "o/stoppedWorkingAt.ttl",
+   "jsonld": "o/stoppedWorkingAt.jsonld",
+   "md": "o/stoppedWorkingAt.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/wentSilentAt",
+   "id": "wentSilentAt",
+   "name": "went silent at",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/wentSilentAt.html",
+   "json": "o/wentSilentAt.json",
+   "ttl": "o/wentSilentAt.ttl",
+   "jsonld": "o/wentSilentAt.jsonld",
+   "md": "o/wentSilentAt.md"
+  }
+ ],
+ "individuals": [],
+ "groups": [],
+ "questions": [
+  {
+   "question": "Which break-ups left the most fragments that are still in orbit?",
+   "phrasings": [
+    "Which explosions and collisions made the most debris?"
+   ],
+   "onboarding": true,
+   "answered": true
+  },
+  {
+   "question": "Which spacecraft were docked to a given space station on a given day?",
+   "phrasings": [
+    "Who was visiting Mir on 1 January 1990?"
+   ],
+   "onboarding": false,
+   "answered": true
+  },
+  {
+   "question": "Which phases did a given space object go through, from its launch until now?",
+   "phrasings": [
+    "What happened to this object?"
+   ],
+   "onboarding": false,
+   "answered": true
+  }
+ ]
+}

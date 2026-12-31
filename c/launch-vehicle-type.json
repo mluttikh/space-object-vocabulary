@@ -1,0 +1,91 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle-type",
+ "page": "c/launch-vehicle-type.html",
+ "name": "Launch vehicle type",
+ "kind": "term",
+ "id": "launch-vehicle-type",
+ "path": "vocab/launches/launch-vehicle-type.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Launch vehicle type"
+ },
+ "definitions": {
+  "en": "A design that launch vehicles are built to."
+ },
+ "synonyms": {
+  "en": [
+   "Rocket type"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "Falcon 9",
+    "Soyuz-U"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "A type isn't launched, the rockets of that type are. So how often it fails is a share of launches."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle",
+   "name": "Launch vehicle",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Launch vehicle type is a top term of Launches."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Launch vehicle."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Launch vehicle type."
+  }
+ ]
+}

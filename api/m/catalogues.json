@@ -1,0 +1,179 @@
+{
+ "id": "catalogues",
+ "title": "Catalogues",
+ "page": "m/catalogues.html",
+ "terms": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/approximate-date",
+   "id": "approximate-date",
+   "name": "Approximate date",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/approximate-date.html",
+   "json": "c/approximate-date.json",
+   "ttl": "c/approximate-date.ttl",
+   "jsonld": "c/approximate-date.jsonld",
+   "md": "c/approximate-date.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/catalogue",
+   "id": "catalogue",
+   "name": "Catalogue",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/catalogue.html",
+   "json": "c/catalogue.json",
+   "ttl": "c/catalogue.ttl",
+   "jsonld": "c/catalogue.jsonld",
+   "md": "c/catalogue.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-entry",
+   "id": "catalogue-entry",
+   "name": "Catalogue entry",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/catalogue-entry.html",
+   "json": "c/catalogue-entry.json",
+   "ttl": "c/catalogue-entry.ttl",
+   "jsonld": "c/catalogue-entry.jsonld",
+   "md": "c/catalogue-entry.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-number",
+   "id": "catalogue-number",
+   "name": "Catalogue number",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/catalogue-number.html",
+   "json": "c/catalogue-number.json",
+   "ttl": "c/catalogue-number.ttl",
+   "jsonld": "c/catalogue-number.jsonld",
+   "md": "c/catalogue-number.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-designation",
+   "id": "launch-designation",
+   "name": "Launch designation",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/launch-designation.html",
+   "json": "c/launch-designation.json",
+   "ttl": "c/launch-designation.ttl",
+   "jsonld": "c/launch-designation.jsonld",
+   "md": "c/launch-designation.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/piece-designation",
+   "id": "piece-designation",
+   "name": "Piece designation",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/piece-designation.html",
+   "json": "c/piece-designation.json",
+   "ttl": "c/piece-designation.ttl",
+   "jsonld": "c/piece-designation.jsonld",
+   "md": "c/piece-designation.md"
+  }
+ ],
+ "classes": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Catalogue",
+   "id": "Catalogue",
+   "name": "Catalogue",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Catalogue.html",
+   "json": "o/Catalogue.json",
+   "ttl": "o/Catalogue.ttl",
+   "jsonld": "o/Catalogue.jsonld",
+   "md": "o/Catalogue.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry",
+   "id": "CatalogueEntry",
+   "name": "Catalogue entry",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/CatalogueEntry.html",
+   "json": "o/CatalogueEntry.json",
+   "ttl": "o/CatalogueEntry.ttl",
+   "jsonld": "o/CatalogueEntry.jsonld",
+   "md": "o/CatalogueEntry.md"
+  }
+ ],
+ "properties": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/aboutFlight",
+   "id": "aboutFlight",
+   "name": "about flight",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/aboutFlight.html",
+   "json": "o/aboutFlight.json",
+   "ttl": "o/aboutFlight.ttl",
+   "jsonld": "o/aboutFlight.jsonld",
+   "md": "o/aboutFlight.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/catalogueNumber",
+   "id": "catalogueNumber",
+   "name": "catalogue number",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/catalogueNumber.html",
+   "json": "o/catalogueNumber.json",
+   "ttl": "o/catalogueNumber.ttl",
+   "jsonld": "o/catalogueNumber.jsonld",
+   "md": "o/catalogueNumber.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/describesObject",
+   "id": "describesObject",
+   "name": "describes object",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/describesObject.html",
+   "json": "o/describesObject.json",
+   "ttl": "o/describesObject.ttl",
+   "jsonld": "o/describesObject.jsonld",
+   "md": "o/describesObject.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inCatalogue",
+   "id": "inCatalogue",
+   "name": "in catalogue",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/inCatalogue.html",
+   "json": "o/inCatalogue.json",
+   "ttl": "o/inCatalogue.ttl",
+   "jsonld": "o/inCatalogue.jsonld",
+   "md": "o/inCatalogue.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/pieceDesignation",
+   "id": "pieceDesignation",
+   "name": "piece designation",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/pieceDesignation.html",
+   "json": "o/pieceDesignation.json",
+   "ttl": "o/pieceDesignation.ttl",
+   "jsonld": "o/pieceDesignation.jsonld",
+   "md": "o/pieceDesignation.md"
+  }
+ ],
+ "individuals": [],
+ "groups": [],
+ "questions": [
+  {
+   "question": "How many different space objects are there in the catalogue, when one that flew twice counts once?",
+   "phrasings": [
+    "Which catalogue entries are about the same object?"
+   ],
+   "onboarding": true,
+   "answered": true
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cco": "https://www.commoncoreontologies.org/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:ledToBreakUp",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "led to break-up",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The break-up that a collision caused.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:Collision"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:events"
+   },
+   "rdfs:range": {
+    "@id": "spaceo:BreakUp"
+   },
+   "rdfs:subPropertyOf": {
+    "@id": "cco:ont00001803"
+   }
+  },
+  {
+   "@id": "cco:ont00001803",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "is cause of",
+    "@language": "en"
+   }
+  }
+ ]
+}

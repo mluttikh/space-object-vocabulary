@@ -1,0 +1,87 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/suborbital-launch",
+ "page": "c/suborbital-launch.html",
+ "name": "Suborbital launch",
+ "kind": "term",
+ "id": "suborbital-launch",
+ "path": "vocab/launches/suborbital-launch.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Suborbital launch"
+ },
+ "definitions": {
+  "en": "A launch that is meant to go up and come down again without going around the Earth."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A flight that measures the upper air for ten minutes"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Most launches in history are suborbital, such as those of sounding rockets and missile tests."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/launch"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SuborbitalLaunch"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches",
+  "Launch"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Suborbital launch is a kind of Launch."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Orbital launch."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Suborbital launch."
+  }
+ ]
+}

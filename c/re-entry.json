@@ -1,0 +1,90 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/re-entry",
+ "page": "c/re-entry.html",
+ "name": "Re-entry",
+ "kind": "term",
+ "id": "re-entry",
+ "path": "vocab/events/re-entry.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Re-entry"
+ },
+ "definitions": {
+  "en": "The event in which a space object comes back into the atmosphere."
+ },
+ "synonyms": {
+  "en": [
+   "Decay"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A crew capsule on its way home"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Most objects burn up then. Those with a heat shield can land. The word doesn't say whether it was planned."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/phase"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ReEntry"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/break-up",
+   "name": "Break-up",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Re-entry is a top term of Events and phases."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Phase."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Re-entry."
+  }
+ ]
+}

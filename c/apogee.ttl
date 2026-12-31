@@ -1,0 +1,15 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:apogee
+    a skos:Concept ;
+    skos:prefLabel "Apogee"@en ;
+    skos:definition "The height of the highest point of an orbit around the Earth, above its surface."@en ;
+    skos:scopeNote "The word also names the point itself. Here it is always the height."@en ;
+    skos:example "35,786 km for a geosynchronous orbit that is a circle"@en ;
+    skos:related space:orbit ;
+    skos:topConceptOf space:orbits ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .

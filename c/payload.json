@@ -1,0 +1,94 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/payload",
+ "page": "c/payload.html",
+ "name": "Payload",
+ "kind": "term",
+ "id": "payload",
+ "path": "vocab/objects/payload.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "Payload"
+ },
+ "definitions": {
+  "en": "A space object that a launch was meant to bring to space."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The Hubble Space Telescope on its launch in 1990"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "The word says why the object was on the rocket, not what it is. Most payloads are spacecraft, but a ball to test a radar with is one too."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch",
+  "https://mluttikh.github.io/space-object-vocabulary/def/spacecraft"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Payload"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome",
+   "name": "Launch outcome",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects",
+  "Space object"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Payload is a kind of Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Launch and Spacecraft."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Payload."
+  }
+ ]
+}

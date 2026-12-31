@@ -1,0 +1,138 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch",
+ "page": "c/launch.html",
+ "name": "Launch",
+ "kind": "term",
+ "id": "launch",
+ "path": "vocab/launches/launch.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Launch"
+ },
+ "definitions": {
+  "en": "The act of sending a rocket on its way to space."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The launch of Sputnik 1 on 4 October 1957"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "A launch starts when the rocket first moves. An attempt that ends before that is not a launch."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch",
+  "https://mluttikh.github.io/space-object-vocabulary/def/reflight",
+  "https://mluttikh.github.io/space-object-vocabulary/def/suborbital-launch"
+ ],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-designation",
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome",
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-site",
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle",
+  "https://mluttikh.github.io/space-object-vocabulary/def/payload"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-designation",
+   "name": "Launch designation",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-site",
+   "name": "Launch site",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle-type",
+   "name": "Launch vehicle type",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch",
+   "name": "Orbital launch",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/parent-object",
+   "name": "Parent object",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/piece-designation",
+   "name": "Piece designation",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/reflight",
+   "name": "Reflight",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/suborbital-launch",
+   "name": "Suborbital launch",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/success-share",
+   "name": "Success share",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Launch is a top term of Launches."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 3 narrower terms: Orbital launch, Reflight and Suborbital launch."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Launch designation, Launch outcome, Launch site, Launch vehicle and Payload."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Launch."
+  }
+ ]
+}

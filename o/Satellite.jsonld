@@ -1,0 +1,129 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cco": "https://www.commoncoreontologies.org/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:Satellite",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Satellite",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A spacecraft that was made to work in an orbit around the Earth or another body in space.",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": [
+    {
+     "@id": "cco:ont00000352"
+    },
+    {
+     "@id": "spaceo:Spacecraft"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "space:satellite"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:objects"
+   }
+  },
+  {
+   "@id": "cco:ont00000352",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Satellite Artifact",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "cco:ont00001139"
+   }
+  },
+  {
+   "@id": "cco:ont00001139",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Spacecraft",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "cco:ont00000713"
+   }
+  },
+  {
+   "@id": "cco:ont00000713",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Vehicle",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "cco:ont00000995"
+   }
+  },
+  {
+   "@id": "cco:ont00000995",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Material Artifact",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000040"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000040",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "material entity",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000004"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000004",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "independent continuant",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000002"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000002",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "continuant",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000001"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000001",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "entity",
+    "@language": "en"
+   }
+  }
+ ]
+}

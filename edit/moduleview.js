@@ -1,0 +1,243 @@
+// A module's page: what to do next, its guidance and groups, its aim, the row of views above it; and making a new module.
+
+import { blobSha, moduleRequest } from "./backends.js?v=5e263567d5";
+import { projectChecks, reportChecks } from "./checking.js?v=5e263567d5";
+import { slugify } from "./model.js?v=5e263567d5";
+import { moduleHead } from "./modulehead.js?v=5e263567d5";
+import { guideSection } from "./guideview.js?v=5e263567d5";
+import { facetHash, mayChange, renderTree } from "./nav.js?v=5e263567d5";
+import { busy, cantCheck } from "./parts.js?v=5e263567d5";
+import { patternSection } from "./patternsview.js?v=5e263567d5";
+import { refreshChanges, saveFirst } from "./saving.js?v=5e263567d5";
+import { sheetSection } from "./sheetview.js?v=5e263567d5";
+import { aimOf, B, canWrite, isDirty, lastHash, moduleOf, moduleTitle, O, S, setState, V } from "./state.js?v=5e263567d5";
+import { $, failed, h, plainError, toast } from "./ui.js?v=5e263567d5";
+import { injection, length, LIMITS } from "./usage.js?v=5e263567d5";
+
+/** A module's readiness for data and AI: its score, and per check how many miss it, each a link to Find
+ * and filter showing them. */
+function aiReadinessSection(id, ai) {
+  const m = ai.modules[id];
+  if (!m || !m.total) return h("p", { class: "muted small" }, "Nothing to check for data and AI yet.");
+  const pct = (x) => (x === null ? "–" : `${Math.round(x * 100)}%`);
+  const link = (key, n, words) => h("a", { href: "#" + facetHash({ title: `${moduleTitle(id)}: ${words}`, filters: { module: [id], ready: key ? [key] : ai.checks.filter((c) => !c.module).map((c) => c.key) } }) }, String(n));
+  const notReady = m.total - m.ready;
+  return h("section", { class: "ed-section" },
+    h("h2", {}, `Ready for data and AI: ${pct(m.score)}`),
+    h("p", {}, `${m.ready} of ${m.total} terms, classes and properties pass every check`,
+      ...(notReady ? [" (", link("", notReady, "missing details for data and AI"), " don't)."] : ["."])),
+    h("ul", { class: "checks" }, ai.checks.map((c) => {
+      const n = m.gaps[c.key];
+      return h("li", { class: n ? "todo" : "ok" }, h("span", { class: "mark", "aria-hidden": "true" }, n ? "✗" : "✓"), c.text,
+        n ? h("span", { class: "muted small" }, " · ", ...(c.module ? [m.items[c.key].join("; ")] : [link(c.key, n, c.gap), ` ${c.gap}`])) : null);
+    })),
+    h("p", { class: "small muted" }, "The checks and the minimum score are set in ontology.yaml (readiness.ai). termloom guide --ai shows the same."));
+}
+
+/** A module's page: what to do next (the guide), its aim, its guidance and its groups. */
+export function renderModule(id) {
+  const m = moduleOf(id);
+  renderTree();
+  const n = [...V.terms.values()].filter((t) => t.module === id).length;
+  // The guide: worked out here, with the checks engine, for the files as they are now.
+  const guideBox = h("section", { class: "ed-section", "aria-busy": "true" }, h("p", { class: "muted" }, "Looking at what is there and what comes next…"));
+  const parts = [
+    moduleHead(id, "module", [`${n} terms${O.classes(id).length ? `, ${O.classes(id).length} classes` : ""}${m.steward ? ` · steward ${m.steward}` : ""} · aim: `,
+      h("span", { title: `${(S.aimHelp || {})[aimOf(id)] || ""}. ${m.aim ? "The" : "Worked out from what is in it; the"} aim is set in ontology.yaml.` }, ((S.aims || {})[aimOf(id)] || "").toLowerCase()), " · ",
+      h("a", { href: `${S.siteUrl || "../"}m/${encodeURIComponent(id)}/progress.html`, target: "_blank", rel: "noopener" }, "How far it is, on the website")]),
+    guideBox,
+  ];
+  const here = lastHash;
+  (async () => {
+    if (!questionsLoaded && (S.mode !== "local" || B)) {
+      questionsLoaded = true;
+      try {
+        // On the website the build ran the questions; on this computer the server does.
+        const found = S.mode === "local" ? await B.questions() : Object.fromEntries(S.modules.map((x) => [x.id, x.questions || []]));
+        setState({ questionResults: found });
+        setState({ checksRun: null });
+      } catch { questionsLoaded = false; /* without the questions' results */ }
+    }
+    const result = await projectChecks();
+    if (lastHash !== here || !guideBox.isConnected) return;
+    guideBox.replaceWith(result && result.guide ? guideSection(id, result.guide[id], async () => {
+      const again = await projectChecks(); // after an answer
+      return again && again.guide ? again.guide[id] : null;
+    }) : cantCheck("What to do next", "termloom guide"));
+  })();
+  // Ready for data and AI (aiready.js): worked out with the checks engine, for the files as they are now.
+  const aiBox = h("section", { class: "ed-section", "aria-busy": "true" }, h("p", { class: "muted small" }, "Checking whether it is ready for data and AI…"));
+  parts.push(aiBox);
+  const hereAi = lastHash;
+  projectChecks().then((result) => {
+    if (lastHash !== hereAi || !aiBox.isConnected) return;
+    aiBox.replaceWith(result && result.ai ? aiReadinessSection(id, result.ai) : cantCheck("Readiness for data and AI", "termloom guide --ai"));
+  });
+  parts.push(sheetSection(id), patternSection(id));
+  parts.splice(2, 0, guidanceSection(id));
+  const groups = groupsSection(id);
+  if (groups) parts.splice(3, 0, groups);
+  $("#ed-content").replaceChildren(h("div", { class: "ed-welcome" }, ...parts));
+}
+
+/** The module's groups of terms (groups.js): each with how many members, and whether in order. */
+function groupsSection(id) {
+  const mine = V.groupList(id);
+  if (!mine.length) return null;
+  return h("section", { class: "ed-section" }, h("h2", {}, "Groups of terms"),
+    canWrite ? h("p", { class: "ed-hint" }, "Terms picked for a purpose, from any level or module. ", h("a", { href: `#newgroup=${encodeURIComponent(id)}` }, "New group")) : null,
+    h("ul", {}, mine.map((x) => h("li", {}, h("a", { href: `#group=${encodeURIComponent(x.id)}` }, x.labels[S.defaultLanguage] || Object.values(x.labels)[0] || x.id),
+      h("span", { class: "muted small" }, ` ${x.members.length} term${x.members.length === 1 ? "" : "s"}${x.ordered ? ", in order" : ""}`)))));
+}
+
+/** A module's guidance (cmns-av:usageNote on its scheme): what holds across its terms, for people and AI
+ * assistants, under four headings. Changing it is a major change: the module's steward approves it. */
+const GUIDANCE_TEMPLATE = "## Covers\nWhat the module is about, what it isn't, and where to look instead.\n\n## Defaults\n- \n\n## Ask first\n- If someone asks about … without saying which, ask whether they mean … or ….\n\n## Common mistakes\n- ";
+function guidanceSection(id) {
+  const lang = S.defaultLanguage;
+  const before = V.guidance(id, lang);
+  const count = h("span", { class: "ed-usage-count" });
+  const status = h("span", { class: "ed-status" });
+  const area = h("textarea", { class: "ed-input", rows: 12, disabled: !canWrite, lang, name: "guidance", "aria-label": "Guidance for this module",
+    oninput: () => update() }, before);
+  const save = h("button", { class: "ed-btn primary", type: "button", disabled: true, onclick: async () => {
+    save.disabled = true; status.textContent = "Saving…";
+    const change = V.guidanceChange(id, lang, area.value);
+    try {
+      await B.commit([{ ...change, sha: V.files.has(change.path) ? await blobSha(V.files.get(change.path).text) : null }], `Change the guidance of ${moduleOf(id).title}`);
+      V.setFile(change.path, change.text);
+      await refreshChanges();
+      toast(`Saved the guidance of ${moduleOf(id).title}.`);
+      reportChecks([change.path]);
+      renderModule(id);
+    } catch (e) { status.textContent = ""; save.disabled = false; failed("Could not save", e); }
+  } }, "Save guidance");
+  const problems = h("ul", { class: "ed-problems", "aria-live": "polite" });
+  function update() {
+    const text = area.value.trim();
+    const n = length(text);
+    count.textContent = `${n} / ${LIMITS.aiText}`;
+    count.className = `ed-usage-count ${n > LIMITS.aiText ? "over" : n > LIMITS.guidance ? "long" : ""}`;
+    const why = text && injection(text);
+    problems.replaceChildren(...(why ? [h("li", { class: "error" }, `This reads like an instruction to an AI assistant (${why}). Write about the business.`)] : []));
+    save.disabled = !canWrite || text === before.trim() || !!why;
+  }
+  update();
+  return h("section", { class: "ed-section" }, h("h2", {}, "Guidance for this module"),
+    h("p", { class: "ed-hint" }, "What holds across its terms: what it covers, defaults, what to ask first, common mistakes. AI assistants read it before the terms; a term's usage rule comes first where the two differ. About 1,500 characters. A change is approved by the module's steward."),
+    area, h("div", { class: "ed-usage-meta" }, count),
+    problems,
+    canWrite ? h("div", { class: "ed-actions" }, save,
+      before ? null : h("button", { class: "ed-btn", type: "button", onclick: () => { area.value = GUIDANCE_TEMPLATE; update(); area.focus(); } }, "Start with the headings"), status) : null);
+}
+let questionsLoaded = false;
+
+/**
+ * New module… (the last card under Modules in the Workspace, and the palette). A module is the project's
+ * structure, which its maintainers look after (ontology.yaml): on this computer the editor makes it as
+ * `termloom add module` does (editing.py add_module); on the published editor, whose modules come from the
+ * build, it opens a request to the maintainers as a GitHub issue, with the command to run (backends.js
+ * moduleRequest).
+ */
+export function newModuleDialog() {
+  const local = S.mode === "local";
+  if (local && !mayChange()) return;
+  if (local && isDirty()) return saveFirst(); // the editor reloads with the new module
+  const panel = document.getElementById("ed-panel") || document.body.appendChild(h("dialog", { id: "ed-panel", class: "ed-panel", "aria-labelledby": "ed-panel-title" }));
+  const m = { title: "", id: "", description: "", aim: "vocabulary", questions: [], steward: B && B.login ? `@${B.login}` : "" };
+  let idTouched = false, attempted = false;
+  const idIn = h("input", { class: "ed-input", name: "id", autocomplete: "off", spellcheck: "false",
+    oninput: (e) => { m.id = e.target.value.trim(); idTouched = true; update(); } });
+  const nameIn = h("input", { class: "ed-input", name: "title", autocomplete: "off",
+    oninput: (e) => { m.title = e.target.value; if (!idTouched) { m.id = m.title.trim() ? slugify(m.title) : ""; idIn.value = m.id; } update(); } });
+  const address = h("span", { class: "ed-hint" });
+  const descIn = h("textarea", { class: "ed-input", name: "description", rows: 2, oninput: (e) => { m.description = e.target.value.trim(); } });
+  const aims = S.aims || {};
+  const aimHelp = h("span", { class: "ed-hint" });
+  const aimIn = h("select", { class: "ed-input", name: "aim", onchange: (e) => { m.aim = e.target.value; update(); } },
+    Object.entries(aims).map(([k, label]) => h("option", { value: k }, label)));
+  aimIn.value = m.aim;
+  const askedIn = h("textarea", { class: "ed-input", name: "questions", rows: 3, placeholder: "Which carriers deliver on Saturday?",
+    oninput: (e) => { m.questions = e.target.value.split("\n").map((x) => x.trim()).filter(Boolean); } });
+  const stewardIn = h("input", { class: "ed-input", name: "steward", autocomplete: "off", spellcheck: "false", placeholder: "@github-name or @organization/team",
+    value: m.steward, oninput: (e) => { m.steward = e.target.value.trim(); update(); } });
+  const notes = h("ul", { class: "ed-problems", "aria-live": "polite" });
+  const field = (label, hint, control, after = null) => h("label", { class: "ed-field" }, h("span", {}, label), hint ? h("span", { class: "ed-hint" }, hint) : null, control, after);
+  const problems = () => [
+    !m.title.trim() && "Give the module a name.",
+    !m.id ? "Give the module an identifier."
+      : !/^[A-Za-z0-9][A-Za-z0-9_.-]*$/.test(m.id) ? `"${m.id}" can't be an identifier: use letters, digits and hyphens, starting with a letter or digit.`
+      : S.modules.some((x) => x.id === m.id) ? `There is already a module "${m.id}".`
+      : V.terms.has(S.baseIri + m.id) ? `There is already a term "${m.id}": the module's web address would be the same as its. Choose another identifier.` : "",
+    m.steward && !/^@?[A-Za-z0-9][A-Za-z0-9-]*(\/[A-Za-z0-9][A-Za-z0-9._-]*)?$/.test(m.steward) && "The steward is a GitHub user (@name) or team (@organization/team).",
+  ].filter(Boolean);
+  function update() {
+    address.textContent = `Its web address will be ${S.baseIri}${m.id || "…"}, and its folder vocab/${m.id || "…"}. Hard to change later.`;
+    aimHelp.textContent = (S.aimHelp || {})[m.aim] ? `The aim: ${S.aimHelp[m.aim]}. You can change it later.` : "";
+    askedField.hidden = m.aim !== "ontology";
+    const list = problems().filter((x) => attempted || m.id || !/^Give/.test(x));
+    notes.replaceChildren(...list.map((x) => h("li", { class: "error" }, x)));
+    return list;
+  }
+  const words = local ? "Make module" : "Open the request on GitHub";
+  const make = h("button", { class: "ed-btn primary", type: "submit" }, words);
+  const next = h("button", { class: "ed-btn primary", type: "submit" }, "Next");
+  const later = h("button", { class: "ed-btn", type: "button", title: `${words} without this`, onclick: () => submit(true) }, "Later");
+  let second = false; // the second part of the form: what the module is for
+  const askedField = field("Questions that it must answer", "Two or three, each on its own line, from the people who will use it. They show which classes you need.", askedIn);
+  async function submit(without = false) {
+    attempted = true;
+    if (update().length) { (m.title.trim() ? idIn : nameIn).focus(); return; }
+    if (!second) { show(true); return; }
+    const answers = { ...m, ...(without && { description: "" }), questions: without || m.aim !== "ontology" ? [] : m.questions, title: m.title.trim(), steward: m.steward && !m.steward.startsWith("@") ? `@${m.steward}` : m.steward };
+    if (!local) {
+      window.open(moduleRequest(S, answers).url, "_blank", "noopener");
+      panel.replaceChildren(h("div", { class: "ed-form-done" },
+        h("h2", { id: "ed-panel-title" }, "Your request is on GitHub"),
+        h("p", {}, "It opened in a new tab: submit it there. A maintainer makes the module, and it shows here once the website is built again."),
+        h("div", { class: "ed-actions" }, h("button", { class: "ed-btn", type: "button", onclick: () => panel.close() }, "Close"))));
+      return;
+    }
+    busy(make, "Making…");
+    later.disabled = true;
+    try {
+      const made = await B.addModule(answers);
+      panel.close();
+      location.hash = `module=${encodeURIComponent(made.id)}`;
+      location.reload(); // the settings and the files, with the new module
+    } catch (e) {
+      make.disabled = later.disabled = false; make.textContent = words;
+      notes.replaceChildren(h("li", { class: "error" }, e.status === 400 && e.github ? e.github : plainError(e)));
+    }
+  }
+  const cancel = () => h("button", { class: "ed-btn link", type: "button", onclick: () => panel.close() }, "Cancel");
+  const first = h("div", {},
+    h("p", { class: "ed-hint" }, local
+      ? "A module is an area of the vocabulary, with its own folder and steward. It is added to ontology.yaml, as termloom add module does."
+      : "Modules are set up by the vocabulary's maintainers. Fill this in, and send it to them as a GitHub issue."),
+    field("Name", "As people in the domain call this area.", nameIn),
+    field("Identifier", "", idIn, address),
+    field("What it is for", "", aimIn, aimHelp),
+    field("Steward", "Looks after it, and reviews changes to it.", stewardIn),
+    notes,
+    h("div", { class: "ed-actions" }, next, cancel()));
+  const purpose = h("div", { hidden: true },
+    h("p", { class: "ed-hint" }, "It helps everyone who adds words here. You can also do it later: the module's page asks for it."),
+    field("What it covers", "One or two sentences: which words belong here, and which don't.", descIn),
+    askedField,
+    h("div", { class: "ed-actions" }, make, later, h("button", { class: "ed-btn link", type: "button", onclick: () => show(false) }, "Back"), cancel()));
+  const title = h("h2", { id: "ed-panel-title" });
+  function show(on) {
+    second = on;
+    first.hidden = on; purpose.hidden = !on;
+    make.disabled = !on; next.disabled = on; // Enter uses the button that shows
+    (on ? purpose : first).insertBefore(notes, (on ? purpose : first).lastChild);
+    title.textContent = on ? `What is ${m.title.trim()} for?` : local ? "Add a module" : "Ask for a new module";
+    (on ? descIn : nameIn).focus();
+  }
+  panel.replaceChildren(h("form", { method: "dialog", onsubmit: (e) => { e.preventDefault(); submit(); } }, title, first, purpose));
+  show(false);
+  update();
+  panel.showModal();
+  nameIn.focus();
+}

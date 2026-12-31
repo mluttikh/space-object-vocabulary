@@ -1,0 +1,1 @@
+TermloomShard("n/pi",[[82,"Piece designation",null,"COSPAR ID","International designator"],[83,"piece designation"],[163,"mart.fct_catalogue_entry.piece_designation","piece_designation","piece designation"]]);

@@ -1,0 +1,60 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix cco: <https://www.commoncoreontologies.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+@prefix spaceo: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+bfo:0000001
+    a owl:Class ;
+    rdfs:label "entity"@en .
+
+bfo:0000002
+    a owl:Class ;
+    rdfs:label "continuant"@en ;
+    rdfs:subClassOf bfo:0000001 .
+
+bfo:0000004
+    a owl:Class ;
+    rdfs:label "independent continuant"@en ;
+    rdfs:subClassOf bfo:0000002 .
+
+bfo:0000040
+    a owl:Class ;
+    rdfs:label "material entity"@en ;
+    rdfs:subClassOf bfo:0000004 .
+
+spaceo:LaunchVehicle
+    a owl:Class ;
+    rdfs:label "Launch vehicle"@en ;
+    skos:definition "A rocket that brings payloads to space."@en ;
+    rdfs:subClassOf cco:ont00001185,
+        [
+            a owl:Restriction ;
+            owl:onClass spaceo:LaunchVehicleType ;
+            owl:onProperty spaceo:builtTo ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+        ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:launch-vehicle ;
+    rdfs:isDefinedBy space:launches .
+
+cco:ont00000713
+    a owl:Class ;
+    rdfs:label "Vehicle"@en ;
+    rdfs:subClassOf cco:ont00000995 .
+
+cco:ont00000995
+    a owl:Class ;
+    rdfs:label "Material Artifact"@en ;
+    rdfs:subClassOf bfo:0000040 .
+
+cco:ont00001185
+    a owl:Class ;
+    rdfs:label "Rocket"@en ;
+    rdfs:subClassOf cco:ont00000713 .

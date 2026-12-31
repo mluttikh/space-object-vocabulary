@@ -1,0 +1,85 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/reflight",
+ "page": "c/reflight.html",
+ "name": "Reflight",
+ "kind": "term",
+ "id": "reflight",
+ "path": "vocab/launches/reflight.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Reflight"
+ },
+ "definitions": {
+  "en": "A launch of an object that was in space before."
+ },
+ "synonyms": {
+  "en": [
+   "Relaunch"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The second flight of the Space Shuttle Columbia"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "An object gets a new catalogue number at each launch, so its earlier flights are under other numbers. A first stage that flew again, but never reached space, is outside this vocabulary."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/launch"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-entry"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches",
+  "Launch"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Reflight is a kind of Launch."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Catalogue entry."
+  }
+ ]
+}

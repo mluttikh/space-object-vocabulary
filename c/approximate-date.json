@@ -1,0 +1,78 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/approximate-date",
+ "page": "c/approximate-date.html",
+ "name": "Approximate date",
+ "kind": "term",
+ "id": "approximate-date",
+ "path": "vocab/catalogues/approximate-date.ttl",
+ "module": {
+  "id": "catalogues",
+  "title": "Catalogues"
+ },
+ "labels": {
+  "en": "Approximate date"
+ },
+ "definitions": {
+  "en": "A date of which only the day, month, year or decade is known, or which is a guess."
+ },
+ "synonyms": {
+  "en": [
+   "Vague date"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "1960 June, perhaps"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Write down how precise it is. \"2001\" is not 1 January 2001."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-entry"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Catalogues"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Approximate date is a top term of Catalogues."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Catalogue entry."
+  }
+ ]
+}

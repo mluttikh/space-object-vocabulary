@@ -1,0 +1,61 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:space-debris",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Space debris",
+    "@language": "en"
+   },
+   "skos:altLabel": [
+    {
+     "@value": "Orbital debris",
+     "@language": "en"
+    },
+    {
+     "@value": "Space junk",
+     "@language": "en"
+    }
+   ],
+   "skos:hiddenLabel": {
+    "@value": "space waste",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A space object that has no use any more, or never had one.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Fragments, used rocket stages and components are space debris, and so is a satellite that stopped working. In some data \"debris\" means only fragments.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "A satellite that ran out of power, but still goes around the Earth",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "space:space-object"
+   },
+   "skos:related": [
+    {
+     "@id": "space:end-of-operation"
+    },
+    {
+     "@id": "space:fragment"
+    }
+   ],
+   "skos:inScheme": {
+    "@id": "space:objects"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

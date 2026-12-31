@@ -1,0 +1,1 @@
+TermloomShard("n/wo",[[156,"mart.fct_catalogue_entry.working_state","working_state"],[90,"stopped working at"],[168,"mart.fct_catalogue_entry.stopped_working_on_key","stopped_working_on_key","stopped working at"]]);

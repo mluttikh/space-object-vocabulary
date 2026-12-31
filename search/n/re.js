@@ -1,0 +1,1 @@
+TermloomShard("n/re",[[9,"Docking","Berthing",null,"rendezvous"],[24,"Re-entry","Decay",null,"deorbit","reentry"],[25,"Reflight","Relaunch",null,"reuse"],[26,"Renaming",null,"name change"],[37,"Orbit type","Orbital regime",null,"orbit class"],[66,"Launch outcome","Launch result"],[80,"End of operation","End of mission",null,"retired"]]);

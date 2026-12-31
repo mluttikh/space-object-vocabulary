@@ -1,0 +1,108 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/rocket-stage",
+ "page": "c/rocket-stage.html",
+ "name": "Rocket stage",
+ "kind": "term",
+ "id": "rocket-stage",
+ "path": "vocab/objects/rocket-stage.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "Rocket stage"
+ },
+ "definitions": {
+  "en": "A part of a rocket with its own engines, which is dropped when its work is done."
+ },
+ "synonyms": {
+  "en": [
+   "Rocket body",
+   "Upper stage"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The third stage of a Saturn V"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Only stages that reached space count here."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/RocketStage"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/space-debris",
+   "name": "Space debris",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/spacecraft",
+   "name": "Spacecraft",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit",
+   "name": "Transfer orbit",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects",
+  "Space object"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Rocket stage is a kind of Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Launch vehicle."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Rocket stage."
+  }
+ ]
+}

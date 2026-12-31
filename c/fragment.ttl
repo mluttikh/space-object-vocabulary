@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:fragment
+    a skos:Concept ;
+    skos:prefLabel "Fragment"@en ;
+    skos:altLabel "Fragmentation debris"@en ;
+    skos:definition "A piece of a space object that broke up."@en ;
+    skos:scopeNote "Some catalogues call only these pieces \"debris\". Here space debris is wider: it includes whole objects without a use."@en ;
+    skos:example "A piece of a weather satellite that was hit on purpose"@en ;
+    skos:broader space:space-object ;
+    skos:related space:break-up,
+        space:component,
+        space:space-debris ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .

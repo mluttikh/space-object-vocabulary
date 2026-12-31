@@ -1,0 +1,1 @@
+TermloomShard("n/ro",[[56,"Rocket stage","Rocket body","Upper stage"],[93,"Launch vehicle type","Rocket type",null,"rocket model"],[94,"Launch vehicle type","mart.dim_launch_vehicle_type","Launch vehicle type","Rocket type",null,"rocket model"],[67,"Launch vehicle","Carrier rocket","Launcher"]]);

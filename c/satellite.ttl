@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:satellite
+    a skos:Concept ;
+    skos:prefLabel "Satellite"@en ;
+    skos:altLabel "Artificial satellite"@en ;
+    skos:definition "A spacecraft that was made to work in an orbit around the Earth or another body in space."@en ;
+    skos:scopeNote "It stays a satellite when it stops working. The Moon is a natural satellite, and is not meant here."@en ;
+    skos:example "Sputnik 1"@en ;
+    skos:broader space:spacecraft ;
+    skos:related space:end-of-operation,
+        space:orbit ;
+    skos:inScheme space:objects ;
+    adms:status admsstatus:UnderDevelopment .

@@ -1,0 +1,99 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/space-debris",
+ "page": "c/space-debris.html",
+ "name": "Space debris",
+ "kind": "term",
+ "id": "space-debris",
+ "path": "vocab/objects/space-debris.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "Space debris"
+ },
+ "definitions": {
+  "en": "A space object that has no use any more, or never had one."
+ },
+ "synonyms": {
+  "en": [
+   "Orbital debris",
+   "Space junk"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A satellite that ran out of power, but still goes around the Earth"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Fragments, used rocket stages and components are space debris, and so is a satellite that stopped working. In some data \"debris\" means only fragments."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/end-of-operation",
+  "https://mluttikh.github.io/space-object-vocabulary/def/fragment"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/fragment",
+   "name": "Fragment",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects",
+  "Space object"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Space debris is a kind of Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to End of operation and Fragment."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Space debris."
+  }
+ ]
+}

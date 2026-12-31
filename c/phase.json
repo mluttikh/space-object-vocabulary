@@ -1,0 +1,83 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/phase",
+ "page": "c/phase.html",
+ "name": "Phase",
+ "kind": "term",
+ "id": "phase",
+ "path": "vocab/events/phase.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Phase"
+ },
+ "definitions": {
+  "en": "A period in which a space object stays in the same state, such as in free flight or docked."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The months that a crew ship was docked to a space station"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "A new phase starts when something changes: the object docks, comes loose, breaks up, or gets another owner. Phases of one object follow each other."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/docking",
+  "https://mluttikh.github.io/space-object-vocabulary/def/re-entry",
+  "https://mluttikh.github.io/space-object-vocabulary/def/separation",
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Phase is a top term of Events and phases."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Docking, Re-entry, Separation and Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Phase."
+  }
+ ]
+}

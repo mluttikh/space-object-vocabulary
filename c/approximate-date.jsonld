@@ -1,0 +1,46 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:approximate-date",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Approximate date",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Vague date",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A date of which only the day, month, year or decade is known, or which is a guess.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Write down how precise it is. \"2001\" is not 1 January 2001.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "1960 June, perhaps",
+    "@language": "en"
+   },
+   "skos:related": {
+    "@id": "space:catalogue-entry"
+   },
+   "skos:topConceptOf": {
+    "@id": "space:catalogues"
+   },
+   "skos:inScheme": {
+    "@id": "space:catalogues"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOutcome",
+ "page": "o/hasOutcome.html",
+ "name": "has outcome",
+ "kind": "object",
+ "id": "hasOutcome",
+ "path": "vocab/launches/_ontology/hasOutcome.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "has outcome"
+ },
+ "definitions": {
+  "en": "How well a launch did what it was meant to do."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchOutcome"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchOutcome",
+  "forward": {
+   "min": 0,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Launch links to at most one Launch outcome; each Launch outcome is linked from any number of Launches.",
+  "short": "at most one Launch outcome per Launch; any number of Launches per Launch outcome",
+  "toWords": "at most one Launch outcome"
+ },
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "has outcome links Launch to Launch outcome."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Launch links to at most one Launch outcome; each Launch outcome is linked from any number of Launches (many-to-one)."
+  }
+ ]
+}

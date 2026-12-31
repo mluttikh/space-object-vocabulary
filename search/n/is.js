@@ -1,0 +1,1 @@
+TermloomShard("n/is",[[100,"mart.dim_date.is_weekend","is_weekend"],[104,"mart.fct_phase.is_current","is_current"],[109,"mart.fct_phase.is_attached","is_attached"],[159,"mart.dim_space_object.is_station_module","is_station_module"]]);

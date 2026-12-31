@@ -1,0 +1,78 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/success-share",
+ "page": "c/success-share.html",
+ "name": "Success share",
+ "kind": "term",
+ "id": "success-share",
+ "path": "vocab/launches/success-share.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Success share"
+ },
+ "definitions": {
+  "en": "How much of what a launch had to do succeeded, as a number from 0 to 1."
+ },
+ "synonyms": {
+  "en": [
+   "success fraction"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "0.4 for a launch that reached an orbit, but not the one that was meant"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "It is a judgement of the catalogue. A launch can count as a failure and still have a share above 0, for example when a satellite ends up in an orbit that is too low."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Success share is a top term of Launches."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Launch outcome."
+  }
+ ]
+}

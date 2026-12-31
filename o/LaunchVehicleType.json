@@ -1,0 +1,121 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType",
+ "page": "o/LaunchVehicleType.html",
+ "name": "Launch vehicle type",
+ "kind": "class",
+ "id": "LaunchVehicleType",
+ "path": "vocab/launches/_ontology/LaunchVehicleType.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Launch vehicle type"
+ },
+ "definitions": {
+  "en": "A design that launch vehicles are built to."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle-type"
+ ],
+ "superclasses": [
+  "https://www.commoncoreontologies.org/ont00001045"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00001045",
+    "name": "Artifact Model"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000319",
+    "name": "Artifact Design"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000965",
+    "name": "Prescriptive Information Content Entity"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000958",
+    "name": "Information Content Entity"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000031",
+    "name": "generically dependent continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000002",
+    "name": "continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [],
+ "members": [],
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"
+   ]
+  },
+  {
+   "how": "The value of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/builtTo"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Launch vehicle type is an Artifact Model."
+  }
+ ]
+}

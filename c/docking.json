@@ -1,0 +1,87 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/docking",
+ "page": "c/docking.html",
+ "name": "Docking",
+ "kind": "term",
+ "id": "docking",
+ "path": "vocab/events/docking.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Docking"
+ },
+ "definitions": {
+  "en": "The event in which two spacecraft join in space."
+ },
+ "synonyms": {
+  "en": [
+   "Berthing"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A cargo ship arriving at a space station"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Also when an arm of one of them pulls the other in."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/phase",
+  "https://mluttikh.github.io/space-object-vocabulary/def/separation",
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-station",
+  "https://mluttikh.github.io/space-object-vocabulary/def/undocking"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Docking"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Docking is a top term of Events and phases."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Phase, Separation, Space station and Undocking."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Docking."
+  }
+ ]
+}

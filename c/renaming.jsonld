@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:renaming",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Renaming",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "name change",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The event in which an organization gets another name, and stays the same organization.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "A catalogue may close the old name and open a new one. So a name that ended doesn't mean that the owner is gone.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "An aircraft maker that takes the name of its new parent company",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:change-of-owner"
+    },
+    {
+     "@id": "space:organization"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:parties"
+   },
+   "skos:inScheme": {
+    "@id": "space:parties"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

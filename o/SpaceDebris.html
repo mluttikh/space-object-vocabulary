@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Space debris · Space Object Vocabulary</title>
+<link rel="stylesheet" href="../assets/tokens.css?v=5e263567d5">
+<link rel="stylesheet" href="../assets/style.css?v=5e263567d5">
+<script>(function () {
+  var root = document.documentElement, dark = [], locked = false;
+  root.classList.add("js");
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    var sheet = document.styleSheets[i], rules;
+    try { rules = sheet.cssRules; } catch (e) { locked = locked || /(tokens|style|site|editor)\.css/.test(sheet.href); continue; }
+    for (var j = 0; j < rules.length; j++) {
+      var m = rules[j].media;
+      if (m && /prefers-color-scheme:\s*dark/.test(m.mediaText)) dark.push([m, m.mediaText]);
+    }
+  }
+  function apply() {
+    var t;
+    try { t = localStorage.getItem("termloom-theme"); } catch (e) {}
+    if (locked || (t !== "light" && t !== "dark")) t = "";
+    dark.forEach(function (d) { d[0].mediaText = t ? (t === "dark" ? "all" : "not all") : d[1]; });
+    if (t) root.setAttribute("data-theme", t); else root.removeAttribute("data-theme");
+    root.style.colorScheme = t;
+    return t;
+  }
+  window.termloomTheme = function (theme) {
+    if (theme === undefined) return apply();
+    try { if (theme) localStorage.setItem("termloom-theme", theme); else localStorage.removeItem("termloom-theme"); } catch (e) {}
+    theme = apply();
+    dispatchEvent(new Event("termloom-theme"));
+    return theme;
+  };
+  window.termloomTheme.locked = locked; /* pages opened from a file: the browser keeps their rules from scripts */
+  addEventListener("storage", function (e) {
+    if (e.key === "termloom-theme") { apply(); dispatchEvent(new Event("termloom-theme")); }
+  });
+  apply();
+})();</script><script src="../assets/search.js?v=5e263567d5" defer></script>
+<script src="../m/objects.tree.js" defer></script><script src="../assets/app.js?v=5e263567d5" defer></script>
+<script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": {"pathname": "/*.html"}}, {"not": {"href_matches": {"pathname": "/edit/*"}}}, {"not": {"href_matches": {"pathname": "/*/edit/*"}}}, {"not": {"selector_matches": "[target], [download], [rel~=nofollow]"}}]}, "eagerness": "moderate"}]}</script><link rel="alternate" type="application/atom+xml" title="Changes · Space Object Vocabulary" href="../feed.xml">
+<link rel="alternate" type="text/turtle" href="SpaceDebris.ttl">
+<link rel="alternate" type="application/ld+json" href="SpaceDebris.jsonld">
+<link rel="alternate" type="application/json" href="SpaceDebris.json">
+<link rel="alternate" type="text/markdown" href="SpaceDebris.md">
+</head>
+<body class="site has-side" data-root="../" data-v="5e263567d5">
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="../index.html">Space Object Vocabulary</a>    <nav class="site-switch" aria-label="Vocabulary or data"><a href="../index.html" aria-current="true">Vocabulary</a><a href="https://mluttikh.github.io/space-object-mart/" title="Space object mart">Data</a></nav><nav class="site-nav" aria-label="Sections">
+      <ul class="nav-list">
+        <li><a href="../terms.html">Terms</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-modules">
+          <summary aria-current="page">Modules</summary>
+          <ul class="nav-menu-list">
+<li><a href="../m/objects.html" aria-current="page">Objects</a></li><li><a href="../m/launches.html">Launches</a></li><li><a href="../m/events.html">Events and phases</a></li><li><a href="../m/orbits.html">Orbits</a></li><li><a href="../m/parties.html">Organizations</a></li><li><a href="../m/catalogues.html">Catalogues</a></li>            <li class="nav-all"><a href="../index.html#modules">All 6 modules, with their progress</a></li>
+          </ul>
+        </details></li>        <li><a href="../recent.html">Changes</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-explore">
+          <summary>Explore</summary>
+          <ul class="nav-menu-list">
+            <li class="js-only"><a href="../map.html">Map</a></li>            <li><a href="../sources.html">Sources</a></li>            <li><a href="../data/index.html">Data sources</a></li>          </ul>
+        </details></li>      </ul>
+      <details class="nav-menu nav-more js-only" hidden>
+        <summary>More</summary>
+        <ul class="nav-menu-list nav-more-list"></ul>
+      </details>
+    </nav>
+    <div class="search js-only">
+      <input id="q" type="search" placeholder="Search terms and tables" autocomplete="off" aria-label="Search terms and tables"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results"        data-propose="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=new-term.yml" data-ask="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=term-comment.yml">
+      <div class="search-pop" hidden>
+        <div class="search-facets" hidden>
+          <select id="q-module" aria-label="Only in module"></select>
+          <select id="q-status" aria-label="Only with status"></select>
+        </div>
+        <ol id="results" class="results" role="listbox" aria-label="Search results"></ol>
+      </div>
+    </div>
+    <button type="button" class="theme-toggle js-only" data-theme-now="" hidden><span data-for=""><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</span><span data-for="light"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</span><span data-for="dark"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</span></button>
+  </div>
+</header>
+<main class="wrap with-side">
+<nav class="side-tree js-only" aria-label="Classes in Objects" data-module="objects" data-kind="classes" data-current="o/SpaceDebris.html">
+  <p class="side-tree-head"><a href="../m/objects.html">Objects</a> <span class="muted small">classes</span></p>
+</nav>
+<div class="main-col">
+<div class="concept">
+  <div>
+  <article class="entity entity-class" data-key="https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris"><nav class="crumbs" aria-label="Where it sits"><div><a href="../index.html">Home</a> › <a href="../m/objects.html#classes">Objects</a> › <a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a></div></nav>
+<nav class="views" aria-label="Space debris: the views of this word"><a href="../c/space-debris.html">The term</a><a href="../o/SpaceDebris.html" aria-current="page">The class</a></nav>
+<div class="card-top"><div class="card-lead">
+<p class="kind"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>Class<span class="kind-means">: the things themselves, and what is true of every one of them</span> <a class="explain" data-word="Class" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#class" title="What this means" aria-label="Class: what this means">?</a></p>
+<h1 lang="en">Space debris <span class="badge s-draft"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.1 2.182a10 10 0 0 1 3.8 0"/><path d="M13.9 21.818a10 10 0 0 1-3.8 0"/><path d="M17.609 3.721a10 10 0 0 1 2.69 2.7"/><path d="M2.182 13.9a10 10 0 0 1 0-3.8"/><path d="M20.279 17.609a10 10 0 0 1-2.7 2.69"/><path d="M21.818 10.1a10 10 0 0 1 0 3.8"/><path d="M3.721 6.391a10 10 0 0 1 2.7-2.69"/><path d="M6.391 20.279a10 10 0 0 1-2.69-2.7"/></svg>Draft</span></h1>
+<p class="ident"><code>spaceo:SpaceDebris</code> <button type="button" class="copy js-only" data-copy="https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris" title="Copy the full identifier" aria-label="Copy the full identifier">Copy</button></p>
+<p class="definition" lang="en">A <a class="mention" href="../o/SpaceObject.html">space object</a> that has no use any more, or never had one.</p>
+<p class="shared muted small">The term and the class share this definition.</p>
+<p class="fb-jump">Is this right? <a href="#fb-title">Ask or comment</a> · <a href="#fb-title">Suggest a change</a></p>
+<section class="summary" aria-label="In short"><ul><li class="aspect-is">Every <strong>Space debris</strong> is a <a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a>.</li><li class="aspect-is">Anything that is <a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a> and (<a href="../o/Fragment.html" title="A piece of a space object that broke up.">Fragment</a> or <a href="../o/Component.html" title="A part of a spacecraft or rocket that came loose in one piece, and is followed as an object of its own.">Component</a> or <a href="../o/RocketStage.html" title="A part of a rocket with its own engines, which is dropped when its work is done.">Rocket stage</a> or (<a href="../o/stoppedWorkingAt.html" title="The moment at which a spacecraft stopped doing the work that it was made for.">stopped working at</a>: at least one <a href="../o/EndOfOperation.html" title="The moment at which a spacecraft stops doing the work that it was made for.">End of operation</a>)) is a <strong>Space debris</strong>, and the other way round.</li><li class="aspect-has">Every <strong>Space debris</strong> <a href="../o/broughtToSpaceBy.html" title="The launch that really brought a space object to space. What comes from another object in space was brought by the launch of that one.">brought to space by</a>: at least one <a href="../o/Launch.html" title="The act of sending a rocket on its way to space.">Launch</a> (as every <a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a>).</li></ul></section>
+</div>
+<aside class="facts-box" aria-label="About this class"><dl><dt>Module</dt><dd><a href="../m/objects.html#classes">Objects</a></dd><dt>Steward</dt><dd><a href="https://github.com/mluttikh" rel="noopener">@mluttikh</a></dd><dt>Changed</dt><dd>28 December 2026</dd><dt>Standard</dt><dd>OWL class</dd></dl><div class="facts-actions"><p><a href="#ask">Ask a question</a></p><details class="page-actions"><summary>Use this page</summary><div class="pa-menu"><button type="button" class="pa-item js-only" data-copy-url="SpaceDebris.md">Copy as Markdown<span class="pa-hint">As text, for a document or a chat</span></button><button type="button" class="pa-item js-only" data-copy="https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris">Copy the identifier<span class="pa-hint">https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris</span></button><p class="pa-row"><span class="pa-label">As data</span> <a href="SpaceDebris.md">Markdown</a> · <a href="SpaceDebris.ttl">Turtle</a> · <a href="SpaceDebris.jsonld">JSON-LD</a> · <a href="SpaceDebris.json">JSON</a></p><p class="pa-row"><span class="pa-label">On GitHub</span> <a href="https://github.com/mluttikh/space-object-vocabulary/blob/main/vocab/objects/_ontology/SpaceDebris.ttl" rel="noopener">The file</a> · <a href="https://github.com/mluttikh/space-object-vocabulary/commits/main/vocab/objects/_ontology/SpaceDebris.ttl" rel="noopener">Its history</a> · <a href="https://github.com/mluttikh/space-object-vocabulary/edit/main/vocab/objects/_ontology/SpaceDebris.ttl" rel="noopener">Edit it</a></p></div></details></div></aside>
+</div>
+<div class="part part-use">
+<h2>Connections</h2><figure class="graph-wrap lens-wrap"><style>@container lens (width < 322px) { #lens-fit > .lens-across { display: none; } #lens-fit > .lens-down { display: block; } }</style><div class="lens-fit" id="lens-fit"><div class="lens-scroll lens-across"><svg class="lens" style="min-width:322px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 367 281" width="367" height="281" aria-hidden="true" data-focus="https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris"><defs><marker id="lens-to" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" class="lens-head"/></marker></defs><path d="M77,214 C77,185 77,185 77,156" class="lens-e lens-subclass"/><path d="M142,231 C162,231 162,232 182,232 H233" class="lens-e lens-term" marker-end="url(#lens-to)"/><path d="M77,122 C77,93 77,93 77,64" class="lens-e lens-subclass"/><text x="224" y="227" class="lens-el" text-anchor="end">models</text><a href="../o/SpaceDebris.html" tabindex="-1"><g class="lens-n lens-class lens-focus lens-s-draft" transform="translate(12,214)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris"><title>Space debris (class), draft</title><rect x="0" y="0" width="130" height="34" rx="17"/><circle class="lens-mark" cx="20" cy="17" r="4"/><text x="29" y="17" dominant-baseline="central" class="lens-name">Space debris</text></g></a><a href="../o/SpaceObject.html" tabindex="-1"><g class="lens-n lens-class lens-s-draft" transform="translate(16,122)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"><title>Space object (class), draft</title><rect x="0" y="0" width="122" height="34" rx="17"/><circle class="lens-mark" cx="19" cy="17" r="4"/><text x="28" y="17" dominant-baseline="central" class="lens-name">Space object</text></g></a><g class="lens-n lens-external" transform="translate(17,30)" data-key="http://purl.obolibrary.org/obo/BFO_0000040"><title>material entity (external class)</title><rect x="0" y="0" width="120" height="34" rx="17"/><text x="60" y="17" text-anchor="middle" dominant-baseline="central" class="lens-name">material entity</text></g><a href="../c/space-debris.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(233,215)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/space-debris"><title>Space debris (term), draft</title><rect x="0" y="0" width="122" height="34" rx="7"/><circle class="lens-mark" cx="19" cy="17" r="4"/><text x="28" y="17" dominant-baseline="central" class="lens-name">Space debris</text></g></a></svg></div><div class="lens-scroll lens-down"><svg class="lens" style="min-width:163px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 223" width="186" height="223" aria-hidden="true" data-focus="https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris"><defs><marker id="lens-column-to" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" class="lens-head"/></marker></defs><path d="M30,150 V194" class="lens-e"/><path d="M30,46 v18" class="lens-e lens-broader"/><path d="M30,98 v18" class="lens-e lens-broader"/><path d="M30,194 H52" class="lens-e lens-term" marker-end="url(#lens-column-to)"/><text x="52" y="172" class="lens-el">models</text><g class="lens-n lens-external" transform="translate(12,12)" data-key="http://purl.obolibrary.org/obo/BFO_0000040"><title>material entity (external class)</title><rect x="0" y="0" width="120" height="34" rx="17"/><text x="60" y="17" text-anchor="middle" dominant-baseline="central" class="lens-name">material entity</text></g><a href="../o/SpaceObject.html" tabindex="-1"><g class="lens-n lens-class lens-s-draft" transform="translate(12,64)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"><title>Space object (class), draft</title><rect x="0" y="0" width="122" height="34" rx="17"/><circle class="lens-mark" cx="19" cy="17" r="4"/><text x="28" y="17" dominant-baseline="central" class="lens-name">Space object</text></g></a><a href="../o/SpaceDebris.html" tabindex="-1"><g class="lens-n lens-class lens-focus lens-s-draft" transform="translate(12,116)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris"><title>Space debris (class), draft</title><rect x="0" y="0" width="130" height="34" rx="17"/><circle class="lens-mark" cx="20" cy="17" r="4"/><text x="29" y="17" dominant-baseline="central" class="lens-name">Space debris</text></g></a><a href="../c/space-debris.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(52,177)" data-key="https://mluttikh.github.io/space-object-vocabulary/def/space-debris"><title>Space debris (term), draft</title><rect x="0" y="0" width="122" height="34" rx="7"/><circle class="lens-mark" cx="19" cy="17" r="4"/><text x="28" y="17" dominant-baseline="central" class="lens-name">Space debris</text></g></a></svg></div></div><figcaption><p class="lens-draft-key small"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><circle class="lens-mark" cx="6" cy="6" r="4"/></svg> draft</p><details class="lens-words"><summary>The picture in words</summary><ul class="lens-list"><li><a href="../o/SpaceDebris.html">Space debris</a> is a kind of <a href="../o/SpaceObject.html">Space object</a></li><li><a href="../o/SpaceDebris.html">Space debris</a> models the term <a href="../c/space-debris.html">Space debris</a></li><li><a href="../o/SpaceObject.html">Space object</a> is a kind of material entity</li><li>Draft: <a href="../o/SpaceDebris.html">Space debris</a>, <a href="../o/SpaceObject.html">Space object</a>, <a href="../c/space-debris.html">Space debris</a></li></ul></details></figcaption></figure>
+<h2>Place in the ontology</h2><div class="grid3"><div><h3>Is a kind of <a class="explain" data-word="Subclass of" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#subclass-of" title="What this means" aria-label="Subclass of: what this means">?</a></h3><ul class="refs"><li><a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a></li></ul></div><div><h3>Kinds of Space debris</h3><p class="muted">None</p></div><div><h3>Never also <a class="explain" data-word="Disjoint with" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#disjoint-with" title="What this means" aria-label="Disjoint with: what this means">?</a></h3><p class="muted">None</p></div></div><details><summary>All the way up</summary><p class="small"><a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a> → <a href="http://purl.obolibrary.org/obo/BFO_0000040" rel="noopener" title="(Elucidation) A material entity is an independent continuant has some portion of matter as continuant part">material entity</a> → <a href="http://purl.obolibrary.org/obo/BFO_0000004" rel="noopener" title="b is an independent continuant =Def b is a continuant &amp; there is no c such that b specifically depends on c or b generically depends on c">independent continuant</a> → <a href="http://purl.obolibrary.org/obo/BFO_0000002" rel="noopener" title="(Elucidation) A continuant is an entity that persists, endures, or continues to exist through time while maintaining its identity">continuant</a> → <a href="http://purl.obolibrary.org/obo/BFO_0000001" rel="noopener" title="(Elucidation) An entity is anything that exists or has existed or will exist">entity</a></p><p class="muted small">Each is a kind of the next. Built on Basic Formal Ontology 2020 and Common Core Ontologies 2.2.</p></details>
+<h2>Rules <a class="explain" data-word="Rules" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#rules" title="What this means" aria-label="Rules: what this means">?</a></h2><p class="muted small">Every Space debris …</p><ul class="rules"><li>is the same as <a class="explain" data-word="Full definition" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#full-definition" title="What this means" aria-label="Full definition: what this means">?</a>: <a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a> and (<a href="../o/Fragment.html" title="A piece of a space object that broke up.">Fragment</a> or <a href="../o/Component.html" title="A part of a spacecraft or rocket that came loose in one piece, and is followed as an object of its own.">Component</a> or <a href="../o/RocketStage.html" title="A part of a rocket with its own engines, which is dropped when its work is done.">Rocket stage</a> or (<a href="../o/stoppedWorkingAt.html" title="The moment at which a spacecraft stopped doing the work that it was made for.">stopped working at</a>: at least one <a href="../o/EndOfOperation.html" title="The moment at which a spacecraft stops doing the work that it was made for.">End of operation</a>))</li></ul>
+<h3 class="from">Rules from <a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a></h3><ul class="rules"><li><a href="../o/broughtToSpaceBy.html" title="The launch that really brought a space object to space. What comes from another object in space was brought by the launch of that one.">brought to space by</a>: at least one <a href="../o/Launch.html" title="The act of sending a rocket on its way to space.">Launch</a></li></ul>
+<details class="formal"><summary>Formal notation</summary><p class="muted small">Manchester syntax, as in Protégé.</p><div class="copy-box"><pre class="source" tabindex="0"><code>Class: spaceo:SpaceDebris
+  EquivalentTo:
+    spaceo:SpaceObject and (spaceo:Fragment or spaceo:Component or spaceo:RocketStage or (spaceo:stoppedWorkingAt some spaceo:EndOfOperation))
+  SubClassOf:
+    spaceo:SpaceObject</code></pre><button type="button" class="copy-icon js-only" title="Copy the notation" aria-label="Copy the notation"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></button><span class="copy-said" role="status"></span></div></details>
+<h2>Properties</h2>
+<h3 class="from">Properties from <a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a></h3><table class="props"><thead><tr><th>Property</th><th>Value</th></tr></thead><tbody><tr><td><a href="../o/broughtToSpaceBy.html" title="The launch that really brought a space object to space. What comes from another object in space was brought by the launch of that one.">brought to space by</a></td><td><a href="../o/Launch.html" title="The act of sending a rocket on its way to space.">Launch</a></td></tr><tr><td><a href="../o/cameFrom.html" title="The space object that another one came loose from, or broke off from.">came from</a></td><td><a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a></td></tr><tr><td><a href="../o/hasPhase.html" title="A phase that a space object was or is in.">has phase</a></td><td><a href="../o/Phase.html" title="A period in which a space object stays in the same state, such as in free flight or docked.">Phase</a></td></tr><tr><td><a href="../o/ownedBy.html" title="An organization that a space object belongs to or belonged to.">owned by</a></td><td><a href="../o/Organization.html" title="A group of people that works together under one name, such as a company, an agency or an army unit.">Organization</a></td></tr><tr><td><a href="../o/partOf.html" title="The larger space object that a space object is built into, such as a station for a module.">part of</a></td><td><a href="../o/SpaceObject.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a></td></tr><tr><td><a href="../o/payloadOf.html" title="The launch that was meant to bring a space object to space.">payload of</a></td><td><a href="../o/Launch.html" title="The act of sending a rocket on its way to space.">Launch</a></td></tr></tbody></table>
+<h3 class="from">Properties from <a href="http://purl.obolibrary.org/obo/BFO_0000040" rel="noopener" title="(Elucidation) A material entity is an independent continuant has some portion of matter as continuant part">material entity</a></h3><table class="props"><thead><tr><th>Property</th><th>Value</th></tr></thead><tbody><tr><td><a href="../o/knownAs.html" title="A name that an organization or a launch site has, or had.">known as</a></td><td>text</td></tr></tbody></table>
+
+<p class="ask muted small" id="ask"><span class="label">Ask about this class</span> <a href="https://github.com/mluttikh" rel="noopener">@mluttikh</a> (steward of Objects)</p>
+</div>
+<div class="part part-ref"><p class="part-head">Reference</p>
+<details class="ref-fold history"><summary><h2>History</h2> <span class="muted small">last changed 28 December 2026</span></summary><ol class="history"><li><span class="muted small">28 December 2026</span> 36 relations, rules and three full definitions, and an answer to all ten questions on an example with real cases <span class="muted small">· mluttikh</span></li><li><span class="muted small">28 December 2026</span> 31 classes, each with its place in BFO or the Common Core Ontologies, and 24 test sentences <span class="muted small">· mluttikh</span></li></ol><p class="muted small">Contributors: mluttikh. <a href="https://github.com/mluttikh/space-object-vocabulary/commits/main/vocab/objects/_ontology/SpaceDebris.ttl">All changes</a></p></details>
+<details class="expert"><summary>Technical details</summary><p><span class="label">Identifier</span> <code class="iri">https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris</code> <button type="button" class="copy js-only" data-copy="https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris">Copy</button></p><p><span class="label">Short form</span> <code>spaceo:SpaceDebris</code> · <span class="label">File</span> <code>vocab/objects/_ontology/SpaceDebris.ttl</code></p><div class="copy-box"><pre class="source" tabindex="0"><code>@prefix adms: &lt;http://www.w3.org/ns/adms#&gt; .
+@prefix admsstatus: &lt;http://purl.org/adms/status/&gt; .
+@prefix dcterms: &lt;http://purl.org/dc/terms/&gt; .
+@prefix owl: &lt;http://www.w3.org/2002/07/owl#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix skos: &lt;http://www.w3.org/2004/02/skos/core#&gt; .
+@prefix space: &lt;https://mluttikh.github.io/space-object-vocabulary/def/&gt; .
+@prefix spaceo: &lt;https://mluttikh.github.io/space-object-vocabulary/def/ontology/&gt; .
+
+spaceo:SpaceDebris
+    a owl:Class ;
+    rdfs:label &quot;Space debris&quot;@en ;
+    skos:definition &quot;A space object that has no use any more, or never had one.&quot;@en ;
+    rdfs:subClassOf spaceo:SpaceObject ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject space:space-debris ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            spaceo:SpaceObject
+            [
+                a owl:Class ;
+                owl:unionOf (
+                    spaceo:Fragment
+                    spaceo:Component
+                    spaceo:RocketStage
+                    [
+                        a owl:Restriction ;
+                        owl:onProperty spaceo:stoppedWorkingAt ;
+                        owl:someValuesFrom spaceo:EndOfOperation
+                    ]
+                )
+            ]
+        )
+    ] ;
+    rdfs:isDefinedBy space:objects .
+</code></pre><button type="button" class="copy-icon js-only" title="Copy the file" aria-label="Copy the file"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></button><span class="copy-said" role="status"></span></div></details>
+</div></article>
+  </div>  <aside class="feedback" aria-labelledby="fb-title">
+<h2 id="fb-title">Is this right?</h2>    <p>Your input goes straight to the people who maintain this class (@mluttikh).</p>
+    <div class="fb-buttons">
+<a class="btn primary" href="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=term-comment.yml&amp;title=%5Bcomment%5D+Space+debris&amp;concept=Space+debris+%28https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fdef%2Fontology%2FSpaceDebris%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fo%2FSpaceDebris.html&amp;version=1f82f04&amp;current=A+space+object+that+has+no+use+any+more%2C+or+never+had+one." target="_blank" rel="noopener">Ask or comment</a><a class="btn" href="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=suggest-change.yml&amp;title=%5Bchange%5D+Space+debris&amp;concept=Space+debris+%28https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fdef%2Fontology%2FSpaceDebris%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fspace-object-vocabulary%2Fo%2FSpaceDebris.html&amp;version=1f82f04&amp;current=A+space+object+that+has+no+use+any+more%2C+or+never+had+one." target="_blank" rel="noopener">Suggest a change</a>    <p class="muted small">Opens a short form on GitHub with this class already filled in. <a href="../feedback.html">How this works</a></p>
+    </div>
+<p class="muted small edit-link">Maintainer? <a href="../edit/#class=SpaceDebris">Edit this class</a></p>  </aside></div>
+</div></main>
+<footer class="wrap foot">
+  <span>Space Object Vocabulary · version 0.1.0 · this page: 1f82f04, changed 28 December 2026<br>License: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · Made from <a href="https://planet4589.org/space/gcat">GCAT (J. McDowell)</a></span>
+  <div class="theme-switch js-only" role="group" aria-label="Theme">
+    <button type="button" data-theme-choice="" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</button><button type="button" data-theme-choice="light" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</button><button type="button" data-theme-choice="dark" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</button>
+  </div>
+  <span><a href="../feedback.html">How to give feedback</a> · <a href="../picker.html">Use these terms in your forms</a> · made with termloom 0.25.1</span>
+</footer>
+</body>
+</html>

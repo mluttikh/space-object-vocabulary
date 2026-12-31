@@ -1,0 +1,95 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inOrbit",
+ "page": "o/inOrbit.html",
+ "name": "in orbit",
+ "kind": "object",
+ "id": "inOrbit",
+ "path": "vocab/events/_ontology/inOrbit.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "in orbit"
+ },
+ "definitions": {
+  "en": "The orbit that the space object follows during the phase."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Orbit"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Orbit",
+  "forward": {
+   "min": 0,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Phase links to at most one Orbit; each Orbit is linked from any number of Phases.",
+  "short": "at most one Orbit per Phase; any number of Phases per Orbit",
+  "toWords": "at most one Orbit"
+ },
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "in orbit links Phase to Orbit."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Phase links to at most one Orbit; each Orbit is linked from any number of Phases (many-to-one)."
+  }
+ ]
+}

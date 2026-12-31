@@ -1,0 +1,74 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/apogee",
+ "page": "c/apogee.html",
+ "name": "Apogee",
+ "kind": "term",
+ "id": "apogee",
+ "path": "vocab/orbits/apogee.ttl",
+ "module": {
+  "id": "orbits",
+  "title": "Orbits"
+ },
+ "labels": {
+  "en": "Apogee"
+ },
+ "definitions": {
+  "en": "The height of the highest point of an orbit around the Earth, above its surface."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "35,786 km for a geosynchronous orbit that is a circle"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "The word also names the point itself. Here it is always the height."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Orbits"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Apogee is a top term of Orbits."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Orbit."
+  }
+ ]
+}

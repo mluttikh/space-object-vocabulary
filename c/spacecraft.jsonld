@@ -1,0 +1,52 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:spacecraft",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Spacecraft",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "space craft",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A space object that was made to do its work in space.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "A rocket stage is not a spacecraft: its work is to bring something else to space.",
+    "@language": "en"
+   },
+   "skos:example": [
+    {
+     "@value": "A weather satellite",
+     "@language": "en"
+    },
+    {
+     "@value": "a space probe",
+     "@language": "en"
+    }
+   ],
+   "skos:broader": {
+    "@id": "space:space-object"
+   },
+   "skos:related": {
+    "@id": "space:payload"
+   },
+   "skos:inScheme": {
+    "@id": "space:objects"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

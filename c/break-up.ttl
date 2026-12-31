@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:break-up
+    a skos:Concept ;
+    skos:prefLabel "Break-up"@en ;
+    skos:altLabel "Fragmentation event"@en ;
+    skos:hiddenLabel "breakup"@en,
+        "explosion"@en ;
+    skos:definition "The event in which a space object falls apart in space, and leaves fragments."@en ;
+    skos:scopeNote "The cause can be an explosion, a collision or a test of a weapon. An object that burns up on its way down is a re-entry."@en ;
+    skos:example "A rocket stage that explodes because of fuel left in its tank"@en ;
+    skos:related space:collision,
+        space:fragment,
+        space:separation ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .

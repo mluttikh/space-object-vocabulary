@@ -1,0 +1,74 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/knownAs",
+ "page": "o/knownAs.html",
+ "name": "known as",
+ "kind": "datatype",
+ "id": "knownAs",
+ "path": "vocab/parties/_ontology/knownAs.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Organizations"
+ },
+ "labels": {
+  "en": "known as"
+ },
+ "definitions": {
+  "en": "A name that an organization or a launch site has, or had."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "http://purl.obolibrary.org/obo/BFO_0000040"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": null,
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Organizations"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "known as gives material entity a value: text."
+  }
+ ]
+}

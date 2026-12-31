@@ -1,0 +1,39 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:medium-earth-orbit",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Medium Earth orbit",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "MEO",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The orbit type of nearly round paths between low Earth orbit and geosynchronous orbit.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "Satellites for navigation, at about 20,000 kilometres",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "space:orbit-type"
+   },
+   "skos:inScheme": {
+    "@id": "space:orbits"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

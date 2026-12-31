@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:catalogue-entry",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Catalogue entry",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Catalog entry",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A record in a catalogue that describes one space object during one flight.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "The entry is information, the object is a thing. An object that flew twice has two entries, so the number of entries is not the number of objects.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "The line about Sputnik 1",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:catalogue"
+    },
+    {
+     "@id": "space:catalogue-number"
+    },
+    {
+     "@id": "space:reflight"
+    },
+    {
+     "@id": "space:space-object"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:catalogues"
+   },
+   "skos:inScheme": {
+    "@id": "space:catalogues"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

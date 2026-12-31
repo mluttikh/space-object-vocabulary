@@ -1,0 +1,50 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:orbit-type",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Orbit type",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Orbital regime",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "orbit class",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A kind of orbit, by its height, its shape and the time that it takes to go round.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "The limits between the types are agreements, and other catalogues choose other ones.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "Low Earth orbit",
+    "@language": "en"
+   },
+   "skos:related": {
+    "@id": "space:orbit"
+   },
+   "skos:topConceptOf": {
+    "@id": "space:orbits"
+   },
+   "skos:inScheme": {
+    "@id": "space:orbits"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+TermloomShard("n/ow",[[1,"owns"],[3,"Owner"],[22,"owned by"],[50,"Phase owner","mart.fct_phase_owner","belongs to"],[73,"Change of owner","Transfer of ownership",null,"sale"],[129,"mart.fct_phase_owner.owner_key","owner_key"],[135,"mart.fct_phase_owner.phase_code","phase_code","dcterms:identifier"]]);

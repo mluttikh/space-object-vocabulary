@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:success-share
+    a skos:Concept ;
+    skos:prefLabel "Success share"@en ;
+    skos:altLabel "success fraction"@en ;
+    skos:definition "How much of what a launch had to do succeeded, as a number from 0 to 1."@en ;
+    skos:scopeNote "It is a judgement of the catalogue. A launch can count as a failure and still have a share above 0, for example when a satellite ends up in an orbit that is too low."@en ;
+    skos:example "0.4 for a launch that reached an orbit, but not the one that was meant"@en ;
+    skos:related space:launch-outcome ;
+    skos:topConceptOf space:launches ;
+    skos:inScheme space:launches ;
+    adms:status admsstatus:UnderDevelopment .

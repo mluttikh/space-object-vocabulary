@@ -1,0 +1,42 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:inclination",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Inclination",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The angle between the plane of an orbit and the plane of the equator.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Above 90 degrees the object goes around against the rotation of the Earth.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "51.6 degrees for the International Space Station",
+    "@language": "en"
+   },
+   "skos:related": {
+    "@id": "space:orbit"
+   },
+   "skos:topConceptOf": {
+    "@id": "space:orbits"
+   },
+   "skos:inScheme": {
+    "@id": "space:orbits"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

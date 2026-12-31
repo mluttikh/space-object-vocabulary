@@ -1,0 +1,15 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:low-earth-orbit
+    a skos:Concept ;
+    skos:prefLabel "Low Earth orbit"@en ;
+    skos:hiddenLabel "LEO"@en ;
+    skos:definition "The orbit type of paths less than 2,000 kilometres above the Earth."@en ;
+    skos:scopeNote "Some catalogues take a time of two hours for one round as the limit."@en ;
+    skos:example "A space station at 400 kilometres"@en ;
+    skos:broader space:orbit-type ;
+    skos:inScheme space:orbits ;
+    adms:status admsstatus:UnderDevelopment .

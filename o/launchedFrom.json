@@ -1,0 +1,101 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedFrom",
+ "page": "o/launchedFrom.html",
+ "name": "launched from",
+ "kind": "object",
+ "id": "launchedFrom",
+ "path": "vocab/launches/_ontology/launchedFrom.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "launched from"
+ },
+ "definitions": {
+  "en": "The site that a launch started from. A launch from a ship or an aircraft has none."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite"
+   }
+  ]
+ ],
+ "superproperties": [
+  "http://purl.obolibrary.org/obo/BFO_0000066"
+ ],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite",
+  "forward": {
+   "min": 0,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Launch links to at most one Launch site; each Launch site is linked from any number of Launches.",
+  "short": "at most one Launch site per Launch; any number of Launches per Launch site",
+  "toWords": "at most one Launch site"
+ },
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "launched from links Launch to Launch site."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of occurs in."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Launch links to at most one Launch site; each Launch site is linked from any number of Launches (many-to-one)."
+  }
+ ]
+}

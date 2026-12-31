@@ -1,0 +1,102 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOrbitType",
+ "page": "o/hasOrbitType.html",
+ "name": "has orbit type",
+ "kind": "object",
+ "id": "hasOrbitType",
+ "path": "vocab/orbits/_ontology/hasOrbitType.ttl",
+ "module": {
+  "id": "orbits",
+  "title": "Orbits"
+ },
+ "labels": {
+  "en": "has orbit type"
+ },
+ "definitions": {
+  "en": "The type that an orbit counts as."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Orbit"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Orbit",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType",
+  "forward": {
+   "min": 1,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Orbit links to exactly one Orbit type; each Orbit type is linked from any number of Orbits.",
+  "short": "exactly one Orbit type per Orbit; any number of Orbits per Orbit type",
+  "toWords": "exactly one Orbit type"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Orbit"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Orbits"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "has orbit type links Orbit to Orbit type."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Orbit links to exactly one Orbit type; each Orbit type is linked from any number of Orbits (many-to-one)."
+  }
+ ]
+}

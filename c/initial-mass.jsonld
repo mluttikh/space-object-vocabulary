@@ -1,0 +1,46 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:initial-mass",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Initial mass",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "launch mass",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The mass of a space object when its flight in space begins, with its fuel.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Without its fuel it is the dry mass. The initial mass doesn't count what is still attached to the object, such as an adapter.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "A satellite of 500 kg that carries 100 kg of fuel has an initial mass of 600 kg.",
+    "@language": "en"
+   },
+   "skos:related": {
+    "@id": "space:space-object"
+   },
+   "skos:topConceptOf": {
+    "@id": "space:objects"
+   },
+   "skos:inScheme": {
+    "@id": "space:objects"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

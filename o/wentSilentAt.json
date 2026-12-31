@@ -1,0 +1,95 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/wentSilentAt",
+ "page": "o/wentSilentAt.html",
+ "name": "went silent at",
+ "kind": "object",
+ "id": "wentSilentAt",
+ "path": "vocab/events/_ontology/wentSilentAt.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "went silent at"
+ },
+ "definitions": {
+  "en": "The moment after which a spacecraft doesn't send any signal again."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfTransmission"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfTransmission",
+  "forward": {
+   "min": 0,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Spacecraft links to at most one End of transmission; each End of transmission is linked from any number of Spacecrafts.",
+  "short": "at most one End of transmission per Spacecraft; any number of Spacecrafts per End of transmission",
+  "toWords": "at most one End of transmission"
+ },
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "went silent at links Spacecraft to End of transmission."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Spacecraft links to at most one End of transmission; each End of transmission is linked from any number of Spacecrafts (many-to-one)."
+  }
+ ]
+}

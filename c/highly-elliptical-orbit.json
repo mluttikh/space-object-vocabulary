@@ -1,0 +1,87 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit",
+ "page": "c/highly-elliptical-orbit.html",
+ "name": "Highly elliptical orbit",
+ "kind": "term",
+ "id": "highly-elliptical-orbit",
+ "path": "vocab/orbits/highly-elliptical-orbit.ttl",
+ "module": {
+  "id": "orbits",
+  "title": "Orbits"
+ },
+ "labels": {
+  "en": "Highly elliptical orbit"
+ },
+ "definitions": {
+  "en": "The orbit type of long, narrow paths that come close to the Earth on one side and go far away on the other."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A satellite that hangs above the far north for hours"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Paths that lead to a geosynchronous orbit are a type of their own: transfer orbit."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Orbits",
+  "Orbit type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Highly elliptical orbit is a kind of Orbit type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Transfer orbit."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Orbit type."
+  }
+ ]
+}

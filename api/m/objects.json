@@ -1,0 +1,275 @@
+{
+ "id": "objects",
+ "title": "Objects",
+ "page": "m/objects.html",
+ "terms": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/component",
+   "id": "component",
+   "name": "Component",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/component.html",
+   "json": "c/component.json",
+   "ttl": "c/component.ttl",
+   "jsonld": "c/component.jsonld",
+   "md": "c/component.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/fragment",
+   "id": "fragment",
+   "name": "Fragment",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/fragment.html",
+   "json": "c/fragment.json",
+   "ttl": "c/fragment.ttl",
+   "jsonld": "c/fragment.jsonld",
+   "md": "c/fragment.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/initial-mass",
+   "id": "initial-mass",
+   "name": "Initial mass",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/initial-mass.html",
+   "json": "c/initial-mass.json",
+   "ttl": "c/initial-mass.ttl",
+   "jsonld": "c/initial-mass.jsonld",
+   "md": "c/initial-mass.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/payload",
+   "id": "payload",
+   "name": "Payload",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/payload.html",
+   "json": "c/payload.json",
+   "ttl": "c/payload.ttl",
+   "jsonld": "c/payload.jsonld",
+   "md": "c/payload.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/rocket-stage",
+   "id": "rocket-stage",
+   "name": "Rocket stage",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/rocket-stage.html",
+   "json": "c/rocket-stage.json",
+   "ttl": "c/rocket-stage.ttl",
+   "jsonld": "c/rocket-stage.jsonld",
+   "md": "c/rocket-stage.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/satellite",
+   "id": "satellite",
+   "name": "Satellite",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/satellite.html",
+   "json": "c/satellite.json",
+   "ttl": "c/satellite.ttl",
+   "jsonld": "c/satellite.jsonld",
+   "md": "c/satellite.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/space-debris",
+   "id": "space-debris",
+   "name": "Space debris",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/space-debris.html",
+   "json": "c/space-debris.json",
+   "ttl": "c/space-debris.ttl",
+   "jsonld": "c/space-debris.jsonld",
+   "md": "c/space-debris.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/space-object",
+   "id": "space-object",
+   "name": "Space object",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/space-object.html",
+   "json": "c/space-object.json",
+   "ttl": "c/space-object.ttl",
+   "jsonld": "c/space-object.jsonld",
+   "md": "c/space-object.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/space-station",
+   "id": "space-station",
+   "name": "Space station",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/space-station.html",
+   "json": "c/space-station.json",
+   "ttl": "c/space-station.ttl",
+   "jsonld": "c/space-station.jsonld",
+   "md": "c/space-station.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/spacecraft",
+   "id": "spacecraft",
+   "name": "Spacecraft",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/spacecraft.html",
+   "json": "c/spacecraft.json",
+   "ttl": "c/spacecraft.ttl",
+   "jsonld": "c/spacecraft.jsonld",
+   "md": "c/spacecraft.md"
+  }
+ ],
+ "classes": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Component",
+   "id": "Component",
+   "name": "Component",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Component.html",
+   "json": "o/Component.json",
+   "ttl": "o/Component.ttl",
+   "jsonld": "o/Component.jsonld",
+   "md": "o/Component.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Fragment",
+   "id": "Fragment",
+   "name": "Fragment",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Fragment.html",
+   "json": "o/Fragment.json",
+   "ttl": "o/Fragment.ttl",
+   "jsonld": "o/Fragment.jsonld",
+   "md": "o/Fragment.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Payload",
+   "id": "Payload",
+   "name": "Payload",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Payload.html",
+   "json": "o/Payload.json",
+   "ttl": "o/Payload.ttl",
+   "jsonld": "o/Payload.jsonld",
+   "md": "o/Payload.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/RocketStage",
+   "id": "RocketStage",
+   "name": "Rocket stage",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/RocketStage.html",
+   "json": "o/RocketStage.json",
+   "ttl": "o/RocketStage.ttl",
+   "jsonld": "o/RocketStage.jsonld",
+   "md": "o/RocketStage.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Satellite",
+   "id": "Satellite",
+   "name": "Satellite",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Satellite.html",
+   "json": "o/Satellite.json",
+   "ttl": "o/Satellite.ttl",
+   "jsonld": "o/Satellite.jsonld",
+   "md": "o/Satellite.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris",
+   "id": "SpaceDebris",
+   "name": "Space debris",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/SpaceDebris.html",
+   "json": "o/SpaceDebris.json",
+   "ttl": "o/SpaceDebris.ttl",
+   "jsonld": "o/SpaceDebris.jsonld",
+   "md": "o/SpaceDebris.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+   "id": "SpaceObject",
+   "name": "Space object",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/SpaceObject.html",
+   "json": "o/SpaceObject.json",
+   "ttl": "o/SpaceObject.ttl",
+   "jsonld": "o/SpaceObject.jsonld",
+   "md": "o/SpaceObject.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceStation",
+   "id": "SpaceStation",
+   "name": "Space station",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/SpaceStation.html",
+   "json": "o/SpaceStation.json",
+   "ttl": "o/SpaceStation.ttl",
+   "jsonld": "o/SpaceStation.jsonld",
+   "md": "o/SpaceStation.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft",
+   "id": "Spacecraft",
+   "name": "Spacecraft",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Spacecraft.html",
+   "json": "o/Spacecraft.json",
+   "ttl": "o/Spacecraft.ttl",
+   "jsonld": "o/Spacecraft.jsonld",
+   "md": "o/Spacecraft.md"
+  }
+ ],
+ "properties": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom",
+   "id": "cameFrom",
+   "name": "came from",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/cameFrom.html",
+   "json": "o/cameFrom.json",
+   "ttl": "o/cameFrom.ttl",
+   "jsonld": "o/cameFrom.jsonld",
+   "md": "o/cameFrom.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/partOf",
+   "id": "partOf",
+   "name": "part of",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/partOf.html",
+   "json": "o/partOf.json",
+   "ttl": "o/partOf.ttl",
+   "jsonld": "o/partOf.jsonld",
+   "md": "o/partOf.md"
+  }
+ ],
+ "individuals": [],
+ "groups": [],
+ "questions": [
+  {
+   "question": "Which satellites are still in orbit, although they don't work any more?",
+   "phrasings": [
+    "How many dead satellites are up there?"
+   ],
+   "onboarding": true,
+   "answered": true
+  }
+ ]
+}

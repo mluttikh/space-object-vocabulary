@@ -1,0 +1,117 @@
+{
+ "title": "Space Object Vocabulary",
+ "description": "What the words mean in a catalogue of satellites, rocket stages and debris, and of the launches that brought them to space.",
+ "version": "0.1.0",
+ "license": {
+  "title": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "sources": [
+  {
+   "title": "GCAT (J. McDowell)",
+   "url": "https://planet4589.org/space/gcat"
+  }
+ ],
+ "site": "https://mluttikh.github.io/space-object-vocabulary/",
+ "modules": [
+  {
+   "id": "objects",
+   "title": "Objects",
+   "page": "m/objects.html",
+   "json": "api/m/objects.json",
+   "terms": 10,
+   "classes": 9,
+   "properties": 2,
+   "individuals": 0,
+   "groups": 0
+  },
+  {
+   "id": "launches",
+   "title": "Launches",
+   "page": "m/launches.html",
+   "json": "api/m/launches.json",
+   "terms": 11,
+   "classes": 7,
+   "properties": 8,
+   "individuals": 0,
+   "groups": 0
+  },
+  {
+   "id": "events",
+   "title": "Events and phases",
+   "page": "m/events.html",
+   "json": "api/m/events.json",
+   "terms": 10,
+   "classes": 9,
+   "properties": 15,
+   "individuals": 0,
+   "groups": 0
+  },
+  {
+   "id": "orbits",
+   "title": "Orbits",
+   "page": "m/orbits.html",
+   "json": "api/m/orbits.json",
+   "terms": 10,
+   "classes": 2,
+   "properties": 1,
+   "individuals": 0,
+   "groups": 0
+  },
+  {
+   "id": "parties",
+   "title": "Organizations",
+   "page": "m/parties.html",
+   "json": "api/m/parties.json",
+   "terms": 4,
+   "classes": 2,
+   "properties": 5,
+   "individuals": 0,
+   "groups": 0
+  },
+  {
+   "id": "catalogues",
+   "title": "Catalogues",
+   "page": "m/catalogues.html",
+   "json": "api/m/catalogues.json",
+   "terms": 6,
+   "classes": 2,
+   "properties": 5,
+   "individuals": 0,
+   "groups": 0
+  }
+ ],
+ "groups": "api/groups.json",
+ "downloads": [
+  "downloads/space.ttl",
+  "downloads/space.jsonld",
+  "downloads/space-shapes.ttl",
+  "downloads/space.csv",
+  "downloads/space-with-import.ttl",
+  "downloads/space-without-foundation.ttl"
+ ],
+ "llms": "llms.txt",
+ "digest": "api/digest.json",
+ "readiness": "api/readiness.json",
+ "packs": [
+  "packs/objects.json",
+  "packs/launches.json",
+  "packs/events.json",
+  "packs/orbits.json",
+  "packs/parties.json",
+  "packs/catalogues.json"
+ ],
+ "picker": {
+  "script": "assets/picker.js",
+  "page": "picker.html",
+  "modules": {
+   "objects": "api/picker/objects.json",
+   "launches": "api/picker/launches.json",
+   "events": "api/picker/events.json",
+   "orbits": "api/picker/orbits.json",
+   "parties": "api/picker/parties.json",
+   "catalogues": "api/picker/catalogues.json"
+  }
+ },
+ "data": "api/data.json"
+}

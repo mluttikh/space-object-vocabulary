@@ -1,0 +1,114 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFromBreakUp",
+ "page": "o/cameFromBreakUp.html",
+ "name": "came from break-up",
+ "kind": "object",
+ "id": "cameFromBreakUp",
+ "path": "vocab/events/_ontology/cameFromBreakUp.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "came from break-up"
+ },
+ "definitions": {
+  "en": "The break-up that a fragment came from."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Fragment"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp"
+   }
+  ]
+ ],
+ "superproperties": [
+  "https://www.commoncoreontologies.org/ont00001816"
+ ],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Fragment",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp",
+  "forward": {
+   "min": 1,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Fragment links to exactly one Break-up; each Break-up is linked from any number of Fragments.",
+  "short": "exactly one Break-up per Fragment; any number of Fragments per Break-up",
+  "toWords": "exactly one Break-up"
+ },
+ "usedBy": [
+  {
+   "how": "Mentioned by",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom"
+   ]
+  },
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Fragment"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "came from break-up links Fragment to Break-up."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of is output of."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Fragment links to exactly one Break-up; each Break-up is linked from any number of Fragments (many-to-one)."
+  }
+ ]
+}

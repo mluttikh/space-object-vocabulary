@@ -1,0 +1,150 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cco": "https://www.commoncoreontologies.org/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:CatalogueEntry",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Catalogue entry",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A record in a catalogue that describes one space object during one flight.",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": [
+    {
+     "@id": "cco:ont00000853"
+    },
+    {
+     "@id": "_:b0"
+    },
+    {
+     "@id": "_:b1"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "space:catalogue-entry"
+   },
+   "owl:hasKey": {
+    "@id": "_:b2"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:catalogues"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "@type": "owl:Restriction",
+   "owl:onClass": {
+    "@id": "spaceo:Catalogue"
+   },
+   "owl:onProperty": {
+    "@id": "spaceo:inCatalogue"
+   },
+   "owl:qualifiedCardinality": {
+    "@value": "1",
+    "@type": "xsd:nonNegativeInteger"
+   }
+  },
+  {
+   "@id": "_:b1",
+   "@type": "owl:Restriction",
+   "owl:onClass": {
+    "@id": "spaceo:SpaceObject"
+   },
+   "owl:onProperty": {
+    "@id": "spaceo:describesObject"
+   },
+   "owl:qualifiedCardinality": {
+    "@value": "1",
+    "@type": "xsd:nonNegativeInteger"
+   }
+  },
+  {
+   "@id": "_:b2",
+   "rdf:first": {
+    "@id": "spaceo:inCatalogue"
+   },
+   "rdf:rest": {
+    "@id": "_:b3"
+   }
+  },
+  {
+   "@id": "_:b3",
+   "rdf:first": {
+    "@id": "spaceo:catalogueNumber"
+   },
+   "rdf:rest": {
+    "@id": "rdf:nil"
+   }
+  },
+  {
+   "@id": "cco:ont00000853",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Descriptive Information Content Entity",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "cco:ont00000958"
+   }
+  },
+  {
+   "@id": "cco:ont00000958",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Information Content Entity",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000031"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000031",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "generically dependent continuant",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000002"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000002",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "continuant",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000001"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000001",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "entity",
+    "@language": "en"
+   }
+  }
+ ]
+}

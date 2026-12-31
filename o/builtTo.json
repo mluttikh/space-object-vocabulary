@@ -1,0 +1,108 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/builtTo",
+ "page": "o/builtTo.html",
+ "name": "built to",
+ "kind": "object",
+ "id": "builtTo",
+ "path": "vocab/launches/_ontology/builtTo.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "built to"
+ },
+ "definitions": {
+  "en": "The design that a launch vehicle was built to."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType"
+   }
+  ]
+ ],
+ "superproperties": [
+  "https://www.commoncoreontologies.org/ont00001920"
+ ],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType",
+  "forward": {
+   "min": 1,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Launch vehicle links to exactly one Launch vehicle type; each Launch vehicle type is linked from any number of Launch vehicles.",
+  "short": "exactly one Launch vehicle type per Launch vehicle; any number of Launch vehicles per Launch vehicle type",
+  "toWords": "exactly one Launch vehicle type"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "built to links Launch vehicle to Launch vehicle type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of prescribed by."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Launch vehicle links to exactly one Launch vehicle type; each Launch vehicle type is linked from any number of Launch vehicles (many-to-one)."
+  }
+ ]
+}

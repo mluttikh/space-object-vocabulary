@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:end-of-transmission
+    a skos:Concept ;
+    skos:prefLabel "End of transmission"@en ;
+    skos:definition "The moment after which a spacecraft doesn't send any signal again."@en ;
+    skos:scopeNote "A spacecraft is dead from this moment. For many old satellites it is a guess."@en ;
+    skos:example "An old satellite whose radio beacon goes silent"@en ;
+    skos:related space:end-of-operation,
+        space:satellite ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .

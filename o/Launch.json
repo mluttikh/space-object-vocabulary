@@ -1,0 +1,196 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch",
+ "page": "o/Launch.html",
+ "name": "Launch",
+ "kind": "class",
+ "id": "Launch",
+ "path": "vocab/launches/_ontology/Launch.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Launch"
+ },
+ "definitions": {
+  "en": "The act of sending a rocket on its way to space."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch"
+ ],
+ "superclasses": [
+  "https://www.commoncoreontologies.org/ont00000228"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000228",
+    "name": "Planned Act"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000005",
+    "name": "Act"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000015",
+    "name": "process"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000003",
+    "name": "occurrent"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitalLaunch",
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SuborbitalLaunch"
+ ],
+ "follows": [],
+ "disjoint": [],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedWith"
+   },
+   ": exactly 1 ",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"
+   }
+  ]
+ ],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchDesignation"
+  ]
+ ],
+ "properties": [
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOutcome",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchOutcome"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPayload",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchDesignation",
+   "range": [
+    [
+     {
+      "key": "http://www.w3.org/2001/XMLSchema#string"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedFrom",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedWith",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"
+     }
+    ]
+   ]
+  }
+ ],
+ "inheritedProperties": [],
+ "members": [],
+ "usedBy": [
+  {
+   "how": "The value of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/aboutFlight",
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy",
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/payloadOf"
+   ]
+  },
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Payload",
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Launch is a Planned Act."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Launch launched with: exactly 1 Launch vehicle."
+  },
+  {
+   "aspect": "has",
+   "text": "No two have the same launch designation."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 2 narrower classes: Orbital launch and Suborbital launch."
+  }
+ ]
+}

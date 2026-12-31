@@ -1,0 +1,52 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:collision",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Collision",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": [
+    {
+     "@value": "crash",
+     "@language": "en"
+    },
+    {
+     "@value": "impact",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "The event in which two space objects hit each other.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "A collision may cause a break-up of both, of one, or of none.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "The crash of two satellites, Iridium 33 and Kosmos 2251, in 2009",
+    "@language": "en"
+   },
+   "skos:related": {
+    "@id": "space:break-up"
+   },
+   "skos:topConceptOf": {
+    "@id": "space:events"
+   },
+   "skos:inScheme": {
+    "@id": "space:events"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

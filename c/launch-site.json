@@ -1,0 +1,86 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-site",
+ "page": "c/launch-site.html",
+ "name": "Launch site",
+ "kind": "term",
+ "id": "launch-site",
+ "path": "vocab/launches/launch-site.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Launch site"
+ },
+ "definitions": {
+  "en": "A place with the buildings and equipment that rockets are launched from."
+ },
+ "synonyms": {
+  "en": [
+   "Cosmodrome",
+   "Spaceport"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "Baikonur",
+    "Cape Canaveral"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "A site stays the same place when it gets another name. A ship or an aircraft that launches rockets is not a site."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Launch site is a top term of Launches."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Launch."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Launch site."
+  }
+ ]
+}

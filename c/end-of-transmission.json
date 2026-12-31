@@ -1,0 +1,81 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/end-of-transmission",
+ "page": "c/end-of-transmission.html",
+ "name": "End of transmission",
+ "kind": "term",
+ "id": "end-of-transmission",
+ "path": "vocab/events/end-of-transmission.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "End of transmission"
+ },
+ "definitions": {
+  "en": "The moment after which a spacecraft doesn't send any signal again."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "An old satellite whose radio beacon goes silent"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "A spacecraft is dead from this moment. For many old satellites it is a guess."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/end-of-operation",
+  "https://mluttikh.github.io/space-object-vocabulary/def/satellite"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfTransmission"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "End of transmission is a top term of Events and phases."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to End of operation and Satellite."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class End of transmission."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-entry",
+ "page": "c/catalogue-entry.html",
+ "name": "Catalogue entry",
+ "kind": "term",
+ "id": "catalogue-entry",
+ "path": "vocab/catalogues/catalogue-entry.ttl",
+ "module": {
+  "id": "catalogues",
+  "title": "Catalogues"
+ },
+ "labels": {
+  "en": "Catalogue entry"
+ },
+ "definitions": {
+  "en": "A record in a catalogue that describes one space object during one flight."
+ },
+ "synonyms": {
+  "en": [
+   "Catalog entry"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The line about Sputnik 1"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "The entry is information, the object is a thing. An object that flew twice has two entries, so the number of entries is not the number of objects."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/approximate-date",
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue",
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-number",
+  "https://mluttikh.github.io/space-object-vocabulary/def/reflight",
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Catalogues"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Catalogue entry is a top term of Catalogues."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Approximate date, Catalogue, Catalogue number, Reflight and Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Catalogue entry."
+  }
+ ]
+}

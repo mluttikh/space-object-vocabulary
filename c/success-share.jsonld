@@ -1,0 +1,46 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:success-share",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Success share",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "success fraction",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "How much of what a launch had to do succeeded, as a number from 0 to 1.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "It is a judgement of the catalogue. A launch can count as a failure and still have a share above 0, for example when a satellite ends up in an orbit that is too low.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "0.4 for a launch that reached an orbit, but not the one that was meant",
+    "@language": "en"
+   },
+   "skos:related": {
+    "@id": "space:launch-outcome"
+   },
+   "skos:topConceptOf": {
+    "@id": "space:launches"
+   },
+   "skos:inScheme": {
+    "@id": "space:launches"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

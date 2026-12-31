@@ -1,0 +1,40 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:stoppedWorkingAt",
+   "@type": [
+    "owl:FunctionalProperty",
+    "owl:ObjectProperty"
+   ],
+   "rdfs:label": {
+    "@value": "stopped working at",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The moment at which a spacecraft stopped doing the work that it was made for.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:Spacecraft"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:events"
+   },
+   "rdfs:range": {
+    "@id": "spaceo:EndOfOperation"
+   }
+  }
+ ]
+}

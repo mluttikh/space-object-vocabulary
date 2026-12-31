@@ -1,0 +1,56 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:re-entry",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Re-entry",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Decay",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": [
+    {
+     "@value": "deorbit",
+     "@language": "en"
+    },
+    {
+     "@value": "reentry",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "The event in which a space object comes back into the atmosphere.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Most objects burn up then. Those with a heat shield can land. The word doesn't say whether it was planned.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "A crew capsule on its way home",
+    "@language": "en"
+   },
+   "skos:related": {
+    "@id": "space:phase"
+   },
+   "skos:topConceptOf": {
+    "@id": "space:events"
+   },
+   "skos:inScheme": {
+    "@id": "space:events"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

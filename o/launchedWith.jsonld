@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:launchedWith",
+   "@type": [
+    "owl:FunctionalProperty",
+    "owl:ObjectProperty"
+   ],
+   "rdfs:label": {
+    "@value": "launched with",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The rocket that a launch sent on its way.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:Launch"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:launches"
+   },
+   "rdfs:range": {
+    "@id": "spaceo:LaunchVehicle"
+   },
+   "rdfs:subPropertyOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000057"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000057",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "has participant",
+    "@language": "en"
+   }
+  }
+ ]
+}

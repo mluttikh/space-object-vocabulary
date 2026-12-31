@@ -1,0 +1,265 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Fragment",
+ "page": "o/Fragment.html",
+ "name": "Fragment",
+ "kind": "class",
+ "id": "Fragment",
+ "path": "vocab/objects/_ontology/Fragment.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "Fragment"
+ },
+ "definitions": {
+  "en": "A piece of a space object that broke up."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/fragment"
+ ],
+ "superclasses": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+    "name": "Space object"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000040",
+    "name": "material entity"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000004",
+    "name": "independent continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000002",
+    "name": "continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris",
+   "why": [
+    "Fragment is a kind of Space object.",
+    "Space debris is exactly Space object and Fragment or Component or Rocket stage or stopped working at some End of operation."
+   ]
+  }
+ ],
+ "disjoint": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Component",
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/RocketStage",
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft"
+ ],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Component",
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/RocketStage",
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft"
+ ],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFromBreakUp"
+   },
+   ": at least one ",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp"
+   }
+  ]
+ ],
+ "inheritedRules": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+   "rules": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy"
+     },
+     ": at least one ",
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+     }
+    ]
+   ]
+  }
+ ],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [
+  {
+   "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFromBreakUp",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp"
+     }
+    ]
+   ]
+  }
+ ],
+ "inheritedProperties": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPhase",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ownedBy",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/partOf",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/payloadOf",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "from": "http://purl.obolibrary.org/obo/BFO_0000040",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/knownAs",
+     "range": [
+      [
+       {
+        "key": "http://www.w3.org/2001/XMLSchema#string"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris"
+   ]
+  }
+ ],
+ "nonExamples": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Component",
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/RocketStage",
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft"
+ ],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects",
+  "Space object"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Fragment is a Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "It follows from the rules that every Fragment is a Space debris."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Fragment came from break-up: at least one Break-up."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Fragment brought to space by: at least one Launch (as every Space object)."
+  },
+  {
+   "aspect": "not",
+   "text": "A Fragment is never also a Component, Rocket stage or Spacecraft."
+  }
+ ]
+}

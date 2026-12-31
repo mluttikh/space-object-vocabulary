@@ -1,0 +1,80 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-designation",
+ "page": "c/launch-designation.html",
+ "name": "Launch designation",
+ "kind": "term",
+ "id": "launch-designation",
+ "path": "vocab/catalogues/launch-designation.ttl",
+ "module": {
+  "id": "catalogues",
+  "title": "Catalogues"
+ },
+ "labels": {
+  "en": "Launch designation"
+ },
+ "definitions": {
+  "en": "A code for a launch: the year, and the number of the launch in that year."
+ },
+ "synonyms": {
+  "en": [
+   "International designation"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "1998-067"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Launches that didn't reach an orbit have no international one. Some catalogues make their own for those."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-number",
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch",
+  "https://mluttikh.github.io/space-object-vocabulary/def/piece-designation"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Catalogues"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Launch designation is a top term of Catalogues."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Catalogue number, Launch and Piece designation."
+  }
+ ]
+}

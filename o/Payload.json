@@ -1,0 +1,247 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Payload",
+ "page": "o/Payload.html",
+ "name": "Payload",
+ "kind": "class",
+ "id": "Payload",
+ "path": "vocab/objects/_ontology/Payload.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "Payload"
+ },
+ "definitions": {
+  "en": "A space object that a launch was meant to bring to space."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/payload"
+ ],
+ "superclasses": [
+  "https://www.commoncoreontologies.org/ont00000556",
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000556",
+    "name": "Payload"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000040",
+    "name": "material entity"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000004",
+    "name": "independent continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000002",
+    "name": "continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ],
+  [
+   {
+    "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+    "name": "Space object"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000040",
+    "name": "material entity"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000004",
+    "name": "independent continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000002",
+    "name": "continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [],
+ "inheritedRules": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+   "rules": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy"
+     },
+     ": at least one ",
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+     }
+    ]
+   ]
+  }
+ ],
+ "equivalent": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   },
+   " and (",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/payloadOf"
+   },
+   ": at least one ",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+   },
+   ")"
+  ]
+ ],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPhase",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ownedBy",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/partOf",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/payloadOf",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "from": "http://purl.obolibrary.org/obo/BFO_0000040",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/knownAs",
+     "range": [
+      [
+       {
+        "key": "http://www.w3.org/2001/XMLSchema#string"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects",
+  "Space object"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Payload is a Payload and Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "Anything that is Space object and (payload of: at least one Launch) is a Payload, and the other way round."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Payload brought to space by: at least one Launch (as every Space object)."
+  }
+ ]
+}

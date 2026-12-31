@@ -1,0 +1,64 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:break-up",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Break-up",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Fragmentation event",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": [
+    {
+     "@value": "breakup",
+     "@language": "en"
+    },
+    {
+     "@value": "explosion",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "The event in which a space object falls apart in space, and leaves fragments.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "The cause can be an explosion, a collision or a test of a weapon. An object that burns up on its way down is a re-entry.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "A rocket stage that explodes because of fuel left in its tank",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:collision"
+    },
+    {
+     "@id": "space:fragment"
+    },
+    {
+     "@id": "space:separation"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:events"
+   },
+   "skos:inScheme": {
+    "@id": "space:events"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

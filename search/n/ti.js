@@ -1,0 +1,1 @@
+TermloomShard("n/ti",[[124,"mart.dim_launch_site.site_name","site_name","dcterms:title"],[142,"mart.dim_space_object.object_name","object_name","dcterms:title"],[158,"mart.dim_organization.organization_name","organization_name","dcterms:title"],[167,"mart.dim_launch_vehicle_type.vehicle_type_name","vehicle_type_name","dcterms:title"]]);

@@ -1,0 +1,194 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitalLaunch",
+ "page": "o/OrbitalLaunch.html",
+ "name": "Orbital launch",
+ "kind": "class",
+ "id": "OrbitalLaunch",
+ "path": "vocab/launches/_ontology/OrbitalLaunch.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Orbital launch"
+ },
+ "definitions": {
+  "en": "A launch that is meant to bring something into an orbit, or farther away."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch"
+ ],
+ "superclasses": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch",
+    "name": "Launch"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000228",
+    "name": "Planned Act"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000005",
+    "name": "Act"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000015",
+    "name": "process"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000003",
+    "name": "occurrent"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SuborbitalLaunch"
+ ],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SuborbitalLaunch"
+ ],
+ "rules": [],
+ "inheritedRules": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch",
+   "rules": [
+    [
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedWith"
+     },
+     ": exactly 1 ",
+     {
+      "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"
+     }
+    ]
+   ]
+  }
+ ],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [
+  {
+   "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOutcome",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchOutcome"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPayload",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchDesignation",
+     "range": [
+      [
+       {
+        "key": "http://www.w3.org/2001/XMLSchema#string"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedFrom",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedWith",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SuborbitalLaunch"
+ ],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches",
+  "Launch"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Orbital launch is a Launch."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Orbital launch launched with: exactly 1 Launch vehicle (as every Launch)."
+  },
+  {
+   "aspect": "not",
+   "text": "An Orbital launch is never also a Suborbital launch."
+  }
+ ]
+}

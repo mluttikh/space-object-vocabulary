@@ -1,0 +1,55 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:transfer-orbit",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Transfer orbit",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Geosynchronous transfer orbit",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "GTO",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The orbit type of long, narrow paths that are used to get from a low orbit to a geosynchronous one.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Rocket stages often stay behind in one.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "The path of a rocket stage after it brought up a television satellite",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "space:orbit-type"
+   },
+   "skos:related": [
+    {
+     "@id": "space:geosynchronous-orbit"
+    },
+    {
+     "@id": "space:highly-elliptical-orbit"
+    }
+   ],
+   "skos:inScheme": {
+    "@id": "space:orbits"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

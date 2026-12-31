@@ -1,0 +1,128 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/catalogue",
+ "page": "c/catalogue.html",
+ "name": "Catalogue",
+ "kind": "term",
+ "id": "catalogue",
+ "path": "vocab/catalogues/catalogue.ttl",
+ "module": {
+  "id": "catalogues",
+  "title": "Catalogues"
+ },
+ "labels": {
+  "en": "Catalogue"
+ },
+ "definitions": {
+  "en": "A list of space objects or launches that somebody keeps up to date."
+ },
+ "synonyms": {
+  "en": [
+   "Catalog"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The satellite catalogue of the United States"
+   ]
+  },
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-entry"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Catalogue"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/catalogue-number",
+   "name": "Catalogue number",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/fragment",
+   "name": "Fragment",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-designation",
+   "name": "Launch designation",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/low-earth-orbit",
+   "name": "Low Earth orbit",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/orbit",
+   "name": "Orbit",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type",
+   "name": "Orbit type",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/renaming",
+   "name": "Renaming",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/space-object",
+   "name": "Space object",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/success-share",
+   "name": "Success share",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Catalogues"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Catalogue is a top term of Catalogues."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Catalogue entry."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Catalogue."
+  }
+ ]
+}

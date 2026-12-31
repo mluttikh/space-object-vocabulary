@@ -1,0 +1,105 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/fragment",
+ "page": "c/fragment.html",
+ "name": "Fragment",
+ "kind": "term",
+ "id": "fragment",
+ "path": "vocab/objects/fragment.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "Fragment"
+ },
+ "definitions": {
+  "en": "A piece of a space object that broke up."
+ },
+ "synonyms": {
+  "en": [
+   "Fragmentation debris"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A piece of a weather satellite that was hit on purpose"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Some catalogues call only these pieces \"debris\". Here space debris is wider: it includes whole objects without a use."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/break-up",
+  "https://mluttikh.github.io/space-object-vocabulary/def/component",
+  "https://mluttikh.github.io/space-object-vocabulary/def/parent-object",
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-debris"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Fragment"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/component",
+   "name": "Component",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/space-debris",
+   "name": "Space debris",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects",
+  "Space object"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Fragment is a kind of Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Break-up, Component, Parent object and Space debris."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Fragment."
+  }
+ ]
+}

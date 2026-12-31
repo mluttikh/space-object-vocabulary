@@ -1,0 +1,79 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/change-of-owner",
+ "page": "c/change-of-owner.html",
+ "name": "Change of owner",
+ "kind": "term",
+ "id": "change-of-owner",
+ "path": "vocab/parties/change-of-owner.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Organizations"
+ },
+ "labels": {
+  "en": "Change of owner"
+ },
+ "definitions": {
+  "en": "The event in which a space object goes from one owner to another."
+ },
+ "synonyms": {
+  "en": [
+   "Transfer of ownership"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A satellite that is sold in orbit"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "When only the name of the owner changes, that is a renaming."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/owner",
+  "https://mluttikh.github.io/space-object-vocabulary/def/renaming"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Organizations"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Change of owner is a top term of Organizations."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Owner and Renaming."
+  }
+ ]
+}

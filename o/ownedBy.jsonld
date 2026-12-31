@@ -1,0 +1,59 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:ownedBy",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "owned by",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "An organization that a space object belongs to or belonged to.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "owl:propertyChainAxiom": {
+    "@id": "_:b0"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:SpaceObject"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:parties"
+   },
+   "rdfs:range": {
+    "@id": "spaceo:Organization"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "rdf:first": {
+    "@id": "spaceo:hasPhase"
+   },
+   "rdf:rest": {
+    "@id": "_:b1"
+   }
+  },
+  {
+   "@id": "_:b1",
+   "rdf:first": {
+    "@id": "spaceo:belongsTo"
+   },
+   "rdf:rest": {
+    "@id": "rdf:nil"
+   }
+  }
+ ]
+}

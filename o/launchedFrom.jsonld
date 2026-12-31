@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:launchedFrom",
+   "@type": [
+    "owl:FunctionalProperty",
+    "owl:ObjectProperty"
+   ],
+   "rdfs:label": {
+    "@value": "launched from",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The site that a launch started from. A launch from a ship or an aircraft has none.",
+    "@language": "en"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "spaceo:Launch"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:launches"
+   },
+   "rdfs:range": {
+    "@id": "spaceo:LaunchSite"
+   },
+   "rdfs:subPropertyOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000066"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000066",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": {
+    "@value": "occurs in",
+    "@language": "en"
+   }
+  }
+ ]
+}

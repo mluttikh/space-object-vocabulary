@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:orbit",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Orbit",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "trajectory",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The path that a space object follows around the Earth or another body in space.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "An orbit changes all the time, so a catalogue gives it for one date. Two objects can follow almost the same orbit.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "The path of a space station around the Earth",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:orbit-type"
+    },
+    {
+     "@id": "space:space-object"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:orbits"
+   },
+   "skos:inScheme": {
+    "@id": "space:orbits"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

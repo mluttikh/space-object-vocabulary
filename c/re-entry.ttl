@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix space: <https://mluttikh.github.io/space-object-vocabulary/def/> .
+
+space:re-entry
+    a skos:Concept ;
+    skos:prefLabel "Re-entry"@en ;
+    skos:altLabel "Decay"@en ;
+    skos:hiddenLabel "deorbit"@en,
+        "reentry"@en ;
+    skos:definition "The event in which a space object comes back into the atmosphere."@en ;
+    skos:scopeNote "Most objects burn up then. Those with a heat shield can land. The word doesn't say whether it was planned."@en ;
+    skos:example "A crew capsule on its way home"@en ;
+    skos:related space:phase ;
+    skos:topConceptOf space:events ;
+    skos:inScheme space:events ;
+    adms:status admsstatus:UnderDevelopment .

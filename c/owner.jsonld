@@ -1,0 +1,50 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:owner",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Owner",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The organization that a space object belongs to.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "An organization is an owner only because of the objects it has, and only as long as it has them.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "A television company that has three satellites",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:change-of-owner"
+    },
+    {
+     "@id": "space:organization"
+    },
+    {
+     "@id": "space:satellite"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:parties"
+   },
+   "skos:inScheme": {
+    "@id": "space:parties"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

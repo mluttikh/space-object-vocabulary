@@ -1,0 +1,56 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:launch-vehicle-type",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Launch vehicle type",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Rocket type",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "rocket model",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A design that launch vehicles are built to.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "A type isn't launched, the rockets of that type are. So how often it fails is a share of launches.",
+    "@language": "en"
+   },
+   "skos:example": [
+    {
+     "@value": "Falcon 9",
+     "@language": "en"
+    },
+    {
+     "@value": "Soyuz-U",
+     "@language": "en"
+    }
+   ],
+   "skos:related": {
+    "@id": "space:launch-vehicle"
+   },
+   "skos:topConceptOf": {
+    "@id": "space:launches"
+   },
+   "skos:inScheme": {
+    "@id": "space:launches"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

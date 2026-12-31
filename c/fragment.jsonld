@@ -1,0 +1,54 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:fragment",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Fragment",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Fragmentation debris",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A piece of a space object that broke up.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Some catalogues call only these pieces \"debris\". Here space debris is wider: it includes whole objects without a use.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "A piece of a weather satellite that was hit on purpose",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "space:space-object"
+   },
+   "skos:related": [
+    {
+     "@id": "space:break-up"
+    },
+    {
+     "@id": "space:component"
+    },
+    {
+     "@id": "space:space-debris"
+    }
+   ],
+   "skos:inScheme": {
+    "@id": "space:objects"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

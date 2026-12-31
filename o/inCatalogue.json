@@ -1,0 +1,108 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/inCatalogue",
+ "page": "o/inCatalogue.html",
+ "name": "in catalogue",
+ "kind": "object",
+ "id": "inCatalogue",
+ "path": "vocab/catalogues/_ontology/inCatalogue.ttl",
+ "module": {
+  "id": "catalogues",
+  "title": "Catalogues"
+ },
+ "labels": {
+  "en": "in catalogue"
+ },
+ "definitions": {
+  "en": "The catalogue that an entry is in."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Catalogue"
+   }
+  ]
+ ],
+ "superproperties": [
+  "http://purl.obolibrary.org/obo/BFO_0000176"
+ ],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Catalogue",
+  "forward": {
+   "min": 1,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Catalogue entry links to exactly one Catalogue; each Catalogue is linked from any number of Catalogue entries.",
+  "short": "exactly one Catalogue per Catalogue entry; any number of Catalogue entries per Catalogue",
+  "toWords": "exactly one Catalogue"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Catalogues"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "in catalogue links Catalogue entry to Catalogue."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of continuant part of."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Catalogue entry links to exactly one Catalogue; each Catalogue is linked from any number of Catalogue entries (many-to-one)."
+  }
+ ]
+}

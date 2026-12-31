@@ -1,0 +1,117 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite",
+ "page": "o/LaunchSite.html",
+ "name": "Launch site",
+ "kind": "class",
+ "id": "LaunchSite",
+ "path": "vocab/launches/_ontology/LaunchSite.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Launch site"
+ },
+ "definitions": {
+  "en": "A place with the buildings and equipment that rockets are launched from."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-site"
+ ],
+ "superclasses": [
+  "https://www.commoncoreontologies.org/ont00000192"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000192",
+    "name": "Facility"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000995",
+    "name": "Material Artifact"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000040",
+    "name": "material entity"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000004",
+    "name": "independent continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000002",
+    "name": "continuant"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization"
+ ],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [],
+ "members": [],
+ "usedBy": [
+  {
+   "how": "The value of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedFrom"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Launch site is a Facility."
+  },
+  {
+   "aspect": "not",
+   "text": "A Launch site is never also an Organization."
+  }
+ ]
+}

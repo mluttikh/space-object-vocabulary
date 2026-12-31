@@ -1,0 +1,155 @@
+{
+ "id": "parties",
+ "title": "Organizations",
+ "page": "m/parties.html",
+ "terms": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/change-of-owner",
+   "id": "change-of-owner",
+   "name": "Change of owner",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/change-of-owner.html",
+   "json": "c/change-of-owner.json",
+   "ttl": "c/change-of-owner.ttl",
+   "jsonld": "c/change-of-owner.jsonld",
+   "md": "c/change-of-owner.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/organization",
+   "id": "organization",
+   "name": "Organization",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/organization.html",
+   "json": "c/organization.json",
+   "ttl": "c/organization.ttl",
+   "jsonld": "c/organization.jsonld",
+   "md": "c/organization.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/owner",
+   "id": "owner",
+   "name": "Owner",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/owner.html",
+   "json": "c/owner.json",
+   "ttl": "c/owner.ttl",
+   "jsonld": "c/owner.jsonld",
+   "md": "c/owner.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/renaming",
+   "id": "renaming",
+   "name": "Renaming",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/renaming.html",
+   "json": "c/renaming.json",
+   "ttl": "c/renaming.ttl",
+   "jsonld": "c/renaming.jsonld",
+   "md": "c/renaming.md"
+  }
+ ],
+ "classes": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization",
+   "id": "Organization",
+   "name": "Organization",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Organization.html",
+   "json": "o/Organization.json",
+   "ttl": "o/Organization.ttl",
+   "jsonld": "o/Organization.jsonld",
+   "md": "o/Organization.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Owner",
+   "id": "Owner",
+   "name": "Owner",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Owner.html",
+   "json": "o/Owner.json",
+   "ttl": "o/Owner.ttl",
+   "jsonld": "o/Owner.jsonld",
+   "md": "o/Owner.md"
+  }
+ ],
+ "properties": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/belongsTo",
+   "id": "belongsTo",
+   "name": "belongs to",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/belongsTo.html",
+   "json": "o/belongsTo.json",
+   "ttl": "o/belongsTo.ttl",
+   "jsonld": "o/belongsTo.jsonld",
+   "md": "o/belongsTo.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ceasedToExistOn",
+   "id": "ceasedToExistOn",
+   "name": "ceased to exist on",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/ceasedToExistOn.html",
+   "json": "o/ceasedToExistOn.json",
+   "ttl": "o/ceasedToExistOn.ttl",
+   "jsonld": "o/ceasedToExistOn.jsonld",
+   "md": "o/ceasedToExistOn.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/knownAs",
+   "id": "knownAs",
+   "name": "known as",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/knownAs.html",
+   "json": "o/knownAs.json",
+   "ttl": "o/knownAs.ttl",
+   "jsonld": "o/knownAs.jsonld",
+   "md": "o/knownAs.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ownedBy",
+   "id": "ownedBy",
+   "name": "owned by",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/ownedBy.html",
+   "json": "o/ownedBy.json",
+   "ttl": "o/ownedBy.ttl",
+   "jsonld": "o/ownedBy.jsonld",
+   "md": "o/ownedBy.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/owns",
+   "id": "owns",
+   "name": "owns",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/owns.html",
+   "json": "o/owns.json",
+   "ttl": "o/owns.ttl",
+   "jsonld": "o/owns.jsonld",
+   "md": "o/owns.md"
+  }
+ ],
+ "individuals": [],
+ "groups": [],
+ "questions": [
+  {
+   "question": "Which satellites are still in orbit, although their owner doesn't exist any more?",
+   "phrasings": [
+    "Which satellites have outlived their owner?"
+   ],
+   "onboarding": true,
+   "answered": true
+  }
+ ]
+}

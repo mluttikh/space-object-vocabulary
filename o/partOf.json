@@ -1,0 +1,112 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/partOf",
+ "page": "o/partOf.html",
+ "name": "part of",
+ "kind": "object",
+ "id": "partOf",
+ "path": "vocab/objects/_ontology/partOf.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "part of"
+ },
+ "definitions": {
+  "en": "The larger space object that a space object is built into, such as a station for a module."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "superproperties": [
+  "http://purl.obolibrary.org/obo/BFO_0000176"
+ ],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "transitive"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Space object links to any number of Space objects; each Space object is linked from any number of Space objects.",
+  "short": "any number of Space objects per Space object; any number of Space objects per Space object",
+  "toWords": "any number of Space objects"
+ },
+ "usedBy": [
+  {
+   "how": "Mentioned by",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/attachedTo"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "part of links Space object to Space object."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of continuant part of."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Space object links to any number of Space objects; each Space object is linked from any number of Space objects (many-to-many)."
+  },
+  {
+   "aspect": "has",
+   "text": "It is transitive: if A has it to B, and B to C, then A has it to C."
+  }
+ ]
+}

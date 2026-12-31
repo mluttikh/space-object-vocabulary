@@ -1,0 +1,81 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/renaming",
+ "page": "c/renaming.html",
+ "name": "Renaming",
+ "kind": "term",
+ "id": "renaming",
+ "path": "vocab/parties/renaming.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Organizations"
+ },
+ "labels": {
+  "en": "Renaming"
+ },
+ "definitions": {
+  "en": "The event in which an organization gets another name, and stays the same organization."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "An aircraft maker that takes the name of its new parent company"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "A catalogue may close the old name and open a new one. So a name that ended doesn't mean that the owner is gone."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/change-of-owner",
+  "https://mluttikh.github.io/space-object-vocabulary/def/organization"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/change-of-owner",
+   "name": "Change of owner",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Organizations"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Renaming is a top term of Organizations."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Change of owner and Organization."
+  }
+ ]
+}

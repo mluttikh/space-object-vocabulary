@@ -1,0 +1,43 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:low-earth-orbit",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Low Earth orbit",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "LEO",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The orbit type of paths less than 2,000 kilometres above the Earth.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Some catalogues take a time of two hours for one round as the limit.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "A space station at 400 kilometres",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "space:orbit-type"
+   },
+   "skos:inScheme": {
+    "@id": "space:orbits"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

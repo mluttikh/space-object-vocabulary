@@ -1,0 +1,1317 @@
+# Space Object Vocabulary
+
+> Every term, class, property and individual, in words.
+
+## Apogee
+
+Term in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/apogee.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/apogee>
+
+The height of the highest point of an orbit around the Earth, above its surface.
+
+- Apogee is a top term of Orbits.
+- It is related to Orbit.
+- Scope: The word also names the point itself. Here it is always the height.
+- Example: 35,786 km for a geosynchronous orbit that is a circle
+
+## Approximate date
+
+Term in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/approximate-date.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/approximate-date>
+
+A date of which only the day, month, year or decade is known, or which is a guess.
+
+- Approximate date is a top term of Catalogues.
+- It is related to Catalogue entry.
+- Also called: Vague date.
+- Scope: Write down how precise it is. "2001" is not 1 January 2001.
+- Example: 1960 June, perhaps
+
+## Break-up
+
+Term in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/break-up.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/break-up>
+
+The event in which a space object falls apart in space, and leaves fragments.
+
+- Break-up is a top term of Events and phases.
+- It is related to Collision, Fragment and Separation.
+- In the ontology it is the class Break-up.
+- Also called: Fragmentation event.
+- Scope: The cause can be an explosion, a collision or a test of a weapon. An object that burns up on its way down is a re-entry.
+- Example: A rocket stage that explodes because of fuel left in its tank
+
+## Catalogue
+
+Term in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/catalogue.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/catalogue>
+
+A list of space objects or launches that somebody keeps up to date.
+
+- Catalogue is a top term of Catalogues.
+- It is related to Catalogue entry.
+- In the ontology it is the class Catalogue.
+- Also called: Catalog.
+- Example: The satellite catalogue of the United States
+
+## Catalogue entry
+
+Term in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/catalogue-entry.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/catalogue-entry>
+
+A record in a catalogue that describes one space object during one flight.
+
+- Catalogue entry is a top term of Catalogues.
+- It is related to Approximate date, Catalogue, Catalogue number, Reflight and Space object.
+- In the ontology it is the class Catalogue entry.
+- Also called: Catalog entry.
+- Scope: The entry is information, the object is a thing. An object that flew twice has two entries, so the number of entries is not the number of objects.
+- Example: The line about Sputnik 1
+
+## Catalogue number
+
+Term in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/catalogue-number.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/catalogue-number>
+
+A number that identifies one entry in a catalogue.
+
+- Catalogue number is a top term of Catalogues.
+- It is related to Catalogue entry, Launch designation and Piece designation.
+- Also called: Catalog number.
+- Scope: Each catalogue has its own numbers.
+- Example: S00005
+
+## Change of owner
+
+Term in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/change-of-owner.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/change-of-owner>
+
+The event in which a space object goes from one owner to another.
+
+- Change of owner is a top term of Organizations.
+- It is related to Owner and Renaming.
+- Also called: Transfer of ownership.
+- Scope: When only the name of the owner changes, that is a renaming.
+- Example: A satellite that is sold in orbit
+
+## Collision
+
+Term in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/collision.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/collision>
+
+The event in which two space objects hit each other.
+
+- Collision is a top term of Events and phases.
+- It is related to Break-up.
+- In the ontology it is the class Collision.
+- Scope: A collision may cause a break-up of both, of one, or of none.
+- Example: The crash of two satellites, Iridium 33 and Kosmos 2251, in 2009
+
+## Component
+
+Term in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/component.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/component>
+
+A part of a spacecraft or rocket that came loose in one piece, and is followed as an object of its own.
+
+- Component is a kind of Space object.
+- It is related to Fragment and Separation.
+- In the ontology it is the class Component.
+- Scope: Most components were meant to come loose. A piece that broke off is a fragment.
+- Example: A lens cap
+- Example: a clamp that held a satellite on its rocket
+
+## Docking
+
+Term in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/docking.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/docking>
+
+The event in which two spacecraft join in space.
+
+- Docking is a top term of Events and phases.
+- It is related to Phase, Separation, Space station and Undocking.
+- In the ontology it is the class Docking.
+- Also called: Berthing.
+- Scope: Also when an arm of one of them pulls the other in.
+- Example: A cargo ship arriving at a space station
+
+## End of operation
+
+Term in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/end-of-operation.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/end-of-operation>
+
+The moment at which a spacecraft stops doing the work that it was made for.
+
+- End of operation is a top term of Events and phases.
+- It is related to End of transmission, Satellite and Space debris.
+- In the ontology it is the class End of operation.
+- Also called: End of mission.
+- Scope: The spacecraft may still be used for tests, or still send a signal. Often only the year is known.
+- Example: A weather satellite that is replaced and switched to stand-by
+
+## End of transmission
+
+Term in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/end-of-transmission.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/end-of-transmission>
+
+The moment after which a spacecraft doesn't send any signal again.
+
+- End of transmission is a top term of Events and phases.
+- It is related to End of operation and Satellite.
+- In the ontology it is the class End of transmission.
+- Scope: A spacecraft is dead from this moment. For many old satellites it is a guess.
+- Example: An old satellite whose radio beacon goes silent
+
+## Failure
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/failure.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/failure>
+
+A launch outcome in which the payload didn't reach an orbit that it can use, or a suborbital launch didn't do what it was meant to do.
+
+- Failure is a kind of Launch outcome.
+- It is a value of the class Launch outcome.
+
+## Fragment
+
+Term in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/fragment.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/fragment>
+
+A piece of a space object that broke up.
+
+- Fragment is a kind of Space object.
+- It is related to Break-up, Component, Parent object and Space debris.
+- In the ontology it is the class Fragment.
+- Also called: Fragmentation debris.
+- Scope: Some catalogues call only these pieces "debris". Here space debris is wider: it includes whole objects without a use.
+- Example: A piece of a weather satellite that was hit on purpose
+
+## Geosynchronous orbit
+
+Term in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/geosynchronous-orbit.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit>
+
+The orbit type of paths that take about as long as one turn of the Earth.
+
+- Geosynchronous orbit is a kind of Orbit type.
+- It is related to Transfer orbit.
+- It is a value of the class Orbit type.
+- Scope: An object that stays above one point of the equator is in a geostationary orbit, which is one kind of geosynchronous orbit.
+- Example: A satellite for television
+
+## Highly elliptical orbit
+
+Term in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/highly-elliptical-orbit.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit>
+
+The orbit type of long, narrow paths that come close to the Earth on one side and go far away on the other.
+
+- Highly elliptical orbit is a kind of Orbit type.
+- It is related to Transfer orbit.
+- It is a value of the class Orbit type.
+- Scope: Paths that lead to a geosynchronous orbit are a type of their own: transfer orbit.
+- Example: A satellite that hangs above the far north for hours
+
+## Inclination
+
+Term in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/inclination.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/inclination>
+
+The angle between the plane of an orbit and the plane of the equator.
+
+- Inclination is a top term of Orbits.
+- It is related to Orbit.
+- Scope: Above 90 degrees the object goes around against the rotation of the Earth.
+- Example: 51.6 degrees for the International Space Station
+
+## Initial mass
+
+Term in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/initial-mass.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/initial-mass>
+
+The mass of a space object when its flight in space begins, with its fuel.
+
+- Initial mass is a top term of Objects.
+- It is related to Space object.
+- Also called: launch mass.
+- Scope: Without its fuel it is the dry mass. The initial mass doesn't count what is still attached to the object, such as an adapter.
+- Example: A satellite of 500 kg that carries 100 kg of fuel has an initial mass of 600 kg.
+
+## Launch
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/launch.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/launch>
+
+The act of sending a rocket on its way to space.
+
+- Launch is a top term of Launches.
+- It has 3 narrower terms: Orbital launch, Reflight and Suborbital launch.
+- It is related to Launch designation, Launch outcome, Launch site, Launch vehicle and Payload.
+- In the ontology it is the class Launch.
+- Scope: A launch starts when the rocket first moves. An attempt that ends before that is not a launch.
+- Example: The launch of Sputnik 1 on 4 October 1957
+
+## Launch designation
+
+Term in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/launch-designation.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/launch-designation>
+
+A code for a launch: the year, and the number of the launch in that year.
+
+- Launch designation is a top term of Catalogues.
+- It is related to Catalogue number, Launch and Piece designation.
+- Also called: International designation.
+- Scope: Launches that didn't reach an orbit have no international one. Some catalogues make their own for those.
+- Example: 1998-067
+
+## Launch outcome
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/launch-outcome.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome>
+
+How well a launch did what it was meant to do.
+
+- Launch outcome is a top term of Launches.
+- It has 2 narrower terms: Failure and Success.
+- It is related to Launch, Orbital launch and Success share.
+- In the ontology it is the class Launch outcome.
+- Also called: Launch result.
+- Scope: For an orbital launch, what counts is whether the payload reached an orbit that it can use. Whether the payload works after that is not part of it.
+- Example: Success
+- Example: failure
+
+## Launch site
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/launch-site.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/launch-site>
+
+A place with the buildings and equipment that rockets are launched from.
+
+- Launch site is a top term of Launches.
+- It is related to Launch.
+- In the ontology it is the class Launch site.
+- Also called: Cosmodrome, Spaceport.
+- Scope: A site stays the same place when it gets another name. A ship or an aircraft that launches rockets is not a site.
+- Example: Baikonur
+- Example: Cape Canaveral
+
+## Launch vehicle
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/launch-vehicle.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle>
+
+A rocket that brings payloads to space.
+
+- Launch vehicle is a top term of Launches.
+- It is related to Launch, Launch vehicle type and Rocket stage.
+- In the ontology it is the class Launch vehicle.
+- Also called: Carrier rocket, Launcher.
+- Scope: One rocket, not the design that it was built to. "Falcon 9" is a launch vehicle type.
+- Example: The one rocket that launched Sputnik 1
+
+## Launch vehicle type
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/launch-vehicle-type.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/launch-vehicle-type>
+
+A design that launch vehicles are built to.
+
+- Launch vehicle type is a top term of Launches.
+- It is related to Launch vehicle.
+- In the ontology it is the class Launch vehicle type.
+- Also called: Rocket type.
+- Scope: A type isn't launched, the rockets of that type are. So how often it fails is a share of launches.
+- Example: Falcon 9
+- Example: Soyuz-U
+
+## Low Earth orbit
+
+Term in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/low-earth-orbit.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/low-earth-orbit>
+
+The orbit type of paths less than 2,000 kilometres above the Earth.
+
+- Low Earth orbit is a kind of Orbit type.
+- It is a value of the class Orbit type.
+- Scope: Some catalogues take a time of two hours for one round as the limit.
+- Example: A space station at 400 kilometres
+
+## Medium Earth orbit
+
+Term in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/medium-earth-orbit.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/medium-earth-orbit>
+
+The orbit type of nearly round paths between low Earth orbit and geosynchronous orbit.
+
+- Medium Earth orbit is a kind of Orbit type.
+- It is a value of the class Orbit type.
+- Example: Satellites for navigation, at about 20,000 kilometres
+
+## Orbit
+
+Term in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/orbit.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/orbit>
+
+The path that a space object follows around the Earth or another body in space.
+
+- Orbit is a top term of Orbits.
+- It is related to Apogee, Inclination, Orbit type, Orbital launch, Perigee, Satellite and 1 more.
+- In the ontology it is the class Orbit.
+- Scope: An orbit changes all the time, so a catalogue gives it for one date. Two objects can follow almost the same orbit.
+- Example: The path of a space station around the Earth
+
+## Orbit type
+
+Term in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/orbit-type.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/orbit-type>
+
+A kind of orbit, by its height, its shape and the time that it takes to go round.
+
+- Orbit type is a top term of Orbits.
+- It has 5 narrower terms: Geosynchronous orbit, Highly elliptical orbit, Low Earth orbit, Medium Earth orbit and Transfer orbit.
+- It is related to Orbit.
+- In the ontology it is the class Orbit type.
+- Also called: Orbital regime.
+- Scope: The limits between the types are agreements, and other catalogues choose other ones.
+- Example: Low Earth orbit
+
+## Orbital launch
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/orbital-launch.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch>
+
+A launch that is meant to bring something into an orbit, or farther away.
+
+- Orbital launch is a kind of Launch.
+- It is related to Launch outcome, Orbit and Suborbital launch.
+- In the ontology it is the class Orbital launch.
+- Scope: What counts is the aim. A launch that failed on its way to an orbit is an orbital launch too.
+- Example: A launch that brings a crew to a space station
+
+## Organization
+
+Term in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/organization.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/organization>
+
+A group of people that works together under one name, such as a company, an agency or an army unit.
+
+- Organization is a top term of Organizations.
+- It is related to Owner and Renaming.
+- In the ontology it is the class Organization.
+- Also called: Organisation.
+- Scope: An organization stays the same when its name changes.
+- Example: NASA
+
+## Owner
+
+Term in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/owner.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/owner>
+
+The organization that a space object belongs to.
+
+- Owner is a top term of Organizations.
+- It is related to Change of owner, Organization and Satellite.
+- In the ontology it is the class Owner.
+- Scope: An organization is an owner only because of the objects it has, and only as long as it has them.
+- Example: A television company that has three satellites
+
+## Parent object
+
+Term in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/parent-object.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/parent-object>
+
+The space object that another space object came from.
+
+- Parent object is a top term of Events and phases.
+- It is related to Fragment and Separation.
+- Scope: An object is the parent of what came loose or broke off. From parent to parent you get back to the rocket, and so to the right launch.
+- Example: The space station that a small satellite was released from
+
+## Payload
+
+Term in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/payload.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/payload>
+
+A space object that a launch was meant to bring to space.
+
+- Payload is a kind of Space object.
+- It is related to Launch and Spacecraft.
+- In the ontology it is the class Payload.
+- Scope: The word says why the object was on the rocket, not what it is. Most payloads are spacecraft, but a ball to test a radar with is one too.
+- Example: The Hubble Space Telescope on its launch in 1990
+
+## Perigee
+
+Term in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/perigee.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/perigee>
+
+The height of the lowest point of an orbit around the Earth, above its surface.
+
+- Perigee is a top term of Orbits.
+- It is related to Orbit.
+- Scope: The word also names the point itself. Here it is always the height. It is below 0 for a path that ends on the ground.
+- Example: 340 km
+
+## Phase
+
+Term in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/phase.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/phase>
+
+A period in which a space object stays in the same state, such as in free flight or docked.
+
+- Phase is a top term of Events and phases.
+- It is related to Docking, Re-entry, Separation and Space object.
+- In the ontology it is the class Phase.
+- Scope: A new phase starts when something changes: the object docks, comes loose, breaks up, or gets another owner. Phases of one object follow each other.
+- Example: The months that a crew ship was docked to a space station
+
+## Piece designation
+
+Term in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/piece-designation.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/piece-designation>
+
+A code for a space object: a launch designation, and letters for the object.
+
+- Piece designation is a top term of Catalogues.
+- It is related to Catalogue number, Launch designation and Separation.
+- Scope: The launch in the code isn't always the launch that brought the object. Whatever is released from the International Space Station gets the code of its first part, from 1998.
+- Example: 1998-067A
+
+## Re-entry
+
+Term in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/re-entry.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/re-entry>
+
+The event in which a space object comes back into the atmosphere.
+
+- Re-entry is a top term of Events and phases.
+- It is related to Phase.
+- In the ontology it is the class Re-entry.
+- Also called: Decay.
+- Scope: Most objects burn up then. Those with a heat shield can land. The word doesn't say whether it was planned.
+- Example: A crew capsule on its way home
+
+## Reflight
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/reflight.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/reflight>
+
+A launch of an object that was in space before.
+
+- Reflight is a kind of Launch.
+- It is related to Catalogue entry.
+- Also called: Relaunch.
+- Scope: An object gets a new catalogue number at each launch, so its earlier flights are under other numbers. A first stage that flew again, but never reached space, is outside this vocabulary.
+- Example: The second flight of the Space Shuttle Columbia
+
+## Renaming
+
+Term in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/renaming.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/renaming>
+
+The event in which an organization gets another name, and stays the same organization.
+
+- Renaming is a top term of Organizations.
+- It is related to Change of owner and Organization.
+- Scope: A catalogue may close the old name and open a new one. So a name that ended doesn't mean that the owner is gone.
+- Example: An aircraft maker that takes the name of its new parent company
+
+## Rocket stage
+
+Term in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/rocket-stage.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/rocket-stage>
+
+A part of a rocket with its own engines, which is dropped when its work is done.
+
+- Rocket stage is a kind of Space object.
+- It is related to Launch vehicle.
+- In the ontology it is the class Rocket stage.
+- Also called: Rocket body, Upper stage.
+- Scope: Only stages that reached space count here.
+- Example: The third stage of a Saturn V
+
+## Satellite
+
+Term in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/satellite.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/satellite>
+
+A spacecraft that was made to work in an orbit around the Earth or another body in space.
+
+- Satellite is a kind of Spacecraft.
+- It is related to End of operation, End of transmission, Orbit and Owner.
+- In the ontology it is the class Satellite.
+- Also called: Artificial satellite.
+- Scope: It stays a satellite when it stops working. The Moon is a natural satellite, and is not meant here.
+- Example: Sputnik 1
+
+## Separation
+
+Term in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/separation.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/separation>
+
+The event in which a space object comes loose from the object that carried it.
+
+- Separation is a top term of Events and phases.
+- It is related to Break-up, Component, Docking, Parent object, Phase and Piece designation.
+- In the ontology it is the class Separation.
+- Also called: Deployment.
+- Scope: The two objects stay whole. When an object falls apart, that is a break-up.
+- Example: A satellite leaving its rocket stage
+
+## Space debris
+
+Term in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/space-debris.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/space-debris>
+
+A space object that has no use any more, or never had one.
+
+- Space debris is a kind of Space object.
+- It is related to End of operation and Fragment.
+- In the ontology it is the class Space debris.
+- Also called: Orbital debris, Space junk.
+- Scope: Fragments, used rocket stages and components are space debris, and so is a satellite that stopped working. In some data "debris" means only fragments.
+- Example: A satellite that ran out of power, but still goes around the Earth
+
+## Space object
+
+Term in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/space-object.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/space-object>
+
+A thing that people made, or a piece of such a thing, that is or was in space.
+
+- Space object is a top term of Objects.
+- It has 6 narrower terms: Component, Fragment, Payload, Rocket stage, Space debris and Spacecraft.
+- It is related to Catalogue entry, Initial mass, Orbit and Phase.
+- In the ontology it is the class Space object.
+- Also called: Artificial space object.
+- Scope: Stones, comets and planets don't count. One object can have several catalogue entries, and is still one object.
+- Example: The International Space Station
+- Example: a lost glove
+
+## Space station
+
+Term in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/space-station.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/space-station>
+
+A spacecraft in which people can live for weeks or longer, and where other spacecraft can dock.
+
+- Space station is a kind of Spacecraft.
+- It is related to Docking.
+- In the ontology it is the class Space station.
+- Scope: A station that is built from modules is one space object, and so is each module.
+- Example: Mir
+- Example: the International Space Station
+
+## Spacecraft
+
+Term in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/spacecraft.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/spacecraft>
+
+A space object that was made to do its work in space.
+
+- Spacecraft is a kind of Space object.
+- It has 2 narrower terms: Satellite and Space station.
+- It is related to Payload.
+- In the ontology it is the class Spacecraft.
+- Scope: A rocket stage is not a spacecraft: its work is to bring something else to space.
+- Example: A weather satellite
+- Example: a space probe
+
+## Suborbital launch
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/suborbital-launch.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/suborbital-launch>
+
+A launch that is meant to go up and come down again without going around the Earth.
+
+- Suborbital launch is a kind of Launch.
+- It is related to Orbital launch.
+- In the ontology it is the class Suborbital launch.
+- Scope: Most launches in history are suborbital, such as those of sounding rockets and missile tests.
+- Example: A flight that measures the upper air for ten minutes
+
+## Success
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/success.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/success>
+
+A launch outcome in which the payload reached an orbit that it can use, or a suborbital launch did what it was meant to do.
+
+- Success is a kind of Launch outcome.
+- It is a value of the class Launch outcome.
+
+## Success share
+
+Term in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/success-share.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/success-share>
+
+How much of what a launch had to do succeeded, as a number from 0 to 1.
+
+- Success share is a top term of Launches.
+- It is related to Launch outcome.
+- Also called: success fraction.
+- Scope: It is a judgement of the catalogue. A launch can count as a failure and still have a share above 0, for example when a satellite ends up in an orbit that is too low.
+- Example: 0.4 for a launch that reached an orbit, but not the one that was meant
+
+## Transfer orbit
+
+Term in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/transfer-orbit.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit>
+
+The orbit type of long, narrow paths that are used to get from a low orbit to a geosynchronous one.
+
+- Transfer orbit is a kind of Orbit type.
+- It is related to Geosynchronous orbit and Highly elliptical orbit.
+- It is a value of the class Orbit type.
+- Also called: Geosynchronous transfer orbit.
+- Scope: Rocket stages often stay behind in one.
+- Example: The path of a rocket stage after it brought up a television satellite
+
+## Undocking
+
+Term in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/c/undocking.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/undocking>
+
+The event in which two spacecraft that were joined in space come apart again.
+
+- Undocking is a top term of Events and phases.
+- It is related to Docking.
+- In the ontology it is the class Undocking.
+- Scope: What was never docked can't undock: a satellite that leaves the ship that brought it is a separation.
+- Example: A crew ship leaving a space station
+
+## Break-up
+
+Class in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/BreakUp.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp>
+
+The event in which a space object falls apart in space, and leaves fragments.
+
+- Every Break-up is a process.
+- Every Break-up happened to: exactly 1 Space object.
+- All the way up, each a kind of the next: process → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Catalogue
+
+Class in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Catalogue.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Catalogue>
+
+A list of space objects or launches that somebody keeps up to date.
+
+- Every Catalogue is a List.
+- A Catalogue is never also a Catalogue entry.
+- All the way up, each a kind of the next: List → Media Content Entity → Information Content Entity → generically dependent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Catalogue entry
+
+Class in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/CatalogueEntry.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/CatalogueEntry>
+
+A record in a catalogue that describes one space object during one flight.
+
+- Every Catalogue entry is a Descriptive Information Content Entity.
+- Every Catalogue entry describes object: exactly 1 Space object.
+- Every Catalogue entry in catalogue: exactly 1 Catalogue.
+- No two have the same in catalogue and catalogue number.
+- A Catalogue entry is never also a Catalogue.
+- All the way up, each a kind of the next: Descriptive Information Content Entity → Information Content Entity → generically dependent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Collision
+
+Class in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Collision.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Collision>
+
+The event in which two space objects hit each other.
+
+- Every Collision is a process.
+- Every Collision happened to: at least 2 Space object.
+- All the way up, each a kind of the next: process → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Component
+
+Class in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Component.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Component>
+
+A part of a spacecraft or rocket that came loose in one piece, and is followed as an object of its own.
+
+- Every Component is a Material Artifact and Space object.
+- It follows from the rules that every Component is a Space debris.
+- Every Component brought to space by: at least one Launch (as every Space object).
+- A Component is never also a Fragment.
+- All the way up, each a kind of the next: Material Artifact → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- All the way up, each a kind of the next: Space object → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- Not to be confused with: Fragment.
+
+## Docking
+
+Class in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Docking.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Docking>
+
+The event in which two spacecraft join in space.
+
+- Every Docking is a Planned Act.
+- Every Docking happened to: at least 2 Spacecraft.
+- All the way up, each a kind of the next: Planned Act → Act → process → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## End of operation
+
+Class in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/EndOfOperation.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfOperation>
+
+The moment at which a spacecraft stops doing the work that it was made for.
+
+- Every End of operation is a process boundary.
+- All the way up, each a kind of the next: process boundary → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## End of transmission
+
+Class in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/EndOfTransmission.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/EndOfTransmission>
+
+The moment after which a spacecraft doesn't send any signal again.
+
+- Every End of transmission is a process boundary.
+- All the way up, each a kind of the next: process boundary → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Fragment
+
+Class in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Fragment.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Fragment>
+
+A piece of a space object that broke up.
+
+- Every Fragment is a Space object.
+- It follows from the rules that every Fragment is a Space debris.
+- Every Fragment came from break-up: at least one Break-up.
+- Every Fragment brought to space by: at least one Launch (as every Space object).
+- A Fragment is never also a Component, Rocket stage or Spacecraft.
+- All the way up, each a kind of the next: Space object → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- Not to be confused with: Component, Rocket stage, Spacecraft.
+
+## Launch
+
+Class in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Launch.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch>
+
+The act of sending a rocket on its way to space.
+
+- Every Launch is a Planned Act.
+- Every Launch launched with: exactly 1 Launch vehicle.
+- No two have the same launch designation.
+- It has 2 narrower classes: Orbital launch and Suborbital launch.
+- All the way up, each a kind of the next: Planned Act → Act → process → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Launch outcome
+
+Class in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/LaunchOutcome.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchOutcome>
+
+How well a launch did what it was meant to do.
+
+- Launch outcome is a top class: it is not a kind of another class.
+- Its values are the terms under Launch outcome: 2 now.
+
+## Launch site
+
+Class in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/LaunchSite.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchSite>
+
+A place with the buildings and equipment that rockets are launched from.
+
+- Every Launch site is a Facility.
+- A Launch site is never also an Organization.
+- All the way up, each a kind of the next: Facility → Material Artifact → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Launch vehicle
+
+Class in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/LaunchVehicle.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicle>
+
+A rocket that brings payloads to space.
+
+- Every Launch vehicle is a Rocket.
+- Every Launch vehicle built to: exactly 1 Launch vehicle type.
+- All the way up, each a kind of the next: Rocket → Vehicle → Material Artifact → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Launch vehicle type
+
+Class in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/LaunchVehicleType.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/LaunchVehicleType>
+
+A design that launch vehicles are built to.
+
+- Every Launch vehicle type is an Artifact Model.
+- All the way up, each a kind of the next: Artifact Model → Artifact Design → Prescriptive Information Content Entity → Information Content Entity → generically dependent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Orbit
+
+Class in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Orbit.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Orbit>
+
+The path that a space object follows around the Earth or another body in space.
+
+- Every Orbit is a Three-Dimensional Path.
+- Every Orbit has orbit type: exactly 1 Orbit type.
+- All the way up, each a kind of the next: Three-Dimensional Path → three-dimensional spatial region → spatial region → immaterial entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Orbit type
+
+Class in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/OrbitType.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType>
+
+A kind of orbit, by its height, its shape and the time that it takes to go round.
+
+- Orbit type is a top class: it is not a kind of another class.
+- Its values are the terms under Orbit type: 5 now.
+
+## Orbital launch
+
+Class in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/OrbitalLaunch.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitalLaunch>
+
+A launch that is meant to bring something into an orbit, or farther away.
+
+- Every Orbital launch is a Launch.
+- Every Orbital launch launched with: exactly 1 Launch vehicle (as every Launch).
+- An Orbital launch is never also a Suborbital launch.
+- All the way up, each a kind of the next: Launch → Planned Act → Act → process → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- Not to be confused with: Suborbital launch.
+
+## Organization
+
+Class in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Organization.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Organization>
+
+A group of people that works together under one name, such as a company, an agency or an army unit.
+
+- Every Organization is an Organization.
+- An Organization is never also a Launch site.
+- It has 1 narrower class: Owner.
+- All the way up, each a kind of the next: Organization → Group of Agents → object aggregate → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Owner
+
+Class in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Owner.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Owner>
+
+The organization that a space object belongs to.
+
+- Every Owner is an Organization.
+- Anything that is Organization and (owns: at least one Space object) is an Owner, and the other way round.
+- All the way up, each a kind of the next: Organization → Organization → Group of Agents → object aggregate → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Payload
+
+Class in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Payload.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Payload>
+
+A space object that a launch was meant to bring to space.
+
+- Every Payload is a Payload and Space object.
+- Anything that is Space object and (payload of: at least one Launch) is a Payload, and the other way round.
+- Every Payload brought to space by: at least one Launch (as every Space object).
+- All the way up, each a kind of the next: Payload → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- All the way up, each a kind of the next: Space object → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Phase
+
+Class in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Phase.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Phase>
+
+A period in which a space object stays in the same state, such as in free flight or docked.
+
+- Every Phase is a Stasis.
+- Every Phase phase of: exactly 1 Space object.
+- All the way up, each a kind of the next: Stasis → process → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Re-entry
+
+Class in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/ReEntry.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/ReEntry>
+
+The event in which a space object comes back into the atmosphere.
+
+- Every Re-entry is a process.
+- Every Re-entry happened to: at least one Space object.
+- All the way up, each a kind of the next: process → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Rocket stage
+
+Class in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/RocketStage.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/RocketStage>
+
+A part of a rocket with its own engines, which is dropped when its work is done.
+
+- Every Rocket stage is a Material Artifact and Space object.
+- It follows from the rules that every Rocket stage is a Space debris.
+- Every Rocket stage brought to space by: at least one Launch (as every Space object).
+- A Rocket stage is never also a Fragment.
+- All the way up, each a kind of the next: Material Artifact → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- All the way up, each a kind of the next: Space object → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- Not to be confused with: Fragment.
+
+## Satellite
+
+Class in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Satellite.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Satellite>
+
+A spacecraft that was made to work in an orbit around the Earth or another body in space.
+
+- Every Satellite is a Satellite Artifact and Spacecraft.
+- Every Satellite brought to space by: at least one Launch (as every Space object).
+- All the way up, each a kind of the next: Satellite Artifact → Spacecraft → Vehicle → Material Artifact → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- All the way up, each a kind of the next: Spacecraft → Spacecraft → Vehicle → Material Artifact → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Separation
+
+Class in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Separation.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Separation>
+
+The event in which a space object comes loose from the object that carried it.
+
+- Every Separation is a process.
+- Every Separation happened to: at least 2 Space object.
+- All the way up, each a kind of the next: process → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Space debris
+
+Class in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/SpaceDebris.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceDebris>
+
+A space object that has no use any more, or never had one.
+
+- Every Space debris is a Space object.
+- Anything that is Space object and (Fragment or Component or Rocket stage or (stopped working at: at least one End of operation)) is a Space debris, and the other way round.
+- Every Space debris brought to space by: at least one Launch (as every Space object).
+- All the way up, each a kind of the next: Space object → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Space object
+
+Class in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/SpaceObject.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject>
+
+A thing that people made, or a piece of such a thing, that is or was in space.
+
+- Every Space object is a material entity.
+- Every Space object brought to space by: at least one Launch.
+- It has 6 narrower classes: Component, Fragment, Payload, Rocket stage, Space debris and Spacecraft.
+- All the way up, each a kind of the next: material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Space station
+
+Class in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/SpaceStation.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceStation>
+
+A spacecraft in which people can live for weeks or longer, and where other spacecraft can dock.
+
+- Every Space station is a Spacecraft.
+- Every Space station brought to space by: at least one Launch (as every Space object).
+- All the way up, each a kind of the next: Spacecraft → Spacecraft → Vehicle → Material Artifact → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## Spacecraft
+
+Class in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Spacecraft.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft>
+
+A space object that was made to do its work in space.
+
+- Every Spacecraft is a Space object and Spacecraft.
+- Every Spacecraft brought to space by: at least one Launch (as every Space object).
+- A Spacecraft is never also a Fragment.
+- It has 2 narrower classes: Satellite and Space station.
+- All the way up, each a kind of the next: Spacecraft → Vehicle → Material Artifact → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- All the way up, each a kind of the next: Space object → material entity → independent continuant → continuant → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- Not to be confused with: Fragment.
+
+## Suborbital launch
+
+Class in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/SuborbitalLaunch.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/SuborbitalLaunch>
+
+A launch that is meant to go up and come down again without going around the Earth.
+
+- Every Suborbital launch is a Launch.
+- Every Suborbital launch launched with: exactly 1 Launch vehicle (as every Launch).
+- A Suborbital launch is never also an Orbital launch.
+- All the way up, each a kind of the next: Launch → Planned Act → Act → process → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+- Not to be confused with: Orbital launch.
+
+## Undocking
+
+Class in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/Undocking.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/Undocking>
+
+The event in which two spacecraft that were joined in space come apart again.
+
+- Every Undocking is a Planned Act.
+- Every Undocking happened to: at least 2 Spacecraft.
+- All the way up, each a kind of the next: Planned Act → Act → process → occurrent → entity (Basic Formal Ontology 2020 and Common Core Ontologies 2.2).
+
+## about flight
+
+Relationship (object property) in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/aboutFlight.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/aboutFlight>
+
+The launch that starts the flight that a catalogue entry is about.
+
+- about flight links Catalogue entry to Launch.
+- It is a more specific kind of describes.
+- Each Catalogue entry links to at most one Launch; each Launch is linked from any number of Catalogue entries (many-to-one).
+
+## attached to
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/attachedTo.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/attachedTo>
+
+The space object that the one in the phase is docked to, or fixed to. Who is attached to a module is also attached to the station that it is part of.
+
+- attached to links Phase to Space object.
+- Each Phase links to any number of Space objects; each Space object is linked from any number of Phases (many-to-many).
+- It follows from attached to, then part of.
+
+## begins on
+
+Value (datatype property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/beginsOn.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/beginsOn>
+
+The day on which a phase begins. When only the month, year or decade is known: its first day.
+
+- begins on gives Phase a value: date.
+- It is functional: a thing has it once, or not at all.
+
+## begins with
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/beginsWith.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/beginsWith>
+
+The event that starts a phase.
+
+- begins with links Phase to process.
+- It is a more specific kind of preceded by.
+- Each Phase links to at most one process; each process is linked from any number of Phases (many-to-one).
+
+## belongs to
+
+Relationship (object property) in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/belongsTo.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/belongsTo>
+
+The organization that the space object belongs to during the phase.
+
+- belongs to links Phase to Organization.
+- Each Phase links to at most one Organization; each Organization is linked from any number of Phases (many-to-one).
+
+## brought to space by
+
+Relationship (object property) in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/broughtToSpaceBy.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy>
+
+The launch that really brought a space object to space. What comes from another object in space was brought by the launch of that one.
+
+- brought to space by links Space object to Launch.
+- It is a more specific kind of participates in.
+- Each Space object links to at least one Launch; each Launch is linked from any number of Space objects (many-to-many).
+- It follows from came from, then brought to space by.
+
+## built to
+
+Relationship (object property) in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/builtTo.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/builtTo>
+
+The design that a launch vehicle was built to.
+
+- built to links Launch vehicle to Launch vehicle type.
+- It is a more specific kind of prescribed by.
+- Each Launch vehicle links to exactly one Launch vehicle type; each Launch vehicle type is linked from any number of Launch vehicles (many-to-one).
+
+## came from
+
+Relationship (object property) in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/cameFrom.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom>
+
+The space object that another one came loose from, or broke off from.
+
+- came from links Space object to Space object.
+- Each Space object links to any number of Space objects; each Space object is linked from any number of Space objects (many-to-many).
+- It follows from came from break-up, then happened to.
+
+## came from break-up
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/cameFromBreakUp.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFromBreakUp>
+
+The break-up that a fragment came from.
+
+- came from break-up links Fragment to Break-up.
+- It is a more specific kind of is output of.
+- Each Fragment links to exactly one Break-up; each Break-up is linked from any number of Fragments (many-to-one).
+
+## catalogue number
+
+Value (datatype property) in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/catalogueNumber.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/catalogueNumber>
+
+The number of an entry in its catalogue.
+
+- catalogue number gives Catalogue entry a value: text.
+- It is functional: a thing has it once, or not at all.
+
+## ceased to exist on
+
+Value (datatype property) in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/ceasedToExistOn.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/ceasedToExistOn>
+
+The day on which an organization stopped to exist. Not the day on which it only got another name.
+
+- ceased to exist on gives Organization a value: date.
+- It is functional: a thing has it once, or not at all.
+
+## date known to the
+
+Value (datatype property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/dateKnownToThe.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/dateKnownToThe>
+
+How precise the date of an event or a phase is.
+
+- date known to the gives occurrent a value: text (matching day|month|year|decade).
+
+## describes object
+
+Relationship (object property) in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/describesObject.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/describesObject>
+
+The space object that a catalogue entry is about.
+
+- describes object links Catalogue entry to Space object.
+- It is a more specific kind of describes.
+- Each Catalogue entry links to exactly one Space object; each Space object is linked from any number of Catalogue entries (many-to-one).
+
+## ends on
+
+Value (datatype property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/endsOn.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsOn>
+
+The day on which a phase ends. When only the month, year or decade is known: its first day.
+
+- ends on gives Phase a value: date.
+- It is functional: a thing has it once, or not at all.
+
+## ends with
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/endsWith.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/endsWith>
+
+The event that ends a phase.
+
+- ends with links Phase to process.
+- It is a more specific kind of precedes.
+- Each Phase links to at most one process; each process is linked from any number of Phases (many-to-one).
+
+## happened on
+
+Value (datatype property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/happenedOn.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedOn>
+
+The day of an event. When only the month, year or decade is known: its first day.
+
+- happened on gives occurrent a value: date.
+- It is functional: a thing has it once, or not at all.
+
+## happened to
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/happenedTo.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo>
+
+A space object that an event happens to.
+
+- happened to links process to Space object.
+- It is a more specific kind of has participant.
+- Each process links to any number of Space objects; each Space object is linked from any number of processes (many-to-many).
+
+## has orbit type
+
+Relationship (object property) in Orbits, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/hasOrbitType.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOrbitType>
+
+The type that an orbit counts as.
+
+- has orbit type links Orbit to Orbit type.
+- Each Orbit links to exactly one Orbit type; each Orbit type is linked from any number of Orbits (many-to-one).
+
+## has outcome
+
+Relationship (object property) in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/hasOutcome.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasOutcome>
+
+How well a launch did what it was meant to do.
+
+- has outcome links Launch to Launch outcome.
+- Each Launch links to at most one Launch outcome; each Launch outcome is linked from any number of Launches (many-to-one).
+
+## has payload
+
+Relationship (object property) in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/hasPayload.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPayload>
+
+A space object that a launch was meant to bring to space.
+
+- has payload links Launch to Space object.
+- It is a more specific kind of has participant.
+- Each Launch links to any number of Space objects; each Space object is linked from any number of Launches (many-to-many).
+- The other direction is payload of.
+
+## has phase
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/hasPhase.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/hasPhase>
+
+A phase that a space object was or is in.
+
+- has phase links Space object to Phase.
+- It is a more specific kind of participates in.
+- Each Space object links to any number of Phases; each Phase is linked from exactly one Space object (one-to-many).
+- The other direction is phase of.
+
+## in catalogue
+
+Relationship (object property) in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/inCatalogue.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/inCatalogue>
+
+The catalogue that an entry is in.
+
+- in catalogue links Catalogue entry to Catalogue.
+- It is a more specific kind of continuant part of.
+- Each Catalogue entry links to exactly one Catalogue; each Catalogue is linked from any number of Catalogue entries (many-to-one).
+
+## in orbit
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/inOrbit.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/inOrbit>
+
+The orbit that the space object follows during the phase.
+
+- in orbit links Phase to Orbit.
+- Each Phase links to at most one Orbit; each Orbit is linked from any number of Phases (many-to-one).
+
+## known as
+
+Value (datatype property) in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/knownAs.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/knownAs>
+
+A name that an organization or a launch site has, or had.
+
+- known as gives material entity a value: text.
+
+## launch designation
+
+Value (datatype property) in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/launchDesignation.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchDesignation>
+
+The code of a launch: the year, and the number of the launch in that year.
+
+- launch designation gives Launch a value: text.
+- It is functional: a thing has it once, or not at all.
+
+## launched from
+
+Relationship (object property) in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/launchedFrom.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedFrom>
+
+The site that a launch started from. A launch from a ship or an aircraft has none.
+
+- launched from links Launch to Launch site.
+- It is a more specific kind of occurs in.
+- Each Launch links to at most one Launch site; each Launch site is linked from any number of Launches (many-to-one).
+
+## launched with
+
+Relationship (object property) in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/launchedWith.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/launchedWith>
+
+The rocket that a launch sent on its way.
+
+- launched with links Launch to Launch vehicle.
+- It is a more specific kind of has participant.
+- Each Launch links to exactly one Launch vehicle; each Launch vehicle is linked from any number of Launches (many-to-one).
+
+## led to break-up
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/ledToBreakUp.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/ledToBreakUp>
+
+The break-up that a collision caused.
+
+- led to break-up links Collision to Break-up.
+- It is a more specific kind of is cause of.
+- Each Collision links to any number of Break-ups; each Break-up is linked from any number of Collisions (many-to-many).
+
+## owned by
+
+Relationship (object property) in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/ownedBy.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/ownedBy>
+
+An organization that a space object belongs to or belonged to.
+
+- owned by links Space object to Organization.
+- Each Space object links to any number of Organizations; each Organization is linked from any number of Space objects (many-to-many).
+- The other direction is owns.
+- It follows from has phase, then belongs to.
+
+## owns
+
+Relationship (object property) in Organizations, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/owns.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/owns>
+
+A space object that belongs to an organization, or did.
+
+- owns links Organization to Space object.
+- Each Organization links to any number of Space objects; each Space object is linked from any number of Organizations (many-to-many).
+- The other direction is owned by.
+
+## part of
+
+Relationship (object property) in Objects, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/partOf.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/partOf>
+
+The larger space object that a space object is built into, such as a station for a module.
+
+- part of links Space object to Space object.
+- It is a more specific kind of continuant part of.
+- Each Space object links to any number of Space objects; each Space object is linked from any number of Space objects (many-to-many).
+- It is transitive: if A has it to B, and B to C, then A has it to C.
+
+## payload of
+
+Relationship (object property) in Launches, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/payloadOf.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/payloadOf>
+
+The launch that was meant to bring a space object to space.
+
+- payload of links Space object to Launch.
+- It is a more specific kind of participates in.
+- Each Space object links to any number of Launches; each Launch is linked from any number of Space objects (many-to-many).
+- The other direction is has payload.
+
+## phase of
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/phaseOf.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/phaseOf>
+
+The space object that is in the phase.
+
+- phase of links Phase to Space object.
+- It is a more specific kind of has participant.
+- Each Phase links to exactly one Space object; each Space object is linked from any number of Phases (many-to-one).
+- The other direction is has phase.
+
+## piece designation
+
+Value (datatype property) in Catalogues, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/pieceDesignation.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/pieceDesignation>
+
+The code of a space object: a launch designation and letters. The launch in it isn't always the one that brought the object.
+
+- piece designation gives Catalogue entry a value: text.
+- It is functional: a thing has it once, or not at all.
+
+## stopped working at
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/stoppedWorkingAt.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/stoppedWorkingAt>
+
+The moment at which a spacecraft stopped doing the work that it was made for.
+
+- stopped working at links Spacecraft to End of operation.
+- Each Spacecraft links to at most one End of operation; each End of operation is linked from any number of Spacecrafts (many-to-one).
+
+## went silent at
+
+Relationship (object property) in Events and phases, draft. Page: https://mluttikh.github.io/space-object-vocabulary/o/wentSilentAt.html. IRI: <https://mluttikh.github.io/space-object-vocabulary/def/ontology/wentSilentAt>
+
+The moment after which a spacecraft doesn't send any signal again.
+
+- went silent at links Spacecraft to End of transmission.
+- Each Spacecraft links to at most one End of transmission; each End of transmission is linked from any number of Spacecrafts (many-to-one).
+

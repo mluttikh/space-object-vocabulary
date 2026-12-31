@@ -1,0 +1,75 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/parent-object",
+ "page": "c/parent-object.html",
+ "name": "Parent object",
+ "kind": "term",
+ "id": "parent-object",
+ "path": "vocab/events/parent-object.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Parent object"
+ },
+ "definitions": {
+  "en": "The space object that another space object came from."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The space station that a small satellite was released from"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "An object is the parent of what came loose or broke off. From parent to parent you get back to the rocket, and so to the right launch."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/fragment",
+  "https://mluttikh.github.io/space-object-vocabulary/def/separation"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Parent object is a top term of Events and phases."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Fragment and Separation."
+  }
+ ]
+}

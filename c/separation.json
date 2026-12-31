@@ -1,0 +1,95 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/separation",
+ "page": "c/separation.html",
+ "name": "Separation",
+ "kind": "term",
+ "id": "separation",
+ "path": "vocab/events/separation.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Separation"
+ },
+ "definitions": {
+  "en": "The event in which a space object comes loose from the object that carried it."
+ },
+ "synonyms": {
+  "en": [
+   "Deployment"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A satellite leaving its rocket stage"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "The two objects stay whole. When an object falls apart, that is a break-up."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/break-up",
+  "https://mluttikh.github.io/space-object-vocabulary/def/component",
+  "https://mluttikh.github.io/space-object-vocabulary/def/docking",
+  "https://mluttikh.github.io/space-object-vocabulary/def/parent-object",
+  "https://mluttikh.github.io/space-object-vocabulary/def/phase",
+  "https://mluttikh.github.io/space-object-vocabulary/def/piece-designation"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Separation"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/undocking",
+   "name": "Undocking",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Separation is a top term of Events and phases."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Break-up, Component, Docking, Parent object, Phase and Piece designation."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Separation."
+  }
+ ]
+}

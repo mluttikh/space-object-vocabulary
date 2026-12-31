@@ -1,0 +1,98 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/owner",
+ "page": "c/owner.html",
+ "name": "Owner",
+ "kind": "term",
+ "id": "owner",
+ "path": "vocab/parties/owner.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Organizations"
+ },
+ "labels": {
+  "en": "Owner"
+ },
+ "definitions": {
+  "en": "The organization that a space object belongs to."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A television company that has three satellites"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "An organization is an owner only because of the objects it has, and only as long as it has them."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/change-of-owner",
+  "https://mluttikh.github.io/space-object-vocabulary/def/organization",
+  "https://mluttikh.github.io/space-object-vocabulary/def/satellite"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Owner"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/change-of-owner",
+   "name": "Change of owner",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/phase",
+   "name": "Phase",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/renaming",
+   "name": "Renaming",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Organizations"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Owner is a top term of Organizations."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Change of owner, Organization and Satellite."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Owner."
+  }
+ ]
+}

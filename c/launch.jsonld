@@ -1,0 +1,60 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:launch",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Launch",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": [
+    {
+     "@value": "lift-off",
+     "@language": "en"
+    },
+    {
+     "@value": "liftoff",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "The act of sending a rocket on its way to space.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "A launch starts when the rocket first moves. An attempt that ends before that is not a launch.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "The launch of Sputnik 1 on 4 October 1957",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "space:launch-site"
+    },
+    {
+     "@id": "space:launch-vehicle"
+    },
+    {
+     "@id": "space:payload"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "space:launches"
+   },
+   "skos:inScheme": {
+    "@id": "space:launches"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

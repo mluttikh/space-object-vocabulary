@@ -1,0 +1,95 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch",
+ "page": "c/orbital-launch.html",
+ "name": "Orbital launch",
+ "kind": "term",
+ "id": "orbital-launch",
+ "path": "vocab/launches/orbital-launch.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "Orbital launch"
+ },
+ "definitions": {
+  "en": "A launch that is meant to bring something into an orbit, or farther away."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A launch that brings a crew to a space station"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "What counts is the aim. A launch that failed on its way to an orbit is an orbital launch too."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/launch"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome",
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit",
+  "https://mluttikh.github.io/space-object-vocabulary/def/suborbital-launch"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitalLaunch"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome",
+   "name": "Launch outcome",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches",
+  "Launch"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Orbital launch is a kind of Launch."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Launch outcome, Orbit and Suborbital launch."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Orbital launch."
+  }
+ ]
+}

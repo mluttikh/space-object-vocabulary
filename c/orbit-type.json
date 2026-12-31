@@ -1,0 +1,101 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type",
+ "page": "c/orbit-type.html",
+ "name": "Orbit type",
+ "kind": "term",
+ "id": "orbit-type",
+ "path": "vocab/orbits/orbit-type.ttl",
+ "module": {
+  "id": "orbits",
+  "title": "Orbits"
+ },
+ "labels": {
+  "en": "Orbit type"
+ },
+ "definitions": {
+  "en": "A kind of orbit, by its height, its shape and the time that it takes to go round."
+ },
+ "synonyms": {
+  "en": [
+   "Orbital regime"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "Low Earth orbit"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "The limits between the types are agreements, and other catalogues choose other ones."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit",
+  "https://mluttikh.github.io/space-object-vocabulary/def/highly-elliptical-orbit",
+  "https://mluttikh.github.io/space-object-vocabulary/def/low-earth-orbit",
+  "https://mluttikh.github.io/space-object-vocabulary/def/medium-earth-orbit",
+  "https://mluttikh.github.io/space-object-vocabulary/def/transfer-orbit"
+ ],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/OrbitType"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Orbits"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Orbit type is a top term of Orbits."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 5 narrower terms: Geosynchronous orbit, Highly elliptical orbit, Low Earth orbit, Medium Earth orbit and Transfer orbit."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Orbit."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Orbit type."
+  }
+ ]
+}

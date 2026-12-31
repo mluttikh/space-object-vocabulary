@@ -1,0 +1,112 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/orbit",
+ "page": "c/orbit.html",
+ "name": "Orbit",
+ "kind": "term",
+ "id": "orbit",
+ "path": "vocab/orbits/orbit.ttl",
+ "module": {
+  "id": "orbits",
+  "title": "Orbits"
+ },
+ "labels": {
+  "en": "Orbit"
+ },
+ "definitions": {
+  "en": "The path that a space object follows around the Earth or another body in space."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "The path of a space station around the Earth"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "An orbit changes all the time, so a catalogue gives it for one date. Two objects can follow almost the same orbit."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/apogee",
+  "https://mluttikh.github.io/space-object-vocabulary/def/inclination",
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbit-type",
+  "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch",
+  "https://mluttikh.github.io/space-object-vocabulary/def/perigee",
+  "https://mluttikh.github.io/space-object-vocabulary/def/satellite",
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Orbit"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/geosynchronous-orbit",
+   "name": "Geosynchronous orbit",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-designation",
+   "name": "Launch designation",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/launch-outcome",
+   "name": "Launch outcome",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/orbital-launch",
+   "name": "Orbital launch",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/success-share",
+   "name": "Success share",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Orbits"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Orbit is a top term of Orbits."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Apogee, Inclination, Orbit type, Orbital launch, Perigee, Satellite and 1 more."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Orbit."
+  }
+ ]
+}

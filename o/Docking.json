@@ -1,0 +1,114 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Docking",
+ "page": "o/Docking.html",
+ "name": "Docking",
+ "kind": "class",
+ "id": "Docking",
+ "path": "vocab/events/_ontology/Docking.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "Docking"
+ },
+ "definitions": {
+  "en": "The event in which two spacecraft join in space."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/docking"
+ ],
+ "superclasses": [
+  "https://www.commoncoreontologies.org/ont00000228"
+ ],
+ "ways": [
+  [
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000228",
+    "name": "Planned Act"
+   },
+   {
+    "iri": "https://www.commoncoreontologies.org/ont00000005",
+    "name": "Act"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000015",
+    "name": "process"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000003",
+    "name": "occurrent"
+   },
+   {
+    "iri": "http://purl.obolibrary.org/obo/BFO_0000001",
+    "name": "entity"
+   }
+  ]
+ ],
+ "foundation": [
+  "Basic Formal Ontology 2020",
+  "Common Core Ontologies 2.2"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/happenedTo"
+   },
+   ": at least 2 ",
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Spacecraft"
+   }
+  ]
+ ],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Docking is a Planned Act."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Docking happened to: at least 2 Spacecraft."
+  }
+ ]
+}

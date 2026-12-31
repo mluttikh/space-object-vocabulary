@@ -1,0 +1,105 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cco": "https://www.commoncoreontologies.org/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/",
+  "spaceo": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "spaceo:Catalogue",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Catalogue",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A list of space objects or launches that somebody keeps up to date.",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "cco:ont00002007"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "space:catalogue"
+   },
+   "owl:disjointWith": {
+    "@id": "spaceo:CatalogueEntry"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "space:catalogues"
+   }
+  },
+  {
+   "@id": "cco:ont00002007",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "List",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "cco:ont00002001"
+   }
+  },
+  {
+   "@id": "cco:ont00002001",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Media Content Entity",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "cco:ont00000958"
+   }
+  },
+  {
+   "@id": "cco:ont00000958",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "Information Content Entity",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000031"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000031",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "generically dependent continuant",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000002"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000002",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "continuant",
+    "@language": "en"
+   },
+   "rdfs:subClassOf": {
+    "@id": "http://purl.obolibrary.org/obo/BFO_0000001"
+   }
+  },
+  {
+   "@id": "http://purl.obolibrary.org/obo/BFO_0000001",
+   "@type": "owl:Class",
+   "rdfs:label": {
+    "@value": "entity",
+    "@language": "en"
+   }
+  }
+ ]
+}

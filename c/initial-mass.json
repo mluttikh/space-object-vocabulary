@@ -1,0 +1,78 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/initial-mass",
+ "page": "c/initial-mass.html",
+ "name": "Initial mass",
+ "kind": "term",
+ "id": "initial-mass",
+ "path": "vocab/objects/initial-mass.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "Initial mass"
+ },
+ "definitions": {
+  "en": "The mass of a space object when its flight in space begins, with its fuel."
+ },
+ "synonyms": {
+  "en": [
+   "launch mass"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "A satellite of 500 kg that carries 100 kg of fuel has an initial mass of 600 kg."
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "Without its fuel it is the dry mass. The initial mass doesn't count what is still attached to the object, such as an adapter."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/space-object"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Initial mass is a top term of Objects."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Space object."
+  }
+ ]
+}

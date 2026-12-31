@@ -1,0 +1,46 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:highly-elliptical-orbit",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Highly elliptical orbit",
+    "@language": "en"
+   },
+   "skos:hiddenLabel": {
+    "@value": "HEO",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "The orbit type of long, narrow paths that come close to the Earth on one side and go far away on the other.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "Paths that lead to a geosynchronous orbit are a type of their own: transfer orbit.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "A satellite that hangs above the far north for hours",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "space:orbit-type"
+   },
+   "skos:related": {
+    "@id": "space:transfer-orbit"
+   },
+   "skos:inScheme": {
+    "@id": "space:orbits"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

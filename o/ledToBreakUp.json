@@ -1,0 +1,99 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/ledToBreakUp",
+ "page": "o/ledToBreakUp.html",
+ "name": "led to break-up",
+ "kind": "object",
+ "id": "ledToBreakUp",
+ "path": "vocab/events/_ontology/ledToBreakUp.ttl",
+ "module": {
+  "id": "events",
+  "title": "Events and phases"
+ },
+ "labels": {
+  "en": "led to break-up"
+ },
+ "definitions": {
+  "en": "The break-up that a collision caused."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Collision"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp"
+   }
+  ]
+ ],
+ "superproperties": [
+  "https://www.commoncoreontologies.org/ont00001803"
+ ],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Collision",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/BreakUp",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Collision links to any number of Break-ups; each Break-up is linked from any number of Collisions.",
+  "short": "any number of Break-ups per Collision; any number of Collisions per Break-up",
+  "toWords": "any number of Break-ups"
+ },
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Events and phases"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "led to break-up links Collision to Break-up."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of is cause of."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Collision links to any number of Break-ups; each Break-up is linked from any number of Collisions (many-to-many)."
+  }
+ ]
+}

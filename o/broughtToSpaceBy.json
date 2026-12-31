@@ -1,0 +1,115 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy",
+ "page": "o/broughtToSpaceBy.html",
+ "name": "brought to space by",
+ "kind": "object",
+ "id": "broughtToSpaceBy",
+ "path": "vocab/launches/_ontology/broughtToSpaceBy.ttl",
+ "module": {
+  "id": "launches",
+  "title": "Launches"
+ },
+ "labels": {
+  "en": "brought to space by"
+ },
+ "definitions": {
+  "en": "The launch that really brought a space object to space. What comes from another object in space was brought by the launch of that one."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch"
+   }
+  ]
+ ],
+ "superproperties": [
+  "http://purl.obolibrary.org/obo/BFO_0000056"
+ ],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/cameFrom",
+   "https://mluttikh.github.io/space-object-vocabulary/def/ontology/broughtToSpaceBy"
+  ]
+ ],
+ "relationship": {
+  "from": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject",
+  "to": "https://mluttikh.github.io/space-object-vocabulary/def/ontology/Launch",
+  "forward": {
+   "min": 1,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Space object links to at least one Launch; each Launch is linked from any number of Space objects.",
+  "short": "at least one Launch per Space object; any number of Space objects per Launch",
+  "toWords": "at least one Launch"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceObject"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Launches"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "brought to space by links Space object to Launch."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a more specific kind of participates in."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Space object links to at least one Launch; each Launch is linked from any number of Space objects (many-to-many)."
+  },
+  {
+   "aspect": "is",
+   "text": "It follows from came from, then brought to space by."
+  }
+ ]
+}

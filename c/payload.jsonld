@@ -1,0 +1,47 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:payload",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Payload",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A space object that a launch was meant to bring to space.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "The word says why the object was on the rocket, not what it is. Most payloads are spacecraft, but a ball to test a radar with is one too.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "The Hubble Space Telescope on its launch in 1990",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "space:space-object"
+   },
+   "skos:related": [
+    {
+     "@id": "space:launch"
+    },
+    {
+     "@id": "space:spacecraft"
+    }
+   ],
+   "skos:inScheme": {
+    "@id": "space:objects"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

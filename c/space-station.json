@@ -1,0 +1,96 @@
+{
+ "iri": "https://mluttikh.github.io/space-object-vocabulary/def/space-station",
+ "page": "c/space-station.html",
+ "name": "Space station",
+ "kind": "term",
+ "id": "space-station",
+ "path": "vocab/objects/space-station.ttl",
+ "module": {
+  "id": "objects",
+  "title": "Objects"
+ },
+ "labels": {
+  "en": "Space station"
+ },
+ "definitions": {
+  "en": "A spacecraft in which people can live for weeks or longer, and where other spacecraft can dock."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "Mir",
+    "the International Space Station"
+   ]
+  },
+  "items": []
+ },
+ "scope": {
+  "en": "A station that is built from modules is one space object, and so is each module."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/space-object-vocabulary/def/space-object",
+   "https://mluttikh.github.io/space-object-vocabulary/def/spacecraft"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/spacecraft"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/docking"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/space-object-vocabulary/def/ontology/SpaceStation"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/space-object-vocabulary/def/piece-designation",
+   "name": "Piece designation",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Objects",
+  "Space object",
+  "Spacecraft"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Space station is a kind of Spacecraft."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Docking."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Space station."
+  }
+ ]
+}

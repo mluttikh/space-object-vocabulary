@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "space": "https://mluttikh.github.io/space-object-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "space:satellite",
+   "@type": "skos:Concept",
+   "skos:prefLabel": {
+    "@value": "Satellite",
+    "@language": "en"
+   },
+   "skos:altLabel": {
+    "@value": "Artificial satellite",
+    "@language": "en"
+   },
+   "skos:definition": {
+    "@value": "A spacecraft that was made to work in an orbit around the Earth or another body in space.",
+    "@language": "en"
+   },
+   "skos:scopeNote": {
+    "@value": "It stays a satellite when it stops working. The Moon is a natural satellite, and is not meant here.",
+    "@language": "en"
+   },
+   "skos:example": {
+    "@value": "Sputnik 1",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "space:spacecraft"
+   },
+   "skos:related": [
+    {
+     "@id": "space:end-of-operation"
+    },
+    {
+     "@id": "space:orbit"
+    }
+   ],
+   "skos:inScheme": {
+    "@id": "space:objects"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}
