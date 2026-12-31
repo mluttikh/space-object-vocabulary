@@ -24,7 +24,9 @@
  "ontologies": [
   {
    "name": "space",
-   "title": "Space Object Vocabulary"
+   "title": "Space Object Vocabulary",
+   "version": "0.1.0",
+   "site": "https://mluttikh.github.io/space-object-vocabulary/"
   }
  ],
  "tables": [
