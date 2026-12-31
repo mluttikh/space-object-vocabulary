@@ -6,6 +6,9 @@ description: What the words mean in a catalogue of satellites, rocket stages and
 base_iri: https://mluttikh.github.io/space-object-vocabulary/def/
 prefix: space
 
+# The version of the last release (termloom release prepare sets it).
+version: 0.1.0
+
 # What others may do with it, and what it was made from: at the foot of every page and in the downloads.
 license:
   title: CC BY 4.0
