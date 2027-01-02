@@ -10,12 +10,12 @@
 //
 // A block may also say definition: and columns:. Pure, without the DOM; articles.js puts the parts in the page
 // (liveHtml), in the text for AI assistants (liveMarkdown) and in the checks (livePart's problem).
-import { curieOf, nameOf, NO_MATCH, resolveLink, splitLink } from "./articleindex.js?v=5e263567d5";
-import { groupIndex, membersInOrder } from "./groups.js?v=5e263567d5";
-import { BAND, lensMermaid, lensModel } from "./lens.js?v=5e263567d5";
-import { lensFigure } from "./lenspage.js?v=5e263567d5";
-import { statusBadge } from "./page.js?v=5e263567d5";
-import { NS } from "./turtle.js?v=5e263567d5";
+import { curieOf, nameOf, NO_MATCH, resolveLink, splitLink } from "./articleindex.js?v=d7d72d23c3";
+import { groupIndex, membersInOrder } from "./groups.js?v=d7d72d23c3";
+import { BAND, lensMermaid, lensModel } from "./lens.js?v=d7d72d23c3";
+import { lensFigure } from "./lenspage.js?v=d7d72d23c3";
+import { statusBadge } from "./page.js?v=d7d72d23c3";
+import { NS } from "./turtle.js?v=d7d72d23c3";
 
 const PARTS = ["definition", "list", "columns", "connections"];
 const RETIRED = new Set(["deprecated", "withdrawn"]);

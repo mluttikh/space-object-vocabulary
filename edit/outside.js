@@ -5,8 +5,8 @@
 //   touchedText(t)                                                     "is gone. Used by: Launch town."
 //
 // Used by `termloom external update` and the pull request's summary (changes/outside.py), and by the Review room. Pure.
-import { NS, compareStrings, iri, parse } from "./turtle.js?v=5e263567d5";
-import { Graph } from "./store.js?v=5e263567d5";
+import { NS, compareStrings, iri, parse } from "./turtle.js?v=d7d72d23c3";
+import { Graph } from "./store.js?v=d7d72d23c3";
 
 const RDFS = (n) => NS.rdfs + n;
 const SKOS = (n) => NS.skos + n;

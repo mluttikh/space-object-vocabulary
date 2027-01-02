@@ -1,21 +1,21 @@
 // One part of a term's page, edited in place from Read mode (pageview.js): its fields, with Save and Cancel beside them.
 
-import { blobSha } from "./backends.js?v=5e263567d5";
-import { followedWords } from "./follow.js?v=5e263567d5";
-import { ConflictError } from "./backends.js?v=5e263567d5";
-import { reportChecks } from "./checking.js?v=5e263567d5";
-import { chips } from "./chips.js?v=5e263567d5";
-import { TITLES } from "./fields.js?v=5e263567d5";
-import { markDirty, oldNameBox, savedForm } from "./formview.js?v=5e263567d5";
-import { Vocabulary } from "./model.js?v=5e263567d5";
-import { inForm, pageHash } from "./nav.js?v=5e263567d5";
-import { renderPage } from "./pageview.js?v=5e263567d5";
-import { refreshChanges, savedAt, savedNote, saveFirst, saveStatus } from "./saving.js?v=5e263567d5";
-import { asksForSource } from "./sourceedit.js?v=5e263567d5";
-import { SOURCES_HINT, sourceList } from "./sourcelist.js?v=5e263567d5";
-import { B, editor, isDirty, S, setState, V } from "./state.js?v=5e263567d5";
-import { $, clone, failed, h, notice, toast } from "./ui.js?v=5e263567d5";
-import { exampleList, usageRules } from "./widgets.js?v=5e263567d5";
+import { blobSha } from "./backends.js?v=d7d72d23c3";
+import { followedWords } from "./follow.js?v=d7d72d23c3";
+import { ConflictError } from "./backends.js?v=d7d72d23c3";
+import { reportChecks } from "./checking.js?v=d7d72d23c3";
+import { chips } from "./chips.js?v=d7d72d23c3";
+import { TITLES } from "./fields.js?v=d7d72d23c3";
+import { markDirty, oldNameBox, savedForm } from "./formview.js?v=d7d72d23c3";
+import { Vocabulary } from "./model.js?v=d7d72d23c3";
+import { inForm, pageHash } from "./nav.js?v=d7d72d23c3";
+import { renderPage } from "./pageview.js?v=d7d72d23c3";
+import { refreshChanges, savedAt, savedNote, saveFirst, saveStatus } from "./saving.js?v=d7d72d23c3";
+import { asksForSource } from "./sourceedit.js?v=d7d72d23c3";
+import { SOURCES_HINT, sourceList } from "./sourcelist.js?v=d7d72d23c3";
+import { B, editor, isDirty, S, setState, V } from "./state.js?v=d7d72d23c3";
+import { $, clone, failed, h, notice, toast } from "./ui.js?v=d7d72d23c3";
+import { exampleList, usageRules } from "./widgets.js?v=d7d72d23c3";
 
 /** The fields of each part, by its name (PAGE_PARTS in pageview.js). */
 const FIELDS_OF = {

@@ -1,15 +1,15 @@
 // The list of terms, classes and properties that filters choose (facets.js), and the views saved from it.
 
-import { askAddToGroup } from "./bulkview.js?v=5e263567d5";
-import { currentRows, loadRules, projectChecks, ruleMeaning } from "./checking.js?v=5e263567d5";
+import { askAddToGroup } from "./bulkview.js?v=d7d72d23c3";
+import { currentRows, loadRules, projectChecks, ruleMeaning } from "./checking.js?v=d7d72d23c3";
 import { facetCounts, FACETS, filterRows, queryOrder, readView, VALUE_NAMES, viewKind, viewPath,
-  viewText } from "./facets.js?v=5e263567d5";
-import { facetHash, itemHref, renderTree } from "./nav.js?v=5e263567d5";
-import { closeButton, dialog } from "./parts.js?v=5e263567d5";
-import { refreshChanges } from "./saving.js?v=5e263567d5";
-import { B, canWrite, checksRun, lastHash, moduleTitle, O, setState, V, views } from "./state.js?v=5e263567d5";
-import { VirtualList } from "./tree.js?v=5e263567d5";
-import { $, h, toast } from "./ui.js?v=5e263567d5";
+  viewText } from "./facets.js?v=d7d72d23c3";
+import { facetHash, itemHref, renderTree } from "./nav.js?v=d7d72d23c3";
+import { closeButton, dialog } from "./parts.js?v=d7d72d23c3";
+import { refreshChanges } from "./saving.js?v=d7d72d23c3";
+import { B, canWrite, checksRun, lastHash, moduleTitle, O, setState, V, views } from "./state.js?v=d7d72d23c3";
+import { VirtualList } from "./tree.js?v=d7d72d23c3";
+import { $, h, toast } from "./ui.js?v=d7d72d23c3";
 
 export function drawSavedViews(box, rows) {
   /** @type {[string, any][]} */
@@ -19,7 +19,7 @@ export function drawSavedViews(box, rows) {
   if (!list.length) return box.replaceChildren();
   box.replaceChildren(h("h2", {}, "Saved views"), h("ul", { class: "ed-views" }, list.map(([path, v]) => {
     const kind = viewKind(v);
-    const n = kind === "table" ? filterRows(rows, v.filters, queryOrder(V, O, v.query)).length : kind === "map" ? "map" : "picture";
+    const n = kind === "table" ? filterRows(rows, v.filters, queryOrder(V, O, v.query)).length : "picture";
     return h("li", {}, h("a", { href: `#view=${encodeURIComponent(path)}` }, v.title), h("small", { class: "muted" }, ` · ${n}`),
       v.description ? h("small", { class: "muted" }, ` · ${v.description}`) : null);
   })));

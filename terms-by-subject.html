@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms by subject · Space Object Vocabulary</title>
+<link rel="stylesheet" href="assets/tokens.css?v=d7d72d23c3">
+<link rel="stylesheet" href="assets/style.css?v=d7d72d23c3">
+<script>(function () {
+  var root = document.documentElement, dark = [], locked = false;
+  root.classList.add("js");
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    var sheet = document.styleSheets[i], rules;
+    try { rules = sheet.cssRules; } catch (e) { locked = locked || /(tokens|style|site|editor)\.css/.test(sheet.href); continue; }
+    for (var j = 0; j < rules.length; j++) {
+      var m = rules[j].media;
+      if (m && /prefers-color-scheme:\s*dark/.test(m.mediaText)) dark.push([m, m.mediaText]);
+    }
+  }
+  function apply() {
+    var t;
+    try { t = localStorage.getItem("termloom-theme"); } catch (e) {}
+    if (locked || (t !== "light" && t !== "dark")) t = "";
+    dark.forEach(function (d) { d[0].mediaText = t ? (t === "dark" ? "all" : "not all") : d[1]; });
+    if (t) root.setAttribute("data-theme", t); else root.removeAttribute("data-theme");
+    root.style.colorScheme = t;
+    return t;
+  }
+  window.termloomTheme = function (theme) {
+    if (theme === undefined) return apply();
+    try { if (theme) localStorage.setItem("termloom-theme", theme); else localStorage.removeItem("termloom-theme"); } catch (e) {}
+    theme = apply();
+    dispatchEvent(new Event("termloom-theme"));
+    return theme;
+  };
+  window.termloomTheme.locked = locked; /* pages opened from a file: the browser keeps their rules from scripts */
+  addEventListener("storage", function (e) {
+    if (e.key === "termloom-theme") { apply(); dispatchEvent(new Event("termloom-theme")); }
+  });
+  apply();
+})();</script><script src="assets/search.js?v=d7d72d23c3" defer></script>
+<script src="assets/app.js?v=d7d72d23c3" defer></script>
+<script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": {"pathname": "/*.html"}}, {"not": {"href_matches": {"pathname": "/edit/*"}}}, {"not": {"href_matches": {"pathname": "/*/edit/*"}}}, {"not": {"selector_matches": "[target], [download], [rel~=nofollow]"}}]}, "eagerness": "moderate"}]}</script><link rel="alternate" type="application/atom+xml" title="Changes · Space Object Vocabulary" href="feed.xml">
+</head>
+<body class="site" data-root="" data-v="d7d72d23c3">
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="index.html">Space Object Vocabulary</a>    <nav class="site-switch" aria-label="Vocabulary or data"><a href="index.html" aria-current="true">Vocabulary</a><a href="https://mluttikh.github.io/space-object-mart/" title="Space object mart">Data</a></nav><nav class="site-nav" aria-label="Sections">
+      <ul class="nav-list">
+        <li><a href="terms.html" aria-current="page">Terms</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-modules">
+          <summary>Subjects</summary>
+          <ul class="nav-menu-list">
+<li><a href="m/objects.html">Objects</a></li><li><a href="m/launches.html">Launches</a></li><li><a href="m/events.html">Events and phases</a></li><li><a href="m/orbits.html">Orbits</a></li><li><a href="m/parties.html">Organizations</a></li><li><a href="m/catalogues.html">Catalogues</a></li>            <li class="nav-all"><a href="progress.html">All 6 subjects, with their progress</a></li>
+          </ul>
+        </details></li>        <li><a href="recent.html">Changes</a></li>        <li class="nav-keep"><details class="nav-menu nav-explore">
+          <summary>Explore</summary>
+          <ul class="nav-menu-list">            <li><a href="sources.html">Sources</a></li>            <li><a href="data/index.html">Data sources</a></li>          </ul>
+        </details></li>      </ul>
+      <details class="nav-menu nav-more js-only" hidden>
+        <summary>More</summary>
+        <ul class="nav-menu-list nav-more-list"></ul>
+      </details>
+    </nav>
+<div class="search js-only">
+  <input id="q" type="search" autocomplete="off" placeholder="Search terms and tables" aria-label="Search terms and tables"    role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results"    data-propose="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=new-term.yml" data-ask="https://github.com/mluttikh/space-object-vocabulary/issues/new?template=term-comment.yml">
+  <div class="search-pop" hidden>
+    <div class="search-facets" hidden>
+      <select id="q-module" aria-label="Only in one subject"></select>
+      <select id="q-status" aria-label="Only with status"></select>
+    </div>
+    <ol id="results" class="results" role="listbox" aria-label="Search results"></ol>
+  </div>
+</div>    <button type="button" class="theme-toggle js-only" data-theme-now="" hidden><span data-for=""><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</span><span data-for="light"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</span><span data-for="dark"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</span></button>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs"><a href="index.html">Home</a> › Terms</nav>
+<h1>Terms</h1>
+<nav class="page-order" aria-label="Order"><a href="terms.html">A to Z</a><a href="terms-by-subject.html" aria-current="true">By subject</a></nav>
+
+<p class="lead">All 51 terms, by subject. The number and the bar say how many terms are below, at every level.</p>
+<p class="muted">Every term is a draft.</p><div class="toolbar js-only">
+  <button type="button" data-tree="open">Expand all</button>
+  <button type="button" data-tree="close">Collapse all</button>
+</div>
+<ul class="tree root subjects"><li><details open>
+<summary><span class="subject"><a href="m/objects.html">Objects</a></span><span class="size" aria-hidden="true"><span style="width: 90.9%"></span></span><span class="count">10<span class="said"> terms below</span></span></summary>
+<ul class="tree"><li><details open>
+<summary><span class="subject"><a href="c/space-object.html" title="A thing that people made, or a piece of such a thing, that is or was in space.">Space object</a></span><span class="size" aria-hidden="true"><span style="width: 72.7%"></span></span><span class="count">8<span class="said"> terms below</span></span></summary>
+<ul class="tree"><li><details>
+<summary><span class="subject"><a href="c/spacecraft.html" title="A space object that was made to do its work in space.">Spacecraft</a></span><span class="size" aria-hidden="true"><span style="width: 18.2%"></span></span><span class="count">2<span class="said"> terms below</span></span></summary>
+<ul class="single"><li><a href="c/satellite.html" title="A spacecraft that was made to work in an orbit around the Earth or another body in space.">Satellite</a></li><li><a href="c/space-station.html" title="A spacecraft in which people can live for weeks or longer, and where other spacecraft can dock.">Space station</a></li></ul></details></li>
+</ul><ul class="single"><li><a href="c/component.html" title="A part of a spacecraft or rocket that came loose in one piece, and is followed as an object of its own.">Component</a></li><li><a href="c/fragment.html" title="A piece of a space object that broke up.">Fragment</a></li><li><a href="c/payload.html" title="A space object that a launch was meant to bring to space.">Payload</a></li><li><a href="c/rocket-stage.html" title="A part of a rocket with its own engines, which is dropped when its work is done.">Rocket stage</a></li><li><a href="c/space-debris.html" title="A space object that has no use any more, or never had one.">Space debris</a></li></ul></details></li>
+</ul><ul class="single"><li><a href="c/initial-mass.html" title="The mass of a space object when its flight in space begins, with its fuel.">Initial mass</a></li></ul></details></li>
+<li><details open>
+<summary><span class="subject"><a href="m/launches.html">Launches</a></span><span class="size" aria-hidden="true"><span style="width: 100.0%"></span></span><span class="count">11<span class="said"> terms below</span></span></summary>
+<ul class="tree"><li><details>
+<summary><span class="subject"><a href="c/launch.html" title="The act of sending a rocket on its way to space.">Launch</a></span><span class="size" aria-hidden="true"><span style="width: 27.3%"></span></span><span class="count">3<span class="said"> terms below</span></span></summary>
+<ul class="single"><li><a href="c/orbital-launch.html" title="A launch that is meant to bring something into an orbit, or farther away.">Orbital launch</a></li><li><a href="c/reflight.html" title="A launch of an object that was in space before.">Reflight</a></li><li><a href="c/suborbital-launch.html" title="A launch that is meant to go up and come down again without going around the Earth.">Suborbital launch</a></li></ul></details></li>
+<li><details>
+<summary><span class="subject"><a href="c/launch-outcome.html" title="How well a launch did what it was meant to do.">Launch outcome</a></span><span class="size" aria-hidden="true"><span style="width: 18.2%"></span></span><span class="count">2<span class="said"> terms below</span></span></summary>
+<ul class="single"><li><a href="c/failure.html" title="A launch outcome in which the payload didn&#39;t reach an orbit that it can use, or a suborbital launch didn&#39;t do what it was meant to do.">Failure</a></li><li><a href="c/success.html" title="A launch outcome in which the payload reached an orbit that it can use, or a suborbital launch did what it was meant to do.">Success</a></li></ul></details></li>
+</ul><ul class="single"><li><a href="c/launch-site.html" title="A place with the buildings and equipment that rockets are launched from.">Launch site</a></li><li><a href="c/launch-vehicle.html" title="A rocket that brings payloads to space.">Launch vehicle</a></li><li><a href="c/launch-vehicle-type.html" title="A design that launch vehicles are built to.">Launch vehicle type</a></li><li><a href="c/success-share.html" title="How much of what a launch had to do succeeded, as a number from 0 to 1.">Success share</a></li></ul></details></li>
+<li><details open>
+<summary><span class="subject"><a href="m/events.html">Events and phases</a></span><span class="size" aria-hidden="true"><span style="width: 90.9%"></span></span><span class="count">10<span class="said"> terms below</span></span></summary>
+<ul class="single"><li><a href="c/break-up.html" title="The event in which a space object falls apart in space, and leaves fragments.">Break-up</a></li><li><a href="c/collision.html" title="The event in which two space objects hit each other.">Collision</a></li><li><a href="c/docking.html" title="The event in which two spacecraft join in space.">Docking</a></li><li><a href="c/end-of-operation.html" title="The moment at which a spacecraft stops doing the work that it was made for.">End of operation</a></li><li><a href="c/end-of-transmission.html" title="The moment after which a spacecraft doesn&#39;t send any signal again.">End of transmission</a></li><li><a href="c/parent-object.html" title="The space object that another space object came from.">Parent object</a></li><li><a href="c/phase.html" title="A period in which a space object stays in the same state, such as in free flight or docked.">Phase</a></li><li><a href="c/re-entry.html" title="The event in which a space object comes back into the atmosphere.">Re-entry</a></li><li><a href="c/separation.html" title="The event in which a space object comes loose from the object that carried it.">Separation</a></li><li><a href="c/undocking.html" title="The event in which two spacecraft that were joined in space come apart again.">Undocking</a></li></ul></details></li>
+<li><details open>
+<summary><span class="subject"><a href="m/orbits.html">Orbits</a></span><span class="size" aria-hidden="true"><span style="width: 90.9%"></span></span><span class="count">10<span class="said"> terms below</span></span></summary>
+<ul class="tree"><li><details>
+<summary><span class="subject"><a href="c/orbit-type.html" title="A kind of orbit, by its height, its shape and the time that it takes to go round.">Orbit type</a></span><span class="size" aria-hidden="true"><span style="width: 45.5%"></span></span><span class="count">5<span class="said"> terms below</span></span></summary>
+<ul class="single"><li><a href="c/geosynchronous-orbit.html" title="The orbit type of paths that take about as long as one turn of the Earth.">Geosynchronous orbit</a></li><li><a href="c/highly-elliptical-orbit.html" title="The orbit type of long, narrow paths that come close to the Earth on one side and go far away on the other.">Highly elliptical orbit</a></li><li><a href="c/low-earth-orbit.html" title="The orbit type of paths less than 2,000 kilometres above the Earth.">Low Earth orbit</a></li><li><a href="c/medium-earth-orbit.html" title="The orbit type of nearly round paths between low Earth orbit and geosynchronous orbit.">Medium Earth orbit</a></li><li><a href="c/transfer-orbit.html" title="The orbit type of long, narrow paths that are used to get from a low orbit to a geosynchronous one.">Transfer orbit</a></li></ul></details></li>
+</ul><ul class="single"><li><a href="c/apogee.html" title="The height of the highest point of an orbit around the Earth, above its surface.">Apogee</a></li><li><a href="c/inclination.html" title="The angle between the plane of an orbit and the plane of the equator.">Inclination</a></li><li><a href="c/orbit.html" title="The path that a space object follows around the Earth or another body in space.">Orbit</a></li><li><a href="c/perigee.html" title="The height of the lowest point of an orbit around the Earth, above its surface.">Perigee</a></li></ul></details></li>
+<li><details open>
+<summary><span class="subject"><a href="m/parties.html">Organizations</a></span><span class="size" aria-hidden="true"><span style="width: 36.4%"></span></span><span class="count">4<span class="said"> terms below</span></span></summary>
+<ul class="single"><li><a href="c/change-of-owner.html" title="The event in which a space object goes from one owner to another.">Change of owner</a></li><li><a href="c/organization.html" title="A group of people that works together under one name, such as a company, an agency or an army unit.">Organization</a></li><li><a href="c/owner.html" title="The organization that a space object belongs to.">Owner</a></li><li><a href="c/renaming.html" title="The event in which an organization gets another name, and stays the same organization.">Renaming</a></li></ul></details></li>
+<li><details open>
+<summary><span class="subject"><a href="m/catalogues.html">Catalogues</a></span><span class="size" aria-hidden="true"><span style="width: 54.5%"></span></span><span class="count">6<span class="said"> terms below</span></span></summary>
+<ul class="single"><li><a href="c/approximate-date.html" title="A date of which only the day, month, year or decade is known, or which is a guess.">Approximate date</a></li><li><a href="c/catalogue.html" title="A list of space objects or launches that somebody keeps up to date.">Catalogue</a></li><li><a href="c/catalogue-entry.html" title="A record in a catalogue that describes one space object during one flight.">Catalogue entry</a></li><li><a href="c/catalogue-number.html" title="A number that identifies one entry in a catalogue.">Catalogue number</a></li><li><a href="c/launch-designation.html" title="A code for a launch: the year, and the number of the launch in that year.">Launch designation</a></li><li><a href="c/piece-designation.html" title="A code for a space object: a launch designation, and letters for the object.">Piece designation</a></li></ul></details></li>
+</ul>
+</main>
+<footer class="wrap foot">
+  <span>Space Object Vocabulary · version 0.1.0 (54485da) · built 2027-01-02<br>License: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · Made from <a href="https://planet4589.org/space/gcat">GCAT (J. McDowell)</a></span>
+  <div class="theme-switch js-only" role="group" aria-label="Theme">
+    <button type="button" data-theme-choice="" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</button><button type="button" data-theme-choice="light" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</button><button type="button" data-theme-choice="dark" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</button>
+  </div>
+  <span><a href="feedback.html">How to give feedback</a> · <a href="picker.html">Use these terms in your forms</a> · made with termloom 0.26.0</span>
+</footer>
+</body>
+</html>

@@ -6,17 +6,17 @@
 //   readDescribed([{node, says}])         the same from RDF, says as in sourceout.js
 //   plan({text | described, sourceFiles, pick})
 //                                         what it would make: {sources, there, skipped, left, changes, created, problems}
-import { address, names, readBibtex, words } from "./bibtex.js?v=5e263567d5";
-import { INSIDE } from "./sourcechecks.js?v=5e263567d5";
-import { guessKind } from "./sourcecollect.js?v=5e263567d5";
-import { GUESSED, KEY, newKey, writeSource } from "./sourceedit.js?v=5e263567d5";
-import { KINDS, LANGUAGES, one, sourceName } from "./sourcefiles.js?v=5e263567d5";
-import { OWN, TYPES } from "./sourcelists.js?v=5e263567d5";
-import { PLAIN_FIELDS } from "./sourceout.js?v=5e263567d5";
-import { CSL, dateOf, isbnRight, organisation, plain } from "./sourcelookup.js?v=5e263567d5";
-import { sameAddress } from "./sources.js?v=5e263567d5";
-import { NS } from "./turtle.js?v=5e263567d5";
-import { injection } from "./usage.js?v=5e263567d5";
+import { address, names, readBibtex, words } from "./bibtex.js?v=d7d72d23c3";
+import { INSIDE } from "./sourcechecks.js?v=d7d72d23c3";
+import { guessKind } from "./sourcecollect.js?v=d7d72d23c3";
+import { GUESSED, KEY, newKey, writeSource } from "./sourceedit.js?v=d7d72d23c3";
+import { KINDS, LANGUAGES, one, sourceName } from "./sourcefiles.js?v=d7d72d23c3";
+import { OWN, TYPES } from "./sourcelists.js?v=d7d72d23c3";
+import { PLAIN_FIELDS } from "./sourceout.js?v=d7d72d23c3";
+import { CSL, dateOf, isbnRight, organisation, plain } from "./sourcelookup.js?v=d7d72d23c3";
+import { sameAddress } from "./sources.js?v=d7d72d23c3";
+import { NS } from "./turtle.js?v=d7d72d23c3";
+import { injection } from "./usage.js?v=d7d72d23c3";
 
 const two = (n) => String(n).padStart(2, "0");
 const tidy = (data) => Object.fromEntries(Object.entries(data).filter(([, v]) => v && v.length));

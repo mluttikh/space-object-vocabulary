@@ -1,11 +1,11 @@
-import { isAnswersPath, readAnswers, sourceOf } from "./answers.js?v=5e263567d5";
-import { isGuidePath, moduleOfGuide, readNos } from "./guideanswers.js?v=5e263567d5";
-import { blobSha, check, ConflictError, Repository } from "./github.js?v=5e263567d5";
-import { isSourcePath } from "./sourcefiles.js?v=5e263567d5";
-import { waitingItems } from "./waiting.js?v=5e263567d5";
+import { isAnswersPath, readAnswers, sourceOf } from "./answers.js?v=d7d72d23c3";
+import { isGuidePath, moduleOfGuide, readNos } from "./guideanswers.js?v=d7d72d23c3";
+import { blobSha, check, ConflictError, Repository } from "./github.js?v=d7d72d23c3";
+import { isSourcePath } from "./sourcefiles.js?v=d7d72d23c3";
+import { waitingItems } from "./waiting.js?v=d7d72d23c3";
 
 // What every editor on GitHub needs is in github.js; the screens find it here, beside the backends.
-export { blobSha, checkToken, ConflictError, neededPermission, refusal, tokenUrl } from "./github.js?v=5e263567d5";
+export { blobSha, checkToken, ConflictError, neededPermission, refusal, tokenUrl } from "./github.js?v=d7d72d23c3";
 
 // Where the editor reads and writes files. Both backends offer the same calls:
 //   start()                 -> { user, canWrite, note }

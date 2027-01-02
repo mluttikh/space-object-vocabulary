@@ -3,14 +3,14 @@
 // Mirrors src/termloom/model/ontology.py (identifiers, datatypes in words, describe, values), consistency.py
 // (classes that can never have members) and validate.py (_individual_checks).
 
-import { ADAPTED, differs, termDefinitions } from "./follow.js?v=5e263567d5";
-import { NS, iri, lit, bnode, parse, termKey, compareStrings } from "./turtle.js?v=5e263567d5";
-import { an, fieldOf, labelOf } from "./fields.js?v=5e263567d5";
-import { checkSources, closureOf, readSource, SOURCE_LISTS, sourceObjects } from "./model.js?v=5e263567d5";
-import { Graph, Lookup } from "./store.js?v=5e263567d5";
-import { normalize, rank, words as wordsOf } from "./find.js?v=5e263567d5";
-import { valueIndex } from "./values.js?v=5e263567d5";
-import { readExpression, writeExpression, expressionText, parseExpression, incomplete, restrictionsIn, partsOf, facetDatatype, ruleWords } from "./expressions.js?v=5e263567d5";
+import { ADAPTED, differs, termDefinitions } from "./follow.js?v=d7d72d23c3";
+import { NS, iri, lit, bnode, parse, termKey, compareStrings } from "./turtle.js?v=d7d72d23c3";
+import { an, fieldOf, labelOf } from "./fields.js?v=d7d72d23c3";
+import { checkSources, closureOf, readSource, SOURCE_LISTS, sourceObjects } from "./model.js?v=d7d72d23c3";
+import { Graph, Lookup } from "./store.js?v=d7d72d23c3";
+import { normalize, rank, words as wordsOf } from "./find.js?v=d7d72d23c3";
+import { valueIndex } from "./values.js?v=d7d72d23c3";
+import { readExpression, writeExpression, expressionText, parseExpression, incomplete, restrictionsIn, partsOf, facetDatatype, ruleWords } from "./expressions.js?v=d7d72d23c3";
 
 const RDF_TYPE = NS.rdf + "type";
 const RDF_FIRST = NS.rdf + "first";
